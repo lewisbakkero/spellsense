@@ -1,0 +1,185 @@
+/* Global styles — dyslexia-friendly defaults */
+
+/* Background colour map */
+:root {
+  --bg-cream: #FFF8DC;
+  --bg-light-blue: #E0F0FF;
+  --bg-light-green: #E8F5E9;
+  --colour-primary: #2C3E50;
+  --colour-correct: #27AE60;
+  --colour-incorrect: #E74C3C;
+  --colour-locked: #95A5A6;
+  --colour-accent: #2980B9;
+  --colour-nav-bg: #34495E;
+  --colour-nav-text: #ECF0F1;
+  --colour-progress-bar: #3498DB;
+  --colour-progress-bg: #D5DBDB;
+  --colour-star: #F1C40F;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'OpenDyslexic', sans-serif;
+  font-size: 24px;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+  color: var(--colour-primary);
+  background-colour: var(--bg-cream);
+  background-color: var(--bg-cream);
+}
+
+/* Background colour classes applied to .app-container */
+.bg-cream { background-color: var(--bg-cream); }
+.bg-light-blue { background-color: var(--bg-light-blue); }
+.bg-light-green { background-color: var(--bg-light-green); }
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+/* Navigation bar */
+.app-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--colour-nav-bg);
+  color: var(--colour-nav-text);
+}
+
+.app-nav a {
+  color: var(--colour-nav-text);
+  text-decoration: none;
+  font-size: 20px;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.app-nav a:hover,
+.app-nav a:focus {
+  background-color: rgba(255, 255, 255, 0.15);
+  outline: 2px solid var(--colour-nav-text);
+  outline-offset: 2px;
+}
+
+.app-nav a.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  font-weight: bold;
+}
+
+.app-nav-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-right: auto;
+}
+
+/* Main content area */
+.app-main {
+  flex: 1;
+  padding: 2rem;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Session Resume Dialog */
+.session-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.session-dialog {
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 2rem 2.5rem;
+  max-width: 480px;
+  width: 90%;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.session-dialog-title {
+  font-size: 28px;
+  margin-bottom: 0.75rem;
+}
+
+.session-dialog-text {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+
+.session-dialog-details {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 0.75rem;
+}
+
+.session-dialog-details p {
+  margin: 0.25rem 0;
+}
+
+.session-dialog-question {
+  font-size: 20px;
+  margin-bottom: 1.25rem;
+}
+
+.session-dialog-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.session-dialog-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  font-family: inherit;
+  font-size: 20px;
+  cursor: pointer;
+  min-width: 160px;
+}
+
+.session-dialog-btn:focus-visible {
+  outline: 3px solid var(--colour-accent);
+  outline-offset: 2px;
+}
+
+.session-dialog-btn--continue {
+  background-color: var(--colour-accent);
+  color: white;
+  border-color: var(--colour-accent);
+}
+
+.session-dialog-btn--continue:hover {
+  background-color: #2471a3;
+}
+
+.session-dialog-btn--fresh {
+  background-color: transparent;
+  color: var(--colour-primary);
+  border-color: var(--colour-primary);
+}
+
+.session-dialog-btn--fresh:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}

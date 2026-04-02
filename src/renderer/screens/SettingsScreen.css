@@ -1,0 +1,229 @@
+/* Settings Screen styles */
+
+.settings-subtitle {
+  margin: 0.5rem 0 1.5rem;
+  font-size: 20px;
+  color: #555;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 600px;
+}
+
+.settings-group {
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.settings-group-label {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+/* Background colour picker */
+.settings-colour-options {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.settings-colour-btn {
+  width: 80px;
+  height: 80px;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: border-color 0.2s ease;
+}
+
+.settings-colour-btn:focus-visible {
+  outline: 3px solid var(--colour-accent);
+  outline-offset: 2px;
+}
+
+.settings-colour-btn--selected {
+  border-color: var(--colour-accent);
+  box-shadow: 0 0 0 2px var(--colour-accent);
+}
+
+.settings-colour-btn--cream {
+  background-color: var(--bg-cream);
+  color: #333;
+}
+
+.settings-colour-btn--light-blue {
+  background-color: var(--bg-light-blue);
+  color: #333;
+}
+
+.settings-colour-btn--light-green {
+  background-color: var(--bg-light-green);
+  color: #333;
+}
+
+/* Volume slider */
+.settings-slider-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.settings-slider {
+  flex: 1;
+  height: 8px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--colour-progress-bg);
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+}
+
+.settings-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--colour-accent);
+  cursor: pointer;
+}
+
+.settings-slider:focus-visible {
+  outline: 3px solid var(--colour-accent);
+  outline-offset: 2px;
+}
+
+.settings-slider-value {
+  font-size: 20px;
+  min-width: 50px;
+  text-align: right;
+}
+
+/* Toggle */
+.settings-toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.settings-toggle-btn {
+  width: 60px;
+  height: 32px;
+  border-radius: 16px;
+  border: 2px solid #ccc;
+  background-color: #ccc;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  padding: 0;
+}
+
+.settings-toggle-btn--on {
+  background-color: var(--colour-correct);
+  border-color: var(--colour-correct);
+}
+
+.settings-toggle-knob {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: white;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: left 0.2s ease;
+}
+
+.settings-toggle-btn--on .settings-toggle-knob {
+  left: 30px;
+}
+
+.settings-toggle-btn:focus-visible {
+  outline: 3px solid var(--colour-accent);
+  outline-offset: 2px;
+}
+
+.settings-toggle-label {
+  font-size: 20px;
+}
+
+/* Font size control */
+.settings-fontsize-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.settings-fontsize-btn {
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--colour-accent);
+  border-radius: 8px;
+  background-color: transparent;
+  color: var(--colour-accent);
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+}
+
+.settings-fontsize-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.settings-fontsize-btn:focus-visible {
+  outline: 3px solid var(--colour-accent);
+  outline-offset: 2px;
+}
+
+.settings-fontsize-value {
+  font-size: 22px;
+  min-width: 60px;
+  text-align: center;
+}
+
+.settings-fontsize-preview {
+  margin-top: 0.5rem;
+  color: #555;
+}
+
+/* Reset button */
+.settings-reset-btn {
+  padding: 0.6rem 1.5rem;
+  border: 2px solid var(--colour-incorrect);
+  border-radius: 8px;
+  background-color: transparent;
+  color: var(--colour-incorrect);
+  font-family: inherit;
+  font-size: 20px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.settings-reset-btn:hover {
+  background-color: var(--colour-incorrect);
+  color: white;
+}
+
+.settings-reset-btn:focus-visible {
+  outline: 3px solid var(--colour-accent);
+  outline-offset: 2px;
+}
