@@ -221,7 +221,8 @@ function saveAdaptiveState(_event: unknown, state: AdaptiveState): void {
 /*  Window creation                                                    */
 /* ------------------------------------------------------------------ */
 
-const morphologyService = new MorphologyService();
+const MORPHOLOGY_CACHE_FILE = path.join(app.getAppPath(), 'assets/morphology-cache.json');
+const morphologyService = new MorphologyService(MORPHOLOGY_CACHE_FILE);
 
 let mainWindow: BrowserWindow | null = null;
 

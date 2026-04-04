@@ -1,0 +1,2623 @@
+{
+  "accommodate": {
+    "word": "accommodate",
+    "morphemes": [
+      {
+        "part": "ac",
+        "type": "prefix",
+        "meaning": "to"
+      },
+      {
+        "part": "commod",
+        "type": "root",
+        "meaning": "relating to trade or commerce"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "capable of being"
+      }
+    ],
+    "definition": "To accommodate means to make enough space or provide something for someone or something to fit in or be comfortable with.",
+    "related": [
+      "commodious",
+      "commercial",
+      "accommodation",
+      "commodities",
+      "commodulating"
+    ]
+  },
+  "accompany": {
+    "word": "accompany",
+    "morphemes": [
+      {
+        "part": "ac",
+        "type": "prefix",
+        "meaning": "increase, augment"
+      },
+      {
+        "part": "comp",
+        "type": "root",
+        "meaning": "to go together"
+      },
+      {
+        "part": "y",
+        "type": "suffix",
+        "meaning": "doing something"
+      }
+    ],
+    "definition": "To go along with someone or something, like when you're playing music with a band.",
+    "related": [
+      "accompaniment",
+      "companion",
+      "compel",
+      "company",
+      "accompanied"
+    ]
+  },
+  "according": {
+    "word": "according",
+    "morphemes": [
+      {
+        "part": "ac",
+        "type": "prefix",
+        "meaning": "with respect to"
+      },
+      {
+        "part": "cord",
+        "type": "root",
+        "meaning": "heart, spirit, or a measure of something"
+      },
+      {
+        "part": "ly",
+        "type": "suffix",
+        "meaning": "in a manner or way"
+      }
+    ],
+    "definition": "When something happens or is done 'according' to the rules or instructions.",
+    "related": [
+      "correctly",
+      "accord",
+      "order",
+      "similar",
+      "certain"
+    ]
+  },
+  "achieve": {
+    "word": "achieve",
+    "morphemes": [
+      {
+        "part": "a",
+        "type": "prefix",
+        "meaning": "not"
+      },
+      {
+        "part": "achieve",
+        "type": "root",
+        "meaning": "to succeed in doing something"
+      },
+      {
+        "part": " -ve",
+        "type": "suffix",
+        "meaning": "making something"
+      }
+    ],
+    "definition": "To achieve means to finish something successfully, like completing a really hard puzzle or getting a good grade on a test.",
+    "related": [
+      "achieve",
+      "achievement",
+      "achievable",
+      "unachievable",
+      "achiever"
+    ]
+  },
+  "aggressive": {
+    "word": "aggressive",
+    "morphemes": [
+      {
+        "part": "aggress",
+        "type": "root",
+        "meaning": "to attack forcefully"
+      },
+      {
+        "part": "gress",
+        "type": "root",
+        "meaning": "to proceed or move forward"
+      },
+      {
+        "part": "",
+        "type": "suffix",
+        "meaning": "adverbial (modifying a verb)"
+      }
+    ],
+    "definition": "When someone is aggressive, they are pushing, shoving, or trying to fight with people or things. It means they're not being nice or calm.",
+    "related": [
+      "aggressive",
+      "aggressive",
+      "aggressiveness",
+      "aggressor",
+      "aggression"
+    ]
+  },
+  "amateur": {
+    "word": "amateur",
+    "morphemes": [
+      {
+        "part": "am",
+        "type": "prefix",
+        "meaning": "not"
+      },
+      {
+        "part": "ateur",
+        "type": "root",
+        "meaning": "one who does something as a hobby or for fun"
+      }
+    ],
+    "definition": "An amateur is someone who does something like a sport or hobby just for fun, not because they're trying to be really good at it.",
+    "related": [
+      "hobbyist",
+      "novice",
+      "enthusiast",
+      "practitioner",
+      "student"
+    ]
+  },
+  "ancient": {
+    "word": "ancient",
+    "morphemes": [
+      {
+        "part": "ante",
+        "type": "prefix",
+        "meaning": "before"
+      },
+      {
+        "part": "cient",
+        "type": "root",
+        "meaning": "know, learn"
+      },
+      {
+        "part": "",
+        "type": "suffix",
+        "meaning": "adjective forming"
+      }
+    ],
+    "definition": "Ancient means something that is very, very old – like older than your grandparents and older than your great-grandparents! It's something that happened a long, long time ago.",
+    "related": [
+      "historic",
+      "vintage",
+      "primeval",
+      "earliest",
+      "past"
+    ]
+  },
+  "apparent": {
+    "word": "apparent",
+    "morphemes": [
+      {
+        "part": "appear",
+        "type": "root",
+        "meaning": "to seem or look like something"
+      },
+      {
+        "part": "ance",
+        "type": "suffix",
+        "meaning": "a state or condition of"
+      }
+    ],
+    "definition": "When something looks like it is true or real, even if it isn't. It means something seems to be the case.",
+    "related": [
+      "appearance",
+      "apparentness",
+      "appear",
+      "preappear",
+      "declare"
+    ]
+  },
+  "appreciate": {
+    "word": "appreciate",
+    "morphemes": [
+      {
+        "part": "appreciate",
+        "type": "prefix",
+        "meaning": "to show gratitude or value"
+      },
+      {
+        "part": "appreciate",
+        "type": "root",
+        "meaning": "to value or esteem"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "past tense verb form"
+      }
+    ],
+    "definition": "To appreciate means to know how much you value something or someone, like when you say 'thank you' because you feel grateful.",
+    "related": [
+      "appreciative",
+      "appreciation",
+      "estimate",
+      "value",
+      "grateful"
+    ]
+  },
+  "attached": {
+    "word": "attached",
+    "morphemes": [
+      {
+        "part": "at",
+        "type": "suffix",
+        "meaning": "used to indicate a connection or relationship"
+      },
+      {
+        "part": "tached",
+        "type": "root",
+        "meaning": "to fasten or join together"
+      }
+    ],
+    "definition": "Attached means something is connected to something else, like glue holding paper to cardboard.",
+    "related": [
+      "attach",
+      "attachment",
+      "fasten",
+      "connected",
+      "joining"
+    ]
+  },
+  "available": {
+    "word": "available",
+    "morphemes": [
+      {
+        "part": "avail",
+        "type": "root",
+        "meaning": "to be accessible or obtainable"
+      },
+      {
+        "part": "able",
+        "type": "suffix",
+        "meaning": "indicates a quality or state"
+      }
+    ],
+    "definition": "It means that something is ready and you can use it or have it.",
+    "related": [
+      "available",
+      "usable",
+      "capable",
+      "accessible",
+      "possible"
+    ]
+  },
+  "average": {
+    "word": "average",
+    "morphemes": [
+      {
+        "part": "aver",
+        "type": "root",
+        "meaning": "to come to a result, to equalize"
+      },
+      {
+        "part": "age",
+        "type": "suffix",
+        "meaning": "one who does something"
+      }
+    ],
+    "definition": "Average means finding the middle number when you have a bunch of numbers and want to find the one that's in the middle.",
+    "related": [
+      "average",
+      "averting",
+      "averts",
+      "aver",
+      "averager"
+    ]
+  },
+  "awkward": {
+    "word": "awkward",
+    "morphemes": [
+      {
+        "part": "awk",
+        "type": "root",
+        "meaning": "strange, unusual"
+      },
+      {
+        "part": "ward",
+        "type": "suffix",
+        "meaning": "a direction or tendency"
+      }
+    ],
+    "definition": "Awkward means feeling or looking uncomfortable or clumsy, like when you don't know what to say or do in a social situation.",
+    "related": [
+      "strange",
+      "uncomfortable",
+      "clumsy",
+      "hesitant",
+      "diffident"
+    ]
+  },
+  "bargain": {
+    "word": "bargain",
+    "morphemes": [
+      {
+        "part": "barg-",
+        "type": "prefix",
+        "meaning": "to obtain something at a low price"
+      },
+      {
+        "part": "ain",
+        "type": "suffix",
+        "meaning": "a noun indicating something obtained cheaply"
+      }
+    ],
+    "definition": "A bargain is something you get for a really good price, like a good deal!",
+    "related": [
+      "deal",
+      "purchase",
+      "discount",
+      "trade",
+      "purchase"
+    ]
+  },
+  "bruise": {
+    "word": "bruise",
+    "morphemes": [
+      {
+        "part": "bruise",
+        "type": "root",
+        "meaning": "to swell or discolour due to injury"
+      },
+      {
+        "part": "un",
+        "type": "prefix",
+        "meaning": "not"
+      }
+    ],
+    "definition": "A bruise is what happens to your skin when small blood vessels under the surface get broken, and the blood leaks out, making a dark spot.",
+    "related": [
+      "injury",
+      "wound",
+      "hematoma",
+      "discolor",
+      "inflammation"
+    ]
+  },
+  "category": {
+    "word": "category",
+    "morphemes": [
+      {
+        "part": "cate",
+        "type": "root",
+        "meaning": "relating to a particular subject or area"
+      },
+      {
+        "part": "gory",
+        "type": "root",
+        "meaning": "group, class"
+      },
+      {
+        "part": "y",
+        "type": "suffix",
+        "meaning": "noun forming suffix, indicating a group or class"
+      }
+    ],
+    "definition": "A category is like a group of things that are similar to each other, like a group of animals or a group of books.",
+    "related": [
+      "genre",
+      "category",
+      "sort",
+      "group",
+      "division"
+    ]
+  },
+  "cemetery": {
+    "word": "cemetery",
+    "morphemes": [
+      {
+        "part": "cemet",
+        "type": "root",
+        "meaning": "relating to burial"
+      },
+      {
+        "part": "ery",
+        "type": "suffix",
+        "meaning": "a place"
+      }
+    ],
+    "definition": "A cemetery is a place where people are buried.",
+    "related": [
+      "grave",
+      "burial",
+      "tombs",
+      "funeral",
+      "memorial"
+    ]
+  },
+  "committee": {
+    "word": "committee",
+    "morphemes": [
+      {
+        "part": "com",
+        "type": "prefix",
+        "meaning": "together"
+      },
+      {
+        "part": "mit",
+        "type": "root",
+        "meaning": "to send"
+      },
+      {
+        "part": "tee",
+        "type": "suffix",
+        "meaning": "one who does something"
+      }
+    ],
+    "definition": "A committee is a group of people who get together to talk about something and make decisions.",
+    "related": [
+      "meeting",
+      "member",
+      "discussion",
+      "group",
+      "assembly"
+    ]
+  },
+  "communicate": {
+    "word": "communicate",
+    "morphemes": [
+      {
+        "part": "com",
+        "type": "prefix",
+        "meaning": "together"
+      },
+      {
+        "part": "municate",
+        "type": "root",
+        "meaning": "to send or transmit"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "an action or process"
+      }
+    ],
+    "definition": "To communicate means to share your thoughts and ideas with others, like talking or writing.",
+    "related": [
+      "communicate",
+      "communication",
+      "communicated",
+      "communicating",
+      "communicable"
+    ]
+  },
+  "community": {
+    "word": "community",
+    "morphemes": [
+      {
+        "part": "com",
+        "type": "prefix",
+        "meaning": "together"
+      },
+      {
+        "part": "munit",
+        "type": "root",
+        "meaning": "unit, part"
+      },
+      {
+        "part": "y",
+        "type": "suffix",
+        "meaning": "indicating a state or quality"
+      }
+    ],
+    "definition": "A community is a group of people who live near each other and help each other out.",
+    "related": [
+      "community",
+      "communities",
+      "common",
+      "moment",
+      "commitment"
+    ]
+  },
+  "competition": {
+    "word": "competition",
+    "morphemes": [
+      {
+        "part": "comp",
+        "type": "prefix",
+        "meaning": "together, make up"
+      },
+      {
+        "part": "petere",
+        "type": "root",
+        "meaning": "to strive, to attempt"
+      },
+      {
+        "part": " -tion",
+        "type": "suffix",
+        "meaning": "a state or action resulting from"
+      }
+    ],
+    "definition": "Competition is when people or teams try to beat each other to win something, like a game or a prize.",
+    "related": [
+      "competitive",
+      "competitor",
+      "competition",
+      "competent",
+      "compete"
+    ]
+  },
+  "conscience": {
+    "word": "conscience",
+    "morphemes": [
+      {
+        "part": "con",
+        "type": "prefix",
+        "meaning": "with"
+      },
+      {
+        "part": "science",
+        "type": "root",
+        "meaning": "knowledge, understanding"
+      },
+      {
+        "part": "–ience",
+        "type": "suffix",
+        "meaning": "noun forming suffix denoting a state, quality, or action"
+      }
+    ],
+    "definition": "It's like your inner voice that tells you what's right and wrong, and helps you make good choices.",
+    "related": [
+      "conscious",
+      "conscientious",
+      "science",
+      "subconscious",
+      "principle"
+    ]
+  },
+  "conscious": {
+    "word": "conscious",
+    "morphemes": [
+      {
+        "part": "con",
+        "type": "prefix",
+        "meaning": "with"
+      },
+      {
+        "part": "scious",
+        "type": "root",
+        "meaning": "aware, mindful"
+      }
+    ],
+    "definition": "Being aware of what's happening around you and what you're thinking and feeling.",
+    "related": [
+      "conscious",
+      "consciousness",
+      "unconscious",
+      "consciousness",
+      "recognize"
+    ]
+  },
+  "controversy": {
+    "word": "controversy",
+    "morphemes": [
+      {
+        "part": "contro-",
+        "type": "prefix",
+        "meaning": "against, opposing"
+      },
+      {
+        "part": "versy",
+        "type": "root",
+        "meaning": "to turn, dispute"
+      },
+      {
+        "part": "-ity",
+        "type": "suffix",
+        "meaning": "state, condition"
+      }
+    ],
+    "definition": "Controversy means when people disagree strongly about something and it causes a lot of arguments and debate.",
+    "related": [
+      "contention",
+      "argument",
+      "dispute",
+      "debate",
+      "conflict"
+    ]
+  },
+  "convenience": {
+    "word": "convenience",
+    "morphemes": [
+      {
+        "part": "con",
+        "type": "prefix",
+        "meaning": "together, with"
+      },
+      {
+        "part": "venience",
+        "type": "root",
+        "meaning": "facility, ease, comfort"
+      },
+      {
+        "part": "ience",
+        "type": "suffix",
+        "meaning": "a state of being"
+      }
+    ],
+    "definition": "Convenience means something that makes things easier or more comfortable for you.",
+    "related": [
+      "convenient",
+      "conveniently",
+      "convenables",
+      "unconvenient",
+      "convenience store"
+    ]
+  },
+  "correspond": {
+    "word": "correspond",
+    "morphemes": [
+      {
+        "part": "cor",
+        "type": "root",
+        "meaning": "run, flow"
+      },
+      {
+        "part": "respond",
+        "type": "root",
+        "meaning": "answer, react"
+      },
+      {
+        "part": "",
+        "type": "suffix",
+        "meaning": "verb form"
+      }
+    ],
+    "definition": "To correspond means to send something to someone and they send something back, like exchanging letters or emails.",
+    "related": [
+      "respond",
+      "correspondence",
+      "response",
+      "reaction",
+      "corresponding"
+    ]
+  },
+  "criticise": {
+    "word": "criticise",
+    "morphemes": [
+      {
+        "part": "crit",
+        "type": "root",
+        "meaning": "to examine closely and judgmentally"
+      },
+      {
+        "part": "ise",
+        "type": "suffix",
+        "meaning": "to make or become"
+      }
+    ],
+    "definition": "To say what you think is wrong with something, especially when you are giving an opinion.",
+    "related": [
+      "critic",
+      "criticize",
+      "criticism",
+      "uncriticize",
+      "critique"
+    ]
+  },
+  "curiosity": {
+    "word": "curiosity",
+    "morphemes": [
+      {
+        "part": "cur",
+        "type": "prefix",
+        "meaning": "related to or concerning"
+      },
+      {
+        "part": "ious",
+        "type": "suffix",
+        "meaning": "having the quality of"
+      },
+      {
+        "part": "ity",
+        "type": "suffix",
+        "meaning": "the quality or state of being"
+      }
+    ],
+    "definition": "Curiosity means wanting to know or learn about something new and interesting.",
+    "related": [
+      "curious",
+      "inquisitive",
+      "investigate",
+      "questioning",
+      "exploration"
+    ]
+  },
+  "definite": {
+    "word": "definite",
+    "morphemes": [
+      {
+        "part": "de",
+        "type": "prefix",
+        "meaning": "removing or taking away"
+      },
+      {
+        "part": "finite",
+        "type": "root",
+        "meaning": "limited in size or extent; having an end"
+      },
+      {
+        "part": "",
+        "type": "suffix",
+        "meaning": ""
+      }
+    ],
+    "definition": "Something is definite if it is certain and true – you know for sure it’s real and won’t change!",
+    "related": [
+      "definite",
+      "definition",
+      "definite",
+      "indefinite",
+      "undefinite"
+    ]
+  },
+  "desperate": {
+    "word": "desperate",
+    "morphemes": [
+      {
+        "part": "de",
+        "type": "prefix",
+        "meaning": "removal, negation"
+      },
+      {
+        "part": "sperate",
+        "type": "root",
+        "meaning": "to hope, to trust"
+      },
+      {
+        "part": " -ed",
+        "type": "suffix",
+        "meaning": "past tense marker"
+      }
+    ],
+    "definition": "When someone is desperate, they're really, really worried and want something badly because they feel like they have no other choice.",
+    "related": [
+      "despair",
+      "hopeful",
+      "hopeless",
+      "urgent",
+      "anxious"
+    ]
+  },
+  "determined": {
+    "word": "determined",
+    "morphemes": [
+      {
+        "part": "determiner",
+        "type": "prefix",
+        "meaning": "specifies a noun"
+      },
+      {
+        "part": "termine",
+        "type": "root",
+        "meaning": "to finish or end"
+      },
+      {
+        "part": "ed",
+        "type": "suffix",
+        "meaning": "past tense marker"
+      }
+    ],
+    "definition": "Determined means you're really, really sure about something and won't give up, even if it's hard!",
+    "related": [
+      "determinedly",
+      "determination",
+      "terminate",
+      "terminal",
+      "terminating"
+    ]
+  },
+  "develop": {
+    "word": "develop",
+    "morphemes": [
+      {
+        "part": "de",
+        "type": "prefix",
+        "meaning": "removal, taking away"
+      },
+      {
+        "part": "velop",
+        "type": "root",
+        "meaning": "to create, form, or grow"
+      },
+      {
+        "part": " -ment",
+        "type": "suffix",
+        "meaning": "a state or process resulting from an action"
+      }
+    ],
+    "definition": "To develop means to grow or change, like building something new or getting better at something.",
+    "related": [
+      "develop",
+      "development",
+      "developing",
+      "developed",
+      "undevelop"
+    ]
+  },
+  "dictionary": {
+    "word": "dictionary",
+    "morphemes": [
+      {
+        "part": "dic",
+        "type": "prefix",
+        "meaning": "relating to speaking or speaking ability"
+      },
+      {
+        "part": "tion",
+        "type": "root",
+        "meaning": "the act or process of doing something"
+      },
+      {
+        "part": "ary",
+        "type": "suffix",
+        "meaning": "relating to or denoting"
+      }
+    ],
+    "definition": "A dictionary is like a big book that tells you the meaning of words and how to spell them.",
+    "related": [
+      "vocabulary",
+      "lexicon",
+      "glossary",
+      "terminology",
+      "translation"
+    ]
+  },
+  "disastrous": {
+    "word": "disastrous",
+    "morphemes": [
+      {
+        "part": "dis",
+        "type": "prefix",
+        "meaning": "not, opposite of"
+      },
+      {
+        "part": "astrous",
+        "type": "root",
+        "meaning": "relating to stars, fate"
+      },
+      {
+        "part": "-ful",
+        "type": "suffix",
+        "meaning": "full of"
+      }
+    ],
+    "definition": "When something goes really, really badly and causes a lot of damage or problems.",
+    "related": [
+      "disappointing",
+      "destructive",
+      "unfortunate",
+      "misfortune",
+      "bad"
+    ]
+  },
+  "embarrass": {
+    "word": "embarrass",
+    "morphemes": [
+      {
+        "part": "em",
+        "type": "prefix",
+        "meaning": "intensive marker, emphasizes the following word"
+      },
+      {
+        "part": "barrass",
+        "type": "root",
+        "meaning": "to make or become distressed or uncomfortable"
+      },
+      {
+        "part": "ass",
+        "type": "suffix",
+        "meaning": "past participle"
+      }
+    ],
+    "definition": "Embarrass means to feel awkward or ashamed because something silly or uncomfortable has happened.",
+    "related": [
+      "embarrassed",
+      "embarrassing",
+      "barrass",
+      "unembarrassed",
+      "embarrassment"
+    ]
+  },
+  "environment": {
+    "word": "environment",
+    "morphemes": [
+      {
+        "part": "en",
+        "type": "prefix",
+        "meaning": "surrounding; surrounding things"
+      },
+      {
+        "part": "viron",
+        "type": "root",
+        "meaning": "surroundings; world"
+      },
+      {
+        "part": "ment",
+        "type": "suffix",
+        "meaning": "a state or action"
+      }
+    ],
+    "definition": "The environment is everything around us – like the air, water, land, and plants and animals – that affects us and we affect.",
+    "related": [
+      "environmentalist",
+      "environmental",
+      "environmentally",
+      "environment",
+      "environments"
+    ]
+  },
+  "equip": {
+    "word": "equip",
+    "morphemes": [
+      {
+        "part": "equip",
+        "type": "root",
+        "meaning": "To provide with necessary equipment"
+      },
+      {
+        "part": "equi-",
+        "type": "prefix",
+        "meaning": "Equal or with"
+      }
+    ],
+    "definition": "To give someone or something what they need to do a job or activity, like giving a soldier a gun and helmet.",
+    "related": [
+      "equipments",
+      "equipping",
+      "equalize",
+      "equitable",
+      "equilibrium"
+    ]
+  },
+  "equipped": {
+    "word": "equipped",
+    "morphemes": [
+      {
+        "part": "equip",
+        "type": "root",
+        "meaning": "to supply with the necessary items for a particular purpose"
+      },
+      {
+        "part": " -ed",
+        "type": "suffix",
+        "meaning": "past tense marker"
+      }
+    ],
+    "definition": "When something is equipped, it means it has everything it needs to do a job or be ready for something.",
+    "related": [
+      "equip",
+      "equippedness",
+      "equipping",
+      "unequipped",
+      "re-equip"
+    ]
+  },
+  "especially": {
+    "word": "especially",
+    "morphemes": [
+      {
+        "part": "espec",
+        "type": "root",
+        "meaning": "exist, be"
+      },
+      {
+        "part": "al",
+        "type": "suffix",
+        "meaning": "used to express a quality or attribute"
+      }
+    ],
+    "definition": "It means to do something or be something in a special or particular way.",
+    "related": [
+      "special",
+      "especially",
+      "existence",
+      "actual",
+      "similar"
+    ]
+  },
+  "exaggerate": {
+    "word": "exaggerate",
+    "morphemes": [
+      {
+        "part": "ex",
+        "type": "prefix",
+        "meaning": "outward, beyond"
+      },
+      {
+        "part": "aggerate",
+        "type": "root",
+        "meaning": "to gather, collect"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "past tense verb form"
+      }
+    ],
+    "definition": "To make something seem bigger, better, or more important than it really is, often by saying or doing too much.",
+    "related": [
+      "exaggerated",
+      "exaggerating",
+      "exaggeration",
+      "overstate",
+      "embellish"
+    ]
+  },
+  "excellent": {
+    "word": "excellent",
+    "morphemes": [
+      {
+        "part": "ex",
+        "type": "prefix",
+        "meaning": "out, away from"
+      },
+      {
+        "part": "cellent",
+        "type": "root",
+        "meaning": "to excel, to be outstanding"
+      },
+      {
+        "part": "ent",
+        "type": "suffix",
+        "meaning": "adverb, indicating manner"
+      }
+    ],
+    "definition": "Excellent means something is really, really good – better than just good!",
+    "related": [
+      "excel",
+      "excellence",
+      "celebrate",
+      "sentence",
+      "benefit"
+    ]
+  },
+  "existence": {
+    "word": "existence",
+    "morphemes": [
+      {
+        "part": "ex",
+        "type": "prefix",
+        "meaning": "out, away from"
+      },
+      {
+        "part": "ist",
+        "type": "root",
+        "meaning": "to be, to exist"
+      },
+      {
+        "part": "ence",
+        "type": "suffix",
+        "meaning": "state, condition"
+      }
+    ],
+    "definition": "Existence means being real or actually existing, not just something you imagine.",
+    "related": [
+      "exist",
+      "existence",
+      "instance",
+      "resistant",
+      "resistant"
+    ]
+  },
+  "explanation": {
+    "word": "explanation",
+    "morphemes": [
+      {
+        "part": "ex",
+        "type": "prefix",
+        "meaning": "out, away from"
+      },
+      {
+        "part": "plan",
+        "type": "root",
+        "meaning": "a careful thought about how to do something"
+      },
+      {
+        "part": "ation",
+        "type": "suffix",
+        "meaning": "the act of doing something"
+      }
+    ],
+    "definition": "An explanation is when you tell someone why something happened or how something works, usually in a clear and easy-to-understand way.",
+    "related": [
+      "explain",
+      "explanation",
+      "planning",
+      "plan",
+      "planner"
+    ]
+  },
+  "familiar": {
+    "word": "familiar",
+    "morphemes": [
+      {
+        "part": "fam",
+        "type": "root",
+        "meaning": "to be known, to be acquainted with"
+      },
+      {
+        "part": "iliar",
+        "type": "suffix",
+        "meaning": "having acquaintance with, being well-known"
+      }
+    ],
+    "definition": "When something is familiar, it means you know it really well and you're comfortable with it.",
+    "related": [
+      "familiarity",
+      "famously",
+      "family",
+      "familiarize",
+      "familiar"
+    ]
+  },
+  "foreign": {
+    "word": "foreign",
+    "morphemes": [
+      {
+        "part": "fore",
+        "type": "prefix",
+        "meaning": "before"
+      },
+      {
+        "part": "ign",
+        "type": "root",
+        "meaning": "to make burn"
+      },
+      {
+        "part": " -al",
+        "type": "suffix",
+        "meaning": "relating to"
+      }
+    ],
+    "definition": "Foreign means something that comes from a country other than your own.",
+    "related": [
+      "international",
+      "native",
+      "local",
+      "exotic",
+      "remote"
+    ]
+  },
+  "forty": {
+    "word": "forty",
+    "morphemes": [
+      {
+        "part": "fort",
+        "type": "root",
+        "meaning": "twenty times ten"
+      },
+      {
+        "part": "y",
+        "type": "suffix",
+        "meaning": "plural marker"
+      }
+    ],
+    "definition": "Forty means the number 40, which is forty times one.",
+    "related": [
+      "forty-two",
+      "forty-first",
+      "forty-five",
+      "fortieth",
+      "forty-something"
+    ]
+  },
+  "frequently": {
+    "word": "frequently",
+    "morphemes": [
+      {
+        "part": "freq",
+        "type": "root",
+        "meaning": "to occur or happen often"
+      },
+      {
+        "part": "uent",
+        "type": "suffix",
+        "meaning": "adverb - regularly or repeatedly"
+      }
+    ],
+    "definition": "Frequently means something happens or is done a lot.",
+    "related": [
+      "regularly",
+      "often",
+      "repeatedly",
+      "occasionally",
+      "commonly"
+    ]
+  },
+  "government": {
+    "word": "government",
+    "morphemes": [
+      {
+        "part": "govern",
+        "type": "root",
+        "meaning": "to control or direct"
+      },
+      {
+        "part": "ment",
+        "type": "suffix",
+        "meaning": "a state or condition"
+      }
+    ],
+    "definition": "Government is when a group of people makes and follows rules for a country or town, like a team working together.",
+    "related": [
+      "governance",
+      "governmental",
+      "governmental",
+      "overrule",
+      "regulate"
+    ]
+  },
+  "guarantee": {
+    "word": "guarantee",
+    "morphemes": [
+      {
+        "part": "guar",
+        "type": "root",
+        "meaning": "ensure, assure"
+      },
+      {
+        "part": "antee",
+        "type": "suffix",
+        "meaning": "promise, guarantee"
+      }
+    ],
+    "definition": "To guarantee means to promise something will definitely happen or be true.",
+    "related": [
+      "assurance",
+      "warranty",
+      "certainty",
+      "security",
+      "validate"
+    ]
+  },
+  "harass": {
+    "word": "harass",
+    "morphemes": [
+      {
+        "part": "har",
+        "type": "root",
+        "meaning": "to bother or annoy"
+      },
+      {
+        "part": "ass",
+        "type": "root",
+        "meaning": "to disturb repeatedly"
+      }
+    ],
+    "definition": "To bother someone a lot, usually in a way that makes them feel upset or scared.",
+    "related": [
+      "harried",
+      "harassment",
+      "harbinger",
+      "harbor",
+      "hazard"
+    ]
+  },
+  "hindrance": {
+    "word": "hindrance",
+    "morphemes": [
+      {
+        "part": "hind",
+        "type": "root",
+        "meaning": "to push or hold back"
+      },
+      {
+        "part": "ance",
+        "type": "suffix",
+        "meaning": "a state or condition of"
+      }
+    ],
+    "definition": "Hindrance means something that stops you from doing something or makes it harder.",
+    "related": [
+      "obstacle",
+      "barrier",
+      "impediment",
+      "difficulty",
+      "detriment"
+    ]
+  },
+  "identity": {
+    "word": "identity",
+    "morphemes": [
+      {
+        "part": "ident",
+        "type": "root",
+        "meaning": "to recognize or distinguish"
+      },
+      {
+        "part": "ity",
+        "type": "suffix",
+        "meaning": "a state or quality"
+      }
+    ],
+    "definition": "Identity is like who you are – your special characteristics and how you stand out from everyone else.",
+    "related": [
+      "identify",
+      "identical",
+      "recognition",
+      "identity",
+      "distinct"
+    ]
+  },
+  "immediate": {
+    "word": "immediate",
+    "morphemes": [
+      {
+        "part": "im",
+        "type": "prefix",
+        "meaning": "not"
+      },
+      {
+        "part": "mediate",
+        "type": "root",
+        "meaning": "to be in the middle, to act as an intermediary"
+      },
+      {
+        "part": "ly",
+        "type": "suffix",
+        "meaning": "adverb, modifying the adjective"
+      }
+    ],
+    "definition": "Immediate means happening or done very quickly, right now – like instantly!",
+    "related": [
+      "immediate",
+      "mediate",
+      "impartial",
+      "imminent",
+      "impersonal"
+    ]
+  },
+  "immediately": {
+    "word": "immediately",
+    "morphemes": [
+      {
+        "part": "imme",
+        "type": "prefix",
+        "meaning": "in the present time; not delayed"
+      },
+      {
+        "part": "diate",
+        "type": "root",
+        "meaning": "to do; to happen"
+      },
+      {
+        "part": "ly",
+        "type": "suffix",
+        "meaning": "expressing manner or quality"
+      }
+    ],
+    "definition": "Immediately means right now, without waiting or taking any time at all.",
+    "related": [
+      "instant",
+      "prompt",
+      "direct",
+      "swift",
+      "fast"
+    ]
+  },
+  "individual": {
+    "word": "individual",
+    "morphemes": [
+      {
+        "part": "ind",
+        "type": "prefix",
+        "meaning": "within, inner"
+      },
+      {
+        "part": "ividual",
+        "type": "root",
+        "meaning": "person"
+      },
+      {
+        "part": "ual",
+        "type": "suffix",
+        "meaning": "one"
+      }
+    ],
+    "definition": "An individual is just one person, like you or me!",
+    "related": [
+      "individual",
+      "individualism",
+      "individualize",
+      "individuality",
+      "individually"
+    ]
+  },
+  "interfere": {
+    "word": "interfere",
+    "morphemes": [
+      {
+        "part": "inter",
+        "type": "prefix",
+        "meaning": "between"
+      },
+      {
+        "part": "fer",
+        "type": "root",
+        "meaning": "to disturb or touch"
+      },
+      {
+        "part": "e",
+        "type": "suffix",
+        "meaning": "verb forming"
+      }
+    ],
+    "definition": "When someone or something gets in the way and stops you from doing something, or tries to change what you're doing.",
+    "related": [
+      "interrupt",
+      "interact",
+      "interpose",
+      "intervene",
+      "interruption"
+    ]
+  },
+  "interrupt": {
+    "word": "interrupt",
+    "morphemes": [
+      {
+        "part": "inter",
+        "type": "prefix",
+        "meaning": "between"
+      },
+      {
+        "part": "rupt",
+        "type": "root",
+        "meaning": "to break"
+      },
+      {
+        "part": " -tion",
+        "type": "suffix",
+        "meaning": "a state or action resulting from"
+      }
+    ],
+    "definition": "When you interrupt someone, you stop them from talking or doing something.",
+    "related": [
+      "interruption",
+      "rupture",
+      "interrupting",
+      "intervene",
+      "rupt"
+    ]
+  },
+  "language": {
+    "word": "language",
+    "morphemes": [
+      {
+        "part": "lang",
+        "type": "prefix",
+        "meaning": "related to communication"
+      },
+      {
+        "part": "uage",
+        "type": "root",
+        "meaning": "the system of sounds and words used by a community"
+      }
+    ],
+    "definition": "Language is a way we use words and sounds to talk to each other and share our thoughts and ideas.",
+    "related": [
+      "communicate",
+      "conversation",
+      "vocabulary",
+      "speech",
+      "grammar"
+    ]
+  },
+  "leisure": {
+    "word": "leisure",
+    "morphemes": [
+      {
+        "part": "leis",
+        "type": "root",
+        "meaning": "to rest or relax"
+      },
+      {
+        "part": "ure",
+        "type": "suffix",
+        "meaning": "a state or quality of being"
+      }
+    ],
+    "definition": "Leisure means having free time to do things you enjoy, like playing games, reading, or spending time with your family.",
+    "related": [
+      "relax",
+      "recreation",
+      "holiday",
+      "pastime",
+      "free"
+    ]
+  },
+  "lightning": {
+    "word": "lightning",
+    "morphemes": [
+      {
+        "part": "light",
+        "type": "root",
+        "meaning": "source of illumination; brightness"
+      },
+      {
+        "part": "ning",
+        "type": "suffix",
+        "meaning": "denoting a state or quality"
+      }
+    ],
+    "definition": "Lightning is a flash of electricity that happens in the sky during a storm.",
+    "related": [
+      "light",
+      "night",
+      "shine",
+      "bright",
+      "lightning bolt"
+    ]
+  },
+  "marvellous": {
+    "word": "marvellous",
+    "morphemes": [
+      {
+        "part": "mar",
+        "type": "root",
+        "meaning": "wonderful, admirable"
+      },
+      {
+        "part": "vell",
+        "type": "root",
+        "meaning": "excellent"
+      },
+      {
+        "part": "ous",
+        "type": "suffix",
+        "meaning": "expressing a quality or state"
+      }
+    ],
+    "definition": "Something that is 'marvellous' is incredibly amazing and wonderful!",
+    "related": [
+      "marvelous",
+      "marvel",
+      "valuable",
+      "verbose",
+      "excellence"
+    ]
+  },
+  "mischievous": {
+    "word": "mischievous",
+    "morphemes": [
+      {
+        "part": "mis-",
+        "type": "prefix",
+        "meaning": "bad, wrongly"
+      },
+      {
+        "part": "chiev",
+        "type": "root",
+        "meaning": "to strive, attempt"
+      },
+      {
+        "part": "-ous",
+        "type": "suffix",
+        "meaning": "full of, characterized by"
+      }
+    ],
+    "definition": "Someone who is mischievous is playful and likes to cause a little bit of trouble or do silly things.",
+    "related": [
+      "mischief",
+      "chieftain",
+      "serious",
+      "disagreeable",
+      "deceitful"
+    ]
+  },
+  "muscle": {
+    "word": "muscle",
+    "morphemes": [
+      {
+        "part": "mus",
+        "type": "root",
+        "meaning": "relating to the form or structure of something"
+      },
+      {
+        "part": "cle",
+        "type": "suffix",
+        "meaning": "relating to strength or power"
+      }
+    ],
+    "definition": "A muscle is a part of your body that helps you move, like when you lift something or run.",
+    "related": [
+      "muscleman",
+      "musclebound",
+      "muscles",
+      "muscular",
+      "musician"
+    ]
+  },
+  "necessary": {
+    "word": "necessary",
+    "morphemes": [
+      {
+        "part": "necess",
+        "type": "root",
+        "meaning": "needed for something to happen or be done"
+      },
+      {
+        "part": "ary",
+        "type": "suffix",
+        "meaning": "forming an adjective or adverb"
+      }
+    ],
+    "definition": "Something is necessary if it's absolutely needed – you have to do it or have it to make something else happen.",
+    "related": [
+      "essential",
+      "requirement",
+      "needed",
+      "vital",
+      "demanded"
+    ]
+  },
+  "neighbour": {
+    "word": "neighbour",
+    "morphemes": [
+      {
+        "part": "neigh",
+        "type": "root",
+        "meaning": "to make a horse-like sound"
+      },
+      {
+        "part": "bour",
+        "type": "suffix",
+        "meaning": "one who lives near"
+      }
+    ],
+    "definition": "A neighbour is someone who lives close by you.",
+    "related": [
+      "neighbor",
+      "border",
+      "adjacent",
+      "proximity",
+      "close"
+    ]
+  },
+  "nuisance": {
+    "word": "nuisance",
+    "morphemes": [
+      {
+        "part": "nu-",
+        "type": "prefix",
+        "meaning": "not"
+      },
+      {
+        "part": "isance",
+        "type": "root",
+        "meaning": "a thing that causes annoyance"
+      },
+      {
+        "part": "-ence",
+        "type": "suffix",
+        "meaning": "state of being"
+      }
+    ],
+    "definition": "A nuisance is something that bothers you or causes trouble, like a noisy neighbor or a messy room.",
+    "related": [
+      "annoyance",
+      "irritation",
+      "trouble",
+      "discomfort",
+      "objection"
+    ]
+  },
+  "occupy": {
+    "word": "occupy",
+    "morphemes": [
+      {
+        "part": "occu",
+        "type": "root",
+        "meaning": "to take possession of"
+      },
+      {
+        "part": "py",
+        "type": "suffix",
+        "meaning": "verb-forming suffix"
+      }
+    ],
+    "definition": "To take control of a place, usually a public space, often for a reason or protest.",
+    "related": [
+      "occupation",
+      "occupy",
+      "occupational",
+      "occupier",
+      "occupational"
+    ]
+  },
+  "occur": {
+    "word": "occur",
+    "morphemes": [
+      {
+        "part": "oc",
+        "type": "prefix",
+        "meaning": "indicating a past action"
+      },
+      {
+        "part": "curr",
+        "type": "root",
+        "meaning": "to run, happen"
+      },
+      {
+        "part": "",
+        "type": "suffix",
+        "meaning": ""
+      }
+    ],
+    "definition": "To occur means something happens or takes place.",
+    "related": [
+      "happen",
+      "take",
+      "arise",
+      "fall",
+      "result"
+    ]
+  },
+  "opportunity": {
+    "word": "opportunity",
+    "morphemes": [
+      {
+        "part": "opportun",
+        "type": "root",
+        "meaning": "favoring chance or prediction"
+      },
+      {
+        "part": "ity",
+        "type": "suffix",
+        "meaning": "state or quality of being"
+      }
+    ],
+    "definition": "An opportunity is when you have a chance to do something good or special, like a lucky opening.",
+    "related": [
+      "potential",
+      "chance",
+      "benefit",
+      "prospect",
+      "advantage"
+    ]
+  },
+  "parliament": {
+    "word": "parliament",
+    "morphemes": [
+      {
+        "part": "par",
+        "type": "prefix",
+        "meaning": "relating to"
+      },
+      {
+        "part": "lient",
+        "type": "root",
+        "meaning": "to speak or say"
+      },
+      {
+        "part": "ment",
+        "type": "suffix",
+        "meaning": "a place where something happens"
+      }
+    ],
+    "definition": "A parliament is a group of people who meet to make laws and decisions for a country.",
+    "related": [
+      "legislation",
+      "representative",
+      "council",
+      "congress",
+      "assembly"
+    ]
+  },
+  "persuade": {
+    "word": "persuade",
+    "morphemes": [
+      {
+        "part": "per",
+        "type": "prefix",
+        "meaning": "through; by means of"
+      },
+      {
+        "part": "suade",
+        "type": "root",
+        "meaning": "to advise or counsel"
+      },
+      {
+        "part": " -e",
+        "type": "suffix",
+        "meaning": "intransitive verb form"
+      }
+    ],
+    "definition": "To persuade means to try to make someone believe something or do something you want them to do.",
+    "related": [
+      "convince",
+      "influence",
+      "persuadeable",
+      "recommend",
+      "advise"
+    ]
+  },
+  "physical": {
+    "word": "physical",
+    "morphemes": [
+      {
+        "part": "phys",
+        "type": "root",
+        "meaning": "related to the body"
+      },
+      {
+        "part": "ical",
+        "type": "suffix",
+        "meaning": "relating to"
+      }
+    ],
+    "definition": "Physical means having to do with your body and its actions, like running or jumping.",
+    "related": [
+      "physicality",
+      "physics",
+      "physician",
+      "physiology",
+      "physicality"
+    ]
+  },
+  "prejudice": {
+    "word": "prejudice",
+    "morphemes": [
+      {
+        "part": "pre",
+        "type": "prefix",
+        "meaning": "before"
+      },
+      {
+        "part": "judic",
+        "type": "root",
+        "meaning": "to judge"
+      },
+      {
+        "part": "ice",
+        "type": "suffix",
+        "meaning": "a state or condition"
+      }
+    ],
+    "definition": "Prejudice means having a strong, unfair opinion about someone or something before you know them very well.",
+    "related": [
+      "judgment",
+      "judicial",
+      "judge",
+      "precaution",
+      "premeditate"
+    ]
+  },
+  "privilege": {
+    "word": "privilege",
+    "morphemes": [
+      {
+        "part": "privi",
+        "type": "prefix",
+        "meaning": "coming before, special, favored"
+      },
+      {
+        "part": "lege",
+        "type": "root",
+        "meaning": "a right, permission, rule"
+      },
+      {
+        "part": " -e",
+        "type": "suffix",
+        "meaning": "noun-forming suffix"
+      }
+    ],
+    "definition": "Privilege means having special advantages or benefits that other people don't have, like being allowed to do things others aren't.",
+    "related": [
+      "privation",
+      "legal",
+      "eligible",
+      "regulate",
+      "privy"
+    ]
+  },
+  "profession": {
+    "word": "profession",
+    "morphemes": [
+      {
+        "part": "pro",
+        "type": "prefix",
+        "meaning": "before, in front of"
+      },
+      {
+        "part": "fess",
+        "type": "root",
+        "meaning": "to pay, to reward"
+      },
+      {
+        "part": "ion",
+        "type": "suffix",
+        "meaning": "the action or process of"
+      }
+    ],
+    "definition": "A profession is a job that you do that requires special training and skills, like being a doctor or a teacher.",
+    "related": [
+      "professional",
+      "professionals",
+      "officer",
+      "service",
+      "function"
+    ]
+  },
+  "programme": {
+    "word": "programme",
+    "morphemes": [
+      {
+        "part": "pro-",
+        "type": "prefix",
+        "meaning": "acting as a prefix to modify the meaning of the root word"
+      },
+      {
+        "part": "gram",
+        "type": "root",
+        "meaning": "to record or draw"
+      },
+      {
+        "part": "-me",
+        "type": "suffix",
+        "meaning": "noun form"
+      }
+    ],
+    "definition": "A programme is like a set of instructions or a plan that tells a computer what to do or a show that tells a story.",
+    "related": [
+      "program",
+      "programming",
+      "grammatical",
+      "programmeing",
+      "diagram"
+    ]
+  },
+  "pronunciation": {
+    "word": "pronunciation",
+    "morphemes": [
+      {
+        "part": "pro",
+        "type": "prefix",
+        "meaning": "before, forward"
+      },
+      {
+        "part": "nunci",
+        "type": "root",
+        "meaning": "to speak"
+      },
+      {
+        "part": "ation",
+        "type": "suffix",
+        "meaning": "the act or process of"
+      }
+    ],
+    "definition": "Pronunciation is how you say a word. It's the sounds you make when you speak.",
+    "related": [
+      "pronounce",
+      "pronouncement",
+      "pronunciation",
+      "pronoter",
+      "pronoun"
+    ]
+  },
+  "queue": {
+    "word": "queue",
+    "morphemes": [
+      {
+        "part": "que",
+        "type": "root",
+        "meaning": "to line up"
+      },
+      {
+        "part": "ue",
+        "type": "suffix",
+        "meaning": "noun form (a line of people)"
+      }
+    ],
+    "definition": "A queue is when people stand in a line, waiting for something or someone.",
+    "related": [
+      "line",
+      "wait",
+      "order",
+      "stand",
+      "rank"
+    ]
+  },
+  "recognise": {
+    "word": "recognise",
+    "morphemes": [
+      {
+        "part": "re",
+        "type": "prefix",
+        "meaning": "again, back"
+      },
+      {
+        "part": "cognise",
+        "type": "root",
+        "meaning": "to know, understand"
+      },
+      {
+        "part": " -ise",
+        "type": "suffix",
+        "meaning": "to become, to make"
+      }
+    ],
+    "definition": "To recognise means to know something or someone when you see them, like when you recognize your friend's face.",
+    "related": [
+      "recognize",
+      "recognitable",
+      "recognisant",
+      "recognitional",
+      "recollect"
+    ]
+  },
+  "recommend": {
+    "word": "recommend",
+    "morphemes": [
+      {
+        "part": "re",
+        "type": "prefix",
+        "meaning": "again"
+      },
+      {
+        "part": "comm",
+        "type": "root",
+        "meaning": "to speak or say"
+      },
+      {
+        "part": "mend",
+        "type": "suffix",
+        "meaning": "to do"
+      }
+    ],
+    "definition": "To recommend means to tell someone that you think something is good or that they should do something.",
+    "related": [
+      "recommendation",
+      "recommendable",
+      "recommending",
+      "unrecommend",
+      "recommunication"
+    ]
+  },
+  "relevant": {
+    "word": "relevant",
+    "morphemes": [
+      {
+        "part": "re",
+        "type": "prefix",
+        "meaning": "again, back, or repeating"
+      },
+      {
+        "part": "levant",
+        "type": "root",
+        "meaning": "to rise, lift, or stand up"
+      },
+      {
+        "part": "",
+        "type": "suffix",
+        "meaning": ""
+      }
+    ],
+    "definition": "When something is relevant, it's important and connected to what you're talking about or thinking about.",
+    "related": [
+      "relevantly",
+      "reliance",
+      "rival",
+      "revival",
+      "recovery"
+    ]
+  },
+  "restaurant": {
+    "word": "restaurant",
+    "morphemes": [
+      {
+        "part": "re",
+        "type": "prefix",
+        "meaning": "again, back"
+      },
+      {
+        "part": "staur",
+        "type": "root",
+        "meaning": "table, stand"
+      },
+      {
+        "part": "ant",
+        "type": "suffix",
+        "meaning": "one who does something"
+      }
+    ],
+    "definition": "A restaurant is a place where you go to eat food with other people.",
+    "related": [
+      "restaurant",
+      "restaurantant",
+      "restauranting",
+      "staural",
+      "stauret"
+    ]
+  },
+  "rhyme": {
+    "word": "rhyme",
+    "morphemes": [
+      {
+        "part": "rh",
+        "type": "prefix",
+        "meaning": "sound"
+      },
+      {
+        "part": "yme",
+        "type": "root",
+        "meaning": "to make a similar sound"
+      }
+    ],
+    "definition": "Rhyme means when two or more words have the same ending sound.",
+    "related": [
+      "time",
+      "crime",
+      "mime",
+      "slime",
+      "prime"
+    ]
+  },
+  "rhythm": {
+    "word": "rhythm",
+    "morphemes": [
+      {
+        "part": "rhyth",
+        "type": "root",
+        "meaning": "a pattern of sound or movement"
+      },
+      {
+        "part": "m",
+        "type": "suffix",
+        "meaning": "noun"
+      }
+    ],
+    "definition": "Rhythm is a pattern of sounds or movements that feels regular and nice to listen to or watch, like music or the beat of your heart.",
+    "related": [
+      "harmony",
+      "tempo",
+      "beat",
+      "pulse",
+      "cadence"
+    ]
+  },
+  "sacrifice": {
+    "word": "sacrifice",
+    "morphemes": [
+      {
+        "part": "sacri",
+        "type": "root",
+        "meaning": "to kill or give up"
+      },
+      {
+        "part": "fice",
+        "type": "suffix",
+        "meaning": "one who performs an act"
+      }
+    ],
+    "definition": "To give something up, like time or money, for something you believe in or want.",
+    "related": [
+      "sacrifice",
+      "sacrifices",
+      "sacrificed",
+      "sacrificing",
+      "sacrificial"
+    ]
+  },
+  "secretary": {
+    "word": "secretary",
+    "morphemes": [
+      {
+        "part": "se",
+        "type": "prefix",
+        "meaning": "from"
+      },
+      {
+        "part": "cret",
+        "type": "root",
+        "meaning": "to keep, protect"
+      },
+      {
+        "part": "ary",
+        "type": "suffix",
+        "meaning": "person who does"
+      }
+    ],
+    "definition": "A secretary is a person who helps a boss or important person with their work, like making copies, answering phones, and organizing things.",
+    "related": [
+      "secretaryship",
+      "secretarylike",
+      "secret",
+      "creature",
+      "secretary"
+    ]
+  },
+  "shoulder": {
+    "word": "shoulder",
+    "morphemes": [
+      {
+        "part": "should",
+        "type": "root",
+        "meaning": "to bear a heavy weight or burden"
+      },
+      {
+        "part": "er",
+        "type": "suffix",
+        "meaning": "a person or thing that does something"
+      }
+    ],
+    "definition": "A shoulder is the part of your body where your arm joins your upper arm. It's a strong part of your body that helps you lift and carry things!",
+    "related": [
+      "burden",
+      "shoulderpad",
+      "shoulderblade",
+      "shoulderless",
+      "shouldering"
+    ]
+  },
+  "signature": {
+    "word": "signature",
+    "morphemes": [
+      {
+        "part": "sign",
+        "type": "root",
+        "meaning": "a mark or symbol used to identify or represent something"
+      },
+      {
+        "part": "a",
+        "type": "suffix",
+        "meaning": "indicating a particular style or manner"
+      }
+    ],
+    "definition": "A signature is when you sign your name to show that it’s really you and that you agree with something.",
+    "related": [
+      "signature",
+      "sign",
+      "signal",
+      "design",
+      "resign"
+    ]
+  },
+  "sincere": {
+    "word": "sincere",
+    "morphemes": [
+      {
+        "part": "sin",
+        "type": "root",
+        "meaning": "true, genuine"
+      },
+      {
+        "part": "cere",
+        "type": "root",
+        "meaning": "to exist, be"
+      },
+      {
+        "part": " -e",
+        "type": "suffix",
+        "meaning": "adjective ending"
+      }
+    ],
+    "definition": "Sincere means being real and honest – you truly mean what you say and feel.",
+    "related": [
+      "genuine",
+      "truthful",
+      "honest",
+      "real",
+      "verity"
+    ]
+  },
+  "soldier": {
+    "word": "soldier",
+    "morphemes": [
+      {
+        "part": "sold",
+        "type": "root",
+        "meaning": "to sell, trade"
+      },
+      {
+        "part": "ier",
+        "type": "suffix",
+        "meaning": "indicates a quality or state"
+      }
+    ],
+    "definition": "A soldier is someone who fights for their country in the army.",
+    "related": [
+      "sold",
+      "selling",
+      "seller",
+      "soldering",
+      "soldierly"
+    ]
+  },
+  "stomach": {
+    "word": "stomach",
+    "morphemes": [
+      {
+        "part": "st",
+        "type": "prefix",
+        "meaning": "From"
+      },
+      {
+        "part": "omach",
+        "type": "root",
+        "meaning": "Region of the body"
+      },
+      {
+        "part": "um",
+        "type": "suffix",
+        "meaning": "Noun-forming suffix"
+      }
+    ],
+    "definition": "Your stomach is a part of your body that helps you digest food, which means it breaks down the food so your body can use it for energy and growth.",
+    "related": [
+      "digest",
+      "digestion",
+      "gastric",
+      "abdomen",
+      "belly"
+    ]
+  },
+  "sufficient": {
+    "word": "sufficient",
+    "morphemes": [
+      {
+        "part": "suffi",
+        "type": "root",
+        "meaning": "to bear a burden or weight; to satisfy"
+      },
+      {
+        "part": "cient",
+        "type": "suffix",
+        "meaning": "enough; adequate"
+      }
+    ],
+    "definition": "Sufficient means having enough – it's more than enough, it’s just right!",
+    "related": [
+      "adequate",
+      "enough",
+      "sufficiently",
+      "excessive",
+      "deficient"
+    ]
+  },
+  "suggest": {
+    "word": "suggest",
+    "morphemes": [
+      {
+        "part": "suggest",
+        "type": "root",
+        "meaning": "to give an idea or thought"
+      },
+      {
+        "part": "pro-",
+        "type": "prefix",
+        "meaning": "before, in advance"
+      }
+    ],
+    "definition": "To give someone an idea or a thought about something, like when you offer a suggestion.",
+    "related": [
+      "promise",
+      "project",
+      "protect",
+      "process",
+      "produce"
+    ]
+  },
+  "symbol": {
+    "word": "symbol",
+    "morphemes": [
+      {
+        "part": "sym",
+        "type": "prefix",
+        "meaning": "with, together"
+      },
+      {
+        "part": "bol",
+        "type": "root",
+        "meaning": "throw"
+      },
+      {
+        "part": "–",
+        "type": "suffix",
+        "meaning": "a mark or figure representing something"
+      }
+    ],
+    "definition": "A symbol is like a picture or sign that stands for something else, like a heart representing love.",
+    "related": [
+      "signal",
+      "figure",
+      "image",
+      "mark",
+      "icon"
+    ]
+  },
+  "system": {
+    "word": "system",
+    "morphemes": [
+      {
+        "part": "sys",
+        "type": "prefix",
+        "meaning": "related to"
+      },
+      {
+        "part": "tem",
+        "type": "root",
+        "meaning": "heat"
+      },
+      {
+        "part": "",
+        "type": "suffix",
+        "meaning": "an organized collection"
+      }
+    ],
+    "definition": "A system is like a set of things that work together in a planned way to do something.",
+    "related": [
+      "systematic",
+      "systematicity",
+      "systems",
+      "systemize",
+      "systematical"
+    ]
+  },
+  "temperature": {
+    "word": "temperature",
+    "morphemes": [
+      {
+        "part": "temper",
+        "type": "root",
+        "meaning": "to determine, measure"
+      },
+      {
+        "part": "ature",
+        "type": "suffix",
+        "meaning": "relating to"
+      }
+    ],
+    "definition": "Temperature is like how hot or cold something feels. It measures how much energy something has.",
+    "related": [
+      "temperature",
+      "temperate",
+      "thermometer",
+      "temperatured",
+      "temper"
+    ]
+  },
+  "thorough": {
+    "word": "thorough",
+    "morphemes": [
+      {
+        "part": "thorough",
+        "type": "root",
+        "meaning": "complete, careful, or extensive"
+      },
+      {
+        "part": "th",
+        "type": "prefix",
+        "meaning": "intensifier, making the word stronger"
+      }
+    ],
+    "definition": "Thorough means doing something really well and completely, making sure you don't miss anything.",
+    "related": [
+      "thoroughly",
+      "thoroughness",
+      "threaten",
+      "theory",
+      "though"
+    ]
+  },
+  "twelfth": {
+    "word": "twelfth",
+    "morphemes": [
+      {
+        "part": "twelve",
+        "type": "root",
+        "meaning": "a number representing 12"
+      },
+      {
+        "part": "th",
+        "type": "suffix",
+        "meaning": "denotes ordinal number (1st, 2nd, 3rd, etc.)"
+      }
+    ],
+    "definition": "It means the 12th day or item in a list of things.",
+    "related": [
+      "twelfth",
+      "second",
+      "third",
+      "first",
+      "fortieth"
+    ]
+  },
+  "variety": {
+    "word": "variety",
+    "morphemes": [
+      {
+        "part": "vari",
+        "type": "root",
+        "meaning": "to change or differ"
+      },
+      {
+        "part": "ty",
+        "type": "suffix",
+        "meaning": "indicating a state or quality"
+      }
+    ],
+    "definition": "Variety means having a lot of different kinds of things or people.",
+    "related": [
+      "diverse",
+      "different",
+      "range",
+      "selection",
+      "options"
+    ]
+  },
+  "vegetable": {
+    "word": "vegetable",
+    "morphemes": [
+      {
+        "part": "vege",
+        "type": "root",
+        "meaning": "relating to plants"
+      },
+      {
+        "part": "table",
+        "type": "root",
+        "meaning": "a flat surface"
+      },
+      {
+        "part": "able",
+        "type": "suffix",
+        "meaning": "capable of"
+      }
+    ],
+    "definition": "A vegetable is a plant part that we eat, like carrots, broccoli, or potatoes.",
+    "related": [
+      "vegetation",
+      "vegetate",
+      "vegetationist",
+      "vegetarian",
+      "vegetable oil"
+    ]
+  },
+  "vehicle": {
+    "word": "vehicle",
+    "morphemes": [
+      {
+        "part": "veh",
+        "type": "root",
+        "meaning": "related to a vehicle"
+      },
+      {
+        "part": "icle",
+        "type": "suffix",
+        "meaning": "denoting a thing or instrument"
+      }
+    ],
+    "definition": "A vehicle is something that carries people or things, like a car, bus, or truck.",
+    "related": [
+      "automobile",
+      "motorcycle",
+      "transport",
+      "carriage",
+      "wagon"
+    ]
+  },
+  "yacht": {
+    "word": "yacht",
+    "morphemes": [
+      {
+        "part": "yacht",
+        "type": "root",
+        "meaning": "a large boat for pleasure"
+      }
+    ],
+    "definition": "A yacht is a fancy, comfortable boat that people use for fun and traveling on the water.",
+    "related": [
+      "ship",
+      "boat",
+      "vessel",
+      "sail",
+      "cruise"
+    ]
+  }
+}

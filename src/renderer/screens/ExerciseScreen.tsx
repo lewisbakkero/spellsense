@@ -56,9 +56,12 @@ export const ExerciseScreen: React.FC<ExerciseScreenProps> = ({
   const [wordResults, setWordResults] = useState<WordProgress[]>([]);
   // Audio-first: word is hidden until submitted
   const [wordRevealed, setWordRevealed] = useState(false);
-  // Morphology state
   const [morphology, setMorphology] = useState<MorphologyData | null>(null);
   const [morphologyLoading, setMorphologyLoading] = useState(false);
+  const [showDefinition, setShowDefinition] = useState(false);
+  const [showMorphemes, setShowMorphemes] = useState(false);
+  // Pre-fetched morphology for the next word
+  const prefetchedRef = useRef<Map<string, MorphologyData>>(new Map());
 
   const currentWord = words[currentIndex] ?? words[0];
 
@@ -72,20 +75,28 @@ export const ExerciseScreen: React.FC<ExerciseScreenProps> = ({
     if (!lessonDone && currentWord) {
       setWordRevealed(false);
       setMorphology(null);
+      setShowDefinition(false);
+      setShowMorphemes(false);
+
+      // Play audio for the current word
       doPlayAudio(currentWord.id);
+
+      // Fetch morphology — guard against stale responses
+      const wordAtFetchTime = currentWord.word;
+      if (getMorphology) {
+        setMorphologyLoading(true);
+        getMorphology(wordAtFetchTime)
+          .then((data) => {
+            // Only set if we're still on the same word
+            if (data && data.word === wordAtFetchTime.toLowerCase()) {
+              setMorphology(data);
+            }
+          })
+          .catch(() => {})
+          .finally(() => setMorphologyLoading(false));
+      }
     }
   }, [currentIndex, lessonDone]); // eslint-disable-line react-hooks/exhaustive-deps
-
-  // Fetch morphology when word is revealed
-  useEffect(() => {
-    if (wordRevealed && getMorphology && currentWord) {
-      setMorphologyLoading(true);
-      getMorphology(currentWord.word)
-        .then((data) => setMorphology(data))
-        .catch(() => setMorphology(null))
-        .finally(() => setMorphologyLoading(false));
-    }
-  }, [wordRevealed, currentWord, getMorphology]);
 
   useEffect(() => { containerRef.current?.focus(); }, [currentIndex, feedback]);
 
@@ -218,11 +229,37 @@ export const ExerciseScreen: React.FC<ExerciseScreenProps> = ({
           <p className="exercise-target-word" aria-live="polite">{currentWord.word}</p>
         )}
 
-        {/* Morpheme breakdown (shown after word is revealed) */}
-        {wordRevealed && morphologyLoading && (
-          <p className="exercise-morphology-loading" aria-live="polite">Analysing word structure…</p>
+        {/* Hint buttons + revealed panels */}
+        <div className="exercise-hints-row">
+          <button
+            className={`exercise-hint-btn ${showDefinition ? 'exercise-hint-btn--active' : ''}`}
+            onClick={() => setShowDefinition((s) => !s)}
+            aria-expanded={showDefinition}
+            aria-label="Show word meaning"
+          >
+            📖 {showDefinition ? 'Hide meaning' : 'Show meaning'}
+          </button>
+          <button
+            className={`exercise-hint-btn ${showMorphemes ? 'exercise-hint-btn--active' : ''}`}
+            onClick={() => setShowMorphemes((s) => !s)}
+            aria-expanded={showMorphemes}
+            aria-label="Show word structure"
+          >
+            🔬 {showMorphemes ? 'Hide structure' : 'Show structure'}
+          </button>
+        </div>
+
+        {showDefinition && morphologyLoading && (
+          <p className="exercise-morphology-loading">Loading meaning…</p>
         )}
-        {wordRevealed && !morphologyLoading && morphology && morphology.morphemes.length > 0 && (
+        {showDefinition && !morphologyLoading && morphology && morphology.word === currentWord.word.toLowerCase() && morphology.definition && (
+          <p className="exercise-definition">{morphology.definition}</p>
+        )}
+
+        {showMorphemes && morphologyLoading && (
+          <p className="exercise-morphology-loading">Analysing word structure…</p>
+        )}
+        {showMorphemes && !morphologyLoading && morphology && morphology.word === currentWord.word.toLowerCase() && morphology.morphemes.length > 0 && (
           <div className="exercise-morphemes" aria-label="Morpheme breakdown">
             {morphology.morphemes.map((m, i) => (
               <span key={i} className={`morpheme morpheme--${m.type}`}>
@@ -240,7 +277,7 @@ export const ExerciseScreen: React.FC<ExerciseScreenProps> = ({
           </button>
         </div>
 
-        {/* Context sentence (only after reveal) */}
+        {/* Context sentence after reveal */}
         {wordRevealed && currentWord.contextSentence && (
           <p className="exercise-context-sentence">{currentWord.contextSentence}</p>
         )}

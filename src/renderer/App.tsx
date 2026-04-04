@@ -209,17 +209,37 @@ const AdaptiveExerciseWrapper: React.FC<{
 }> = ({ lesson, wordBank, adaptiveState, onComplete }) => {
   const navigate = useNavigate();
   const [engine] = useState(() => new AdaptiveEngine(wordBank, { ...adaptiveState }));
-  const [dynamicWords, setDynamicWords] = useState<WordEntry[]>([]);
+  const [dynamicWords, setDynamicWords] = useState<WordEntry[]>(() => {
+    if (lesson && lesson.length > 0) {
+      return lesson.map((w) => ({
+        id: w.id, word: w.word, audioFile: '', contextSentence: w.contextSentence,
+      }));
+    }
+    return [];
+  });
   const relatedQueueRef = useRef<string[]>([]);
   const relatedCountRef = useRef(0);
   const morphCacheRef = useRef<Map<string, MorphologyData>>(new Map());
 
-  // Build initial word list from lesson
+  // Update dynamic words if lesson changes
   useEffect(() => {
     if (lesson && lesson.length > 0) {
       setDynamicWords(lesson.map((w) => ({
         id: w.id, word: w.word, audioFile: '', contextSentence: w.contextSentence,
       })));
+
+      // Pre-fetch morphology for ALL lesson words in background
+      const api = getApi();
+      if (api?.getMorphology) {
+        for (const w of lesson) {
+          const key = w.word.toLowerCase().trim();
+          if (!morphCacheRef.current.has(key)) {
+            api.getMorphology(w.word).then((data: MorphologyData) => {
+              if (data) morphCacheRef.current.set(key, data);
+            }).catch(() => {});
+          }
+        }
+      }
     }
   }, [lesson]);
 
@@ -241,6 +261,7 @@ const AdaptiveExerciseWrapper: React.FC<{
 
   const getMorphologyData = useCallback(async (word: string): Promise<MorphologyData | null> => {
     const key = word.toLowerCase().trim();
+    // Check local cache first (populated by batch pre-fetch)
     const cached = morphCacheRef.current.get(key);
     if (cached) return cached;
     try {
@@ -248,6 +269,7 @@ const AdaptiveExerciseWrapper: React.FC<{
       if (!api?.getMorphology) return null;
       const data = await api.getMorphology(word);
       if (data) morphCacheRef.current.set(key, data);
+      return data ?? null;
       return data;
     } catch {
       return null;
