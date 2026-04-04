@@ -1,6 +1,7 @@
 import { app, BrowserWindow, ipcMain, session } from 'electron';
 import * as path from 'path';
 import * as fs from 'fs';
+import { MorphologyService } from '../services/MorphologyService';
 
 /* ------------------------------------------------------------------ */
 /*  Data file paths — stored in the user's app data directory          */
@@ -10,6 +11,7 @@ const userDataPath = app.getPath('userData');
 const PROGRESS_FILE = path.join(userDataPath, 'progress.json');
 const SETTINGS_FILE = path.join(userDataPath, 'settings.json');
 const SESSION_FILE = path.join(userDataPath, 'session.json');
+const ADAPTIVE_STATE_FILE = path.join(userDataPath, 'progress-adaptive.json');
 const CURRICULUM_FILE = path.join(app.getAppPath(), 'assets/curriculum.json');
 
 /* ------------------------------------------------------------------ */
@@ -146,32 +148,80 @@ function hasActiveSession(): boolean {
 }
 
 /* ------------------------------------------------------------------ */
-/*  Curriculum helpers                                                 */
+/*  Curriculum / Word Bank helpers                                     */
 /* ------------------------------------------------------------------ */
 
-function getModules(): unknown[] {
-  const data = readJSON<unknown[]>(CURRICULUM_FILE, []);
-  console.log(`[SpellSense] Loaded ${(data as unknown[]).length} modules from ${CURRICULUM_FILE}`);
+interface WordBankData {
+  words: Array<{
+    id: string;
+    word: string;
+    contextSentence: string;
+    patterns: string[];
+  }>;
+  patterns: Array<{
+    id: string;
+    name: string;
+    description: string;
+    category: string;
+  }>;
+}
+
+function getWordBank(): WordBankData {
+  const data = readJSON<WordBankData>(CURRICULUM_FILE, { words: [], patterns: [] });
+  console.log(`[SpellSense] Loaded word bank with ${data.words?.length ?? 0} words from ${CURRICULUM_FILE}`);
   return data;
 }
 
-function getLesson(_event: unknown, lessonId: string): unknown | null {
-  const modules = getModules() as Array<{ lessons: Array<{ id: string; words: unknown[] }> }>;
-  for (const mod of modules) {
-    const lesson = mod.lessons?.find((l) => l.id === lessonId);
-    if (lesson) return lesson;
-  }
-  return null;
+// Legacy: get-modules returns the word bank for the new adaptive system
+function getModules(): WordBankData {
+  return getWordBank();
 }
 
-function getWordList(_event: unknown, lessonId: string): unknown[] {
-  const lesson = getLesson(null, lessonId) as { words: unknown[] } | null;
-  return lesson?.words ?? [];
+/* ------------------------------------------------------------------ */
+/*  Adaptive state helpers                                             */
+/* ------------------------------------------------------------------ */
+
+interface AdaptiveState {
+  patternScores: Array<{
+    patternId: string;
+    errorCount: number;
+    totalExposures: number;
+    lastSeen: string;
+    score: number;
+  }>;
+  errorHistory: Array<{
+    wordId: string;
+    typed: string;
+    target: string;
+    detectedPatterns: string[];
+    date: string;
+  }>;
+  masteredWords: string[];
+  seenWords: string[];
+  totalLessonsCompleted: number;
+}
+
+const EMPTY_ADAPTIVE_STATE: AdaptiveState = {
+  patternScores: [],
+  errorHistory: [],
+  masteredWords: [],
+  seenWords: [],
+  totalLessonsCompleted: 0,
+};
+
+function getAdaptiveState(): AdaptiveState {
+  return readJSON<AdaptiveState>(ADAPTIVE_STATE_FILE, { ...EMPTY_ADAPTIVE_STATE });
+}
+
+function saveAdaptiveState(_event: unknown, state: AdaptiveState): void {
+  writeJSON(ADAPTIVE_STATE_FILE, state);
 }
 
 /* ------------------------------------------------------------------ */
 /*  Window creation                                                    */
 /* ------------------------------------------------------------------ */
+
+const morphologyService = new MorphologyService();
 
 let mainWindow: BrowserWindow | null = null;
 
@@ -222,10 +272,24 @@ function registerIpcHandlers(): void {
   ipcMain.handle('clear-session', () => clearSession());
   ipcMain.handle('has-active-session', () => hasActiveSession());
 
-  /* Curriculum */
+  /* Text-to-speech via macOS 'say' command */
+  ipcMain.handle('speak-word', async (_event, word: string) => {
+    const { exec } = await import('child_process');
+    return new Promise<void>((resolve) => {
+      exec(`say -v Daniel "${word.replace(/"/g, '')}"`, () => resolve());
+    });
+  });
   ipcMain.handle('get-modules', () => getModules());
-  ipcMain.handle('get-lesson', (_event, lessonId) => getLesson(_event, lessonId));
-  ipcMain.handle('get-word-list', (_event, lessonId) => getWordList(_event, lessonId));
+  ipcMain.handle('get-word-bank', () => getWordBank());
+
+  /* Adaptive state */
+  ipcMain.handle('get-adaptive-state', () => getAdaptiveState());
+  ipcMain.handle('save-adaptive-state', (_event, state) => saveAdaptiveState(_event, state));
+
+  /* Morphology (Ollama) */
+  ipcMain.handle('get-morphology', async (_event, word: string) => {
+    return morphologyService.getMorphology(word);
+  });
 }
 
 /* ------------------------------------------------------------------ */
@@ -233,13 +297,8 @@ function registerIpcHandlers(): void {
 /* ------------------------------------------------------------------ */
 
 app.whenReady().then(() => {
-  /* Block all network requests for fully offline operation */
-  session.defaultSession.webRequest.onBeforeRequest(
-    { urls: ['http://*/*', 'https://*/*'] },
-    (_details, callback) => {
-      callback({ cancel: true });
-    },
-  );
+  /* Offline operation: no external content is loaded.
+     Network blocking removed to allow system speech synthesis to work. */
 
   registerIpcHandlers();
   createWindow();

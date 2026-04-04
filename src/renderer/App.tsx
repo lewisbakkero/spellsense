@@ -1,7 +1,6 @@
-import React, { useState, useEffect, useCallback } from 'react';
-import { HashRouter, Routes, Route, NavLink, useNavigate, useParams } from 'react-router-dom';
-import { ModuleListScreen } from './screens/ModuleListScreen';
-import { LessonListScreen } from './screens/LessonListScreen';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
+import { HashRouter, Routes, Route, NavLink, useNavigate } from 'react-router-dom';
+import { HomeScreen } from './screens/HomeScreen';
 import { ExerciseScreen } from './screens/ExerciseScreen';
 import { ProgressScreen } from './screens/ProgressScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
@@ -9,13 +8,16 @@ import { SessionResumeDialog } from './screens/SessionResumeDialog';
 import type {
   AppSettings,
   SessionState,
-  Module,
-  ModuleProgress,
-  ProgressData,
+  WordBank,
+  WordBankEntry,
+  AdaptiveState,
+  PatternScore,
   LessonResult,
   WordEntry,
 } from '../shared/types';
+import type { MorphologyData } from '../services/MorphologyService';
 import { DEFAULT_SETTINGS } from '../shared/types';
+import { AdaptiveEngine } from '../services/AdaptiveEngine';
 import './App.css';
 
 const bgClassMap: Record<string, string> = {
@@ -24,7 +26,6 @@ const bgClassMap: Record<string, string> = {
   'light-green': 'bg-light-green',
 };
 
-/** Type for the electronAPI exposed via preload */
 interface ElectronAPI {
   hasActiveSession: () => Promise<boolean>;
   loadSession: () => Promise<SessionState | null>;
@@ -32,110 +33,75 @@ interface ElectronAPI {
   saveSession: (state: SessionState) => Promise<void>;
   getSettings: () => Promise<AppSettings>;
   updateSettings: (settings: Partial<AppSettings>) => Promise<AppSettings>;
-  resetSettings: () => Promise<AppSettings>;
-  getProgress: () => Promise<ProgressData>;
-  recordLessonResult: (result: LessonResult) => Promise<ProgressData>;
-  getModules: () => Promise<Module[]>;
-  getLesson: (lessonId: string) => Promise<{ id: string; moduleId: string; words: WordEntry[] } | null>;
-  getWordList: (lessonId: string) => Promise<WordEntry[]>;
+  getProgress: () => Promise<unknown>;
+  recordLessonResult: (result: LessonResult) => Promise<unknown>;
+  getWordBank: () => Promise<WordBank>;
+  getAdaptiveState: () => Promise<AdaptiveState>;
+  saveAdaptiveState: (state: AdaptiveState) => Promise<void>;
+  getMorphology?: (word: string) => Promise<MorphologyData>;
 }
 
 function getApi(): ElectronAPI | undefined {
   return (window as { electronAPI?: ElectronAPI }).electronAPI;
 }
 
+const EMPTY_ADAPTIVE: AdaptiveState = {
+  patternScores: [], errorHistory: [], masteredWords: [], seenWords: [], totalLessonsCompleted: 0,
+};
+
 const App: React.FC = () => {
   const [settings, setSettings] = useState<AppSettings>({ ...DEFAULT_SETTINGS });
-  const [modules, setModules] = useState<Module[]>([]);
-  const [progressData, setProgressData] = useState<ProgressData | null>(null);
+  const [wordBank, setWordBank] = useState<WordBank>({ words: [], patterns: [] });
+  const [adaptiveState, setAdaptiveState] = useState<AdaptiveState>(EMPTY_ADAPTIVE);
   const [activeSession, setActiveSession] = useState<SessionState | null>(null);
   const [showResumeDialog, setShowResumeDialog] = useState(false);
   const [loaded, setLoaded] = useState(false);
+  const [currentLesson, setCurrentLesson] = useState<WordBankEntry[] | null>(null);
 
   const bgClass = bgClassMap[settings.backgroundColour] ?? 'bg-cream';
 
-  /* Load all data on mount */
   useEffect(() => {
     const api = getApi();
     if (!api) { setLoaded(true); return; }
-
     Promise.all([
       api.getSettings().catch(() => ({ ...DEFAULT_SETTINGS })),
-      api.getModules().catch(() => []),
-      api.getProgress().catch(() => null),
+      api.getWordBank().catch(() => ({ words: [], patterns: [] })),
+      api.getAdaptiveState().catch(() => EMPTY_ADAPTIVE),
       api.hasActiveSession().catch(() => false),
-    ]).then(async ([s, m, p, hasSession]) => {
+    ]).then(async ([s, wb, as_, hasSession]) => {
       setSettings(s as AppSettings);
-      setModules(m as Module[]);
-      setProgressData(p as ProgressData | null);
-
+      setWordBank(wb as WordBank);
+      setAdaptiveState(as_ as AdaptiveState);
       if (hasSession) {
         const session = await api.loadSession().catch(() => null);
-        if (session) {
-          setActiveSession(session);
-          setShowResumeDialog(true);
-        }
+        if (session) { setActiveSession(session); setShowResumeDialog(true); }
       }
       setLoaded(true);
     });
   }, []);
 
-  /* Refresh progress data */
-  const refreshProgress = useCallback(async () => {
-    const api = getApi();
-    if (!api) return;
-    const p = await api.getProgress().catch(() => null);
-    setProgressData(p);
-  }, []);
-
   const handleSettingsChange = useCallback((updated: AppSettings) => {
     setSettings(updated);
-    const api = getApi();
-    api?.updateSettings(updated);
+    getApi()?.updateSettings(updated);
   }, []);
 
-  /* Compute unlock state and module progress from real data */
-  const sortedModules = [...modules].sort((a, b) => a.order - b.order);
+  const generateLesson = useCallback(() => {
+    if (wordBank.words.length === 0) return;
+    const engine = new AdaptiveEngine(wordBank, { ...adaptiveState });
+    setCurrentLesson(engine.generateLesson());
+  }, [wordBank, adaptiveState]);
 
-  const unlockedModuleIds = new Set<string>();
-  const moduleProgressMap: Record<string, ModuleProgress> = {};
+  const persistAdaptiveState = useCallback((state: AdaptiveState) => {
+    setAdaptiveState(state);
+    setCurrentLesson(null); // clear lesson so nav works
+    getApi()?.saveAdaptiveState(state);
+  }, []);
 
-  for (let i = 0; i < sortedModules.length; i++) {
-    const mod = sortedModules[i];
-    const lessonIds = mod.lessons.map((l) => l.id);
-    const results = progressData?.lessonResults ?? [];
-
-    // Compute per-lesson best scores
-    const bestScores: number[] = [];
-    for (const lid of lessonIds) {
-      const lessonResults = results.filter((r) => r.lessonId === lid);
-      if (lessonResults.length > 0) {
-        bestScores.push(Math.max(...lessonResults.map((r) => r.accuracyScore)));
-      }
-    }
-
-    const completedLessons = bestScores.length;
-    const totalLessons = lessonIds.length;
-    const averageAccuracy = bestScores.length > 0
-      ? bestScores.reduce((s, v) => s + v, 0) / bestScores.length
-      : 0;
-    const isComplete = completedLessons === totalLessons && totalLessons > 0;
-
-    moduleProgressMap[mod.id] = { moduleId: mod.id, totalLessons, completedLessons, averageAccuracy, isComplete };
-
-    // All modules are accessible
-    unlockedModuleIds.add(mod.id);
-  }
-
-  // Build lesson results map keyed by lessonId
-  const lessonResultsMap: Record<string, LessonResult[]> = {};
-  for (const r of progressData?.lessonResults ?? []) {
-    if (!lessonResultsMap[r.lessonId]) lessonResultsMap[r.lessonId] = [];
-    lessonResultsMap[r.lessonId].push(r);
-  }
-
-  // Module lookup
-  const getModule = (moduleId: string) => modules.find((m) => m.id === moduleId);
+  const getDisplayPatternScores = useCallback((): PatternScore[] => {
+    if (wordBank.words.length === 0) return [];
+    const engine = new AdaptiveEngine(wordBank, { ...adaptiveState });
+    return engine.getPatternScores();
+  }, [wordBank, adaptiveState]);
 
   if (!loaded) {
     return <div className={`app-container ${bgClass}`}><p style={{ padding: '2rem', textAlign: 'center' }}>Loading…</p></div>;
@@ -146,54 +112,51 @@ const App: React.FC = () => {
       <div className={`app-container ${bgClass}`}>
         <nav className="app-nav" aria-label="Main navigation">
           <span className="app-nav-title">SpellSense</span>
-          <NavLink to="/">Modules</NavLink>
-          <NavLink to="/progress">Progress</NavLink>
-          <NavLink to="/settings">Settings</NavLink>
+          <NavLink to="/" onClick={() => setCurrentLesson(null)}>Home</NavLink>
+          <NavLink to="/progress" onClick={() => setCurrentLesson(null)}>Progress</NavLink>
+          <NavLink to="/settings" onClick={() => setCurrentLesson(null)}>Settings</NavLink>
         </nav>
-
         <main className="app-main">
           {showResumeDialog && activeSession && (
             <SessionResumeDialogWrapper
               session={activeSession}
               onContinue={() => setShowResumeDialog(false)}
-              onStartFresh={() => {
-                setActiveSession(null);
-                setShowResumeDialog(false);
-                getApi()?.clearSession();
-              }}
+              onStartFresh={() => { setActiveSession(null); setShowResumeDialog(false); getApi()?.clearSession(); }}
             />
           )}
-
           <Routes>
             <Route path="/" element={
-              <ModuleListScreen
-                modules={sortedModules}
-                unlockedModuleIds={unlockedModuleIds}
-                moduleProgress={moduleProgressMap}
+              <HomeScreenWithNav
+                patternScores={getDisplayPatternScores()}
+                patterns={wordBank.patterns}
+                masteredWordCount={adaptiveState.masteredWords.length}
+                totalLessonsCompleted={adaptiveState.totalLessonsCompleted}
+                onStartPractice={generateLesson}
+                currentLesson={currentLesson}
               />
             } />
-            <Route path="/module/:moduleId" element={
-              <LessonListScreen
-                getModule={getModule}
-                lessonResults={lessonResultsMap}
-              />
-            } />
-            <Route path="/exercise/:lessonId" element={
+            <Route path="/exercise" element={
               <ErrorBoundary>
-                <ExerciseScreenWrapper onLessonComplete={refreshProgress} />
+                <AdaptiveExerciseWrapper
+                  lesson={currentLesson}
+                  wordBank={wordBank}
+                  adaptiveState={adaptiveState}
+                  onComplete={persistAdaptiveState}
+                />
               </ErrorBoundary>
             } />
             <Route path="/progress" element={
               <ProgressScreen
-                modules={sortedModules}
-                moduleProgress={moduleProgressMap}
+                patternScores={getDisplayPatternScores()}
+                patterns={wordBank.patterns}
+                masteredWords={adaptiveState.masteredWords}
+                seenWords={adaptiveState.seenWords}
+                wordBank={wordBank}
+                totalLessonsCompleted={adaptiveState.totalLessonsCompleted}
               />
             } />
             <Route path="/settings" element={
-              <SettingsScreen
-                settings={settings}
-                onSettingsChange={handleSettingsChange}
-              />
+              <SettingsScreen settings={settings} onSettingsChange={handleSettingsChange} />
             } />
           </Routes>
         </main>
@@ -202,53 +165,184 @@ const App: React.FC = () => {
   );
 };
 
-/**
- * Wrapper that loads words from IPC and handles lesson completion.
- */
-const ExerciseScreenWrapper: React.FC<{ onLessonComplete: () => void }> = ({ onLessonComplete }) => {
-  const { lessonId } = useParams<{ lessonId: string }>();
-  const [words, setWords] = useState<WordEntry[]>([]);
-  const [loading, setLoading] = useState(true);
+/** Home screen that auto-navigates to exercise when lesson is generated */
+const HomeScreenWithNav: React.FC<{
+  patternScores: PatternScore[];
+  patterns: WordBank['patterns'];
+  masteredWordCount: number;
+  totalLessonsCompleted: number;
+  onStartPractice: () => void;
+  currentLesson: WordBankEntry[] | null;
+}> = ({ patternScores, patterns, masteredWordCount, totalLessonsCompleted, onStartPractice, currentLesson }) => {
+  const navigate = useNavigate();
 
+  const handleStart = () => {
+    onStartPractice();
+  };
+
+  // Navigate to exercise once lesson is generated
   useEffect(() => {
-    const api = getApi();
-    if (!api || !lessonId) { setLoading(false); return; }
-    api.getWordList(lessonId).then((w) => {
-      setWords(w ?? []);
-      setLoading(false);
-    }).catch(() => setLoading(false));
-  }, [lessonId]);
+    if (currentLesson && currentLesson.length > 0) {
+      navigate('/exercise');
+    }
+  }, [currentLesson, navigate]);
+
+  return (
+    <HomeScreen
+      patternScores={patternScores}
+      patterns={patterns}
+      masteredWordCount={masteredWordCount}
+      totalLessonsCompleted={totalLessonsCompleted}
+      onStartPractice={handleStart}
+      onPracticeWeakPatterns={handleStart}
+    />
+  );
+};
+
+const MAX_RELATED_QUEUE = 3;
+
+const AdaptiveExerciseWrapper: React.FC<{
+  lesson: WordBankEntry[] | null;
+  wordBank: WordBank;
+  adaptiveState: AdaptiveState;
+  onComplete: (state: AdaptiveState) => void;
+}> = ({ lesson, wordBank, adaptiveState, onComplete }) => {
+  const navigate = useNavigate();
+  const [engine] = useState(() => new AdaptiveEngine(wordBank, { ...adaptiveState }));
+  const [dynamicWords, setDynamicWords] = useState<WordEntry[]>([]);
+  const relatedQueueRef = useRef<string[]>([]);
+  const relatedCountRef = useRef(0);
+  const morphCacheRef = useRef<Map<string, MorphologyData>>(new Map());
+
+  // Build initial word list from lesson
+  useEffect(() => {
+    if (lesson && lesson.length > 0) {
+      setDynamicWords(lesson.map((w) => ({
+        id: w.id, word: w.word, audioFile: '', contextSentence: w.contextSentence,
+      })));
+    }
+  }, [lesson]);
+
+  const playAudio = useCallback(async (wordId: string) => {
+    const word = dynamicWords.find((w) => w.id === wordId) ??
+      (lesson ?? []).find((w) => w.id === wordId);
+    if (!word) return;
+    const api = getApi() as ElectronAPI & { speakWord?: (w: string) => Promise<void> };
+    if (api?.speakWord) {
+      await api.speakWord(word.word);
+    } else {
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(word.word);
+      utterance.lang = 'en-GB';
+      utterance.rate = 0.85;
+      window.speechSynthesis.speak(utterance);
+    }
+  }, [dynamicWords, lesson]);
+
+  const getMorphologyData = useCallback(async (word: string): Promise<MorphologyData | null> => {
+    const key = word.toLowerCase().trim();
+    const cached = morphCacheRef.current.get(key);
+    if (cached) return cached;
+    try {
+      const api = getApi();
+      if (!api?.getMorphology) return null;
+      const data = await api.getMorphology(word);
+      if (data) morphCacheRef.current.set(key, data);
+      return data;
+    } catch {
+      return null;
+    }
+  }, []);
+
+  const handleWordSubmit = useCallback((wordId: string, typed: string, correct: boolean) => {
+    engine.recordAttempt(wordId, typed, correct);
+
+    if (!correct) {
+      // Query morphology and queue related words
+      const word = dynamicWords.find((w) => w.id === wordId);
+      if (word) {
+        getMorphologyData(word.word).then((morphData) => {
+          if (!morphData || morphData.related.length === 0) return;
+
+          // Find related words that exist in the word bank
+          const wordBankLower = new Map(
+            wordBank.words.map((w) => [w.word.toLowerCase(), w])
+          );
+          const currentIds = new Set(dynamicWords.map((w) => w.id));
+
+          const relatedEntries: WordEntry[] = [];
+          for (const rel of morphData.related) {
+            if (relatedCountRef.current >= MAX_RELATED_QUEUE) break;
+            const bankEntry = wordBankLower.get(rel.toLowerCase());
+            if (bankEntry && !currentIds.has(bankEntry.id)) {
+              relatedEntries.push({
+                id: bankEntry.id,
+                word: bankEntry.word,
+                audioFile: '',
+                contextSentence: bankEntry.contextSentence,
+              });
+              currentIds.add(bankEntry.id);
+              relatedCountRef.current++;
+            }
+          }
+
+          if (relatedEntries.length > 0) {
+            relatedQueueRef.current.push(...relatedEntries.map((e) => e.id));
+            // Insert related words right after the current position in the dynamic list
+            setDynamicWords((prev) => {
+              const idx = prev.findIndex((w) => w.id === wordId);
+              if (idx < 0) return [...prev, ...relatedEntries];
+              const copy = [...prev];
+              copy.splice(idx + 1, 0, ...relatedEntries);
+              return copy;
+            });
+          }
+        }).catch(() => { /* graceful fallback */ });
+      }
+    } else {
+      // After a few related words, reset counter to return to normal adaptive selection
+      if (relatedQueueRef.current.length > 0) {
+        const justAnswered = relatedQueueRef.current.shift();
+        if (justAnswered && relatedQueueRef.current.length === 0) {
+          relatedCountRef.current = 0;
+        }
+      }
+    }
+  }, [engine, dynamicWords, wordBank, getMorphologyData]);
+
+  const handleNextRelated = useCallback(() => {
+    // This is a no-op signal — the ExerciseScreen will call advanceWord internally
+    // The dynamic word list already has related words inserted
+  }, []);
 
   const handleComplete = useCallback(async (result: LessonResult) => {
+    engine.completedLesson();
+    const newState = engine.getState();
     const api = getApi();
     if (api) {
       await api.recordLessonResult(result).catch(() => {});
       await api.clearSession().catch(() => {});
     }
-    onLessonComplete();
-  }, [onLessonComplete]);
+    onComplete(newState);
+    navigate('/');
+  }, [engine, onComplete, navigate]);
 
-  // Use Web Speech API for audio playback (works without MP3 files)
-  const playAudio = useCallback(async (wordId: string) => {
-    const word = words.find((w) => w.id === wordId);
-    if (!word) return;
-    return new Promise<void>((resolve, reject) => {
-      const utterance = new SpeechSynthesisUtterance(word.word);
-      utterance.lang = 'en-GB';
-      utterance.rate = 0.85;
-      utterance.onend = () => resolve();
-      utterance.onerror = () => reject(new Error('Speech synthesis failed'));
-      window.speechSynthesis.speak(utterance);
-    });
-  }, [words]);
+  if (!lesson || lesson.length === 0) {
+    return <p style={{ textAlign: 'center', padding: '2rem' }}>No lesson available. Go back and start a practice session.</p>;
+  }
 
-  if (loading) return <p style={{ textAlign: 'center' }}>Loading lesson…</p>;
-  if (words.length === 0) return <p style={{ textAlign: 'center' }}>No words found for this lesson.</p>;
-
-  return <ExerciseScreen words={words} playAudio={playAudio} onLessonComplete={handleComplete} />;
+  return (
+    <ExerciseScreen
+      words={dynamicWords.length > 0 ? dynamicWords : undefined}
+      playAudio={playAudio}
+      onLessonComplete={handleComplete}
+      onWordSubmit={handleWordSubmit}
+      onNextRelated={handleNextRelated}
+      getMorphology={getMorphologyData}
+      adaptiveMode={true}
+    />
+  );
 };
-
-// Need useParams for the wrapper — already imported above
 
 const SessionResumeDialogWrapper: React.FC<{
   session: SessionState;
@@ -256,37 +350,25 @@ const SessionResumeDialogWrapper: React.FC<{
   onStartFresh: () => void;
 }> = ({ session, onContinue, onStartFresh }) => {
   const navigate = useNavigate();
-  const handleContinue = () => {
-    onContinue();
-    navigate(`/exercise/${session.lessonId}`);
-  };
   return (
     <SessionResumeDialog
       session={session}
-      onContinue={handleContinue}
+      onContinue={() => { onContinue(); navigate('/exercise'); }}
       onStartFresh={onStartFresh}
     />
   );
 };
 
 class ErrorBoundary extends React.Component<{ children: React.ReactNode }, { error: Error | null }> {
-  constructor(props: { children: React.ReactNode }) {
-    super(props);
-    this.state = { error: null };
-  }
-  static getDerivedStateFromError(error: Error) {
-    return { error };
-  }
-  componentDidCatch(error: Error) {
-    console.error('[ErrorBoundary]', error);
-  }
+  constructor(props: { children: React.ReactNode }) { super(props); this.state = { error: null }; }
+  static getDerivedStateFromError(error: Error) { return { error }; }
+  componentDidCatch(error: Error) { console.error('[ErrorBoundary]', error); }
   render() {
     if (this.state.error) {
       return (
         <div style={{ padding: '2rem' }}>
           <h1>Something went wrong</h1>
           <pre style={{ fontSize: '16px', whiteSpace: 'pre-wrap' }}>{this.state.error.message}</pre>
-          <pre style={{ fontSize: '14px', whiteSpace: 'pre-wrap', color: '#888' }}>{this.state.error.stack}</pre>
         </div>
       );
     }

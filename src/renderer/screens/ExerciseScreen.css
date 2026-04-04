@@ -301,3 +301,66 @@
   outline: 3px solid var(--colour-primary);
   outline-offset: 2px;
 }
+
+/* Audio-first listen prompt */
+.exercise-listen-prompt {
+  font-size: 36px;
+  color: var(--colour-accent);
+  text-align: center;
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
+/* Morpheme breakdown display */
+.exercise-morphemes {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 0.5rem 0;
+}
+
+.morpheme {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 32px;
+  letter-spacing: 0.1em;
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.morpheme--prefix {
+  color: #2980B9;
+  border-bottom: 3px solid #2980B9;
+}
+
+.morpheme--root {
+  color: #2C3E50;
+  font-weight: bold;
+  border-bottom: 3px solid #2C3E50;
+}
+
+.morpheme--suffix {
+  color: #27AE60;
+  border-bottom: 3px solid #27AE60;
+}
+
+.morpheme-meaning {
+  display: block;
+  font-size: 16px;
+  font-weight: normal;
+  letter-spacing: normal;
+  color: #666;
+  font-style: italic;
+}
+
+.exercise-morphology-loading {
+  font-size: 20px;
+  color: #888;
+  text-align: center;
+  font-style: italic;
+}

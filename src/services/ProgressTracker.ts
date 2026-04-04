@@ -1,5 +1,5 @@
 import * as fs from 'fs';
-import { ProgressData, LessonResult, ModuleProgress, Module } from '../shared/types';
+import { ProgressData, LessonResult, ModuleProgress, Module, AdaptiveState } from '../shared/types';
 
 /**
  * Records and retrieves learner progress, stored in a local JSON file.
@@ -8,10 +8,13 @@ import { ProgressData, LessonResult, ModuleProgress, Module } from '../shared/ty
 export class ProgressTracker {
   private filePath: string;
   private modules: Module[];
+  private adaptiveFilePath: string;
 
   constructor(filePath: string, modules: Module[]) {
     this.filePath = filePath;
     this.modules = modules;
+    // Adaptive state file lives alongside the progress file
+    this.adaptiveFilePath = filePath.replace(/\.json$/, '-adaptive.json');
   }
 
   /**
@@ -124,6 +127,30 @@ export class ProgressTracker {
   }
 
   /**
+   * Loads the adaptive learning state from its JSON file.
+   * Returns a default empty state if the file doesn't exist or is corrupted.
+   */
+  getAdaptiveState(): AdaptiveState {
+    if (!fs.existsSync(this.adaptiveFilePath)) {
+      return this.emptyAdaptiveState();
+    }
+    try {
+      const raw = fs.readFileSync(this.adaptiveFilePath, 'utf-8');
+      return JSON.parse(raw) as AdaptiveState;
+    } catch {
+      console.warn(`ProgressTracker: corrupted adaptive state at ${this.adaptiveFilePath}, resetting.`);
+      return this.emptyAdaptiveState();
+    }
+  }
+
+  /**
+   * Persists the adaptive learning state to its JSON file.
+   */
+  saveAdaptiveState(state: AdaptiveState): void {
+    fs.writeFileSync(this.adaptiveFilePath, JSON.stringify(state, null, 2), 'utf-8');
+  }
+
+  /**
    * Loads progress data from the JSON file.
    * On missing file: returns empty ProgressData.
    * On corrupted JSON: logs warning, backs up file, returns empty ProgressData.
@@ -154,5 +181,15 @@ export class ProgressTracker {
 
   private emptyProgress(): ProgressData {
     return { learnerId: 'default', unlockedModules: [], lessonResults: [] };
+  }
+
+  private emptyAdaptiveState(): AdaptiveState {
+    return {
+      patternScores: [],
+      errorHistory: [],
+      masteredWords: [],
+      seenWords: [],
+      totalLessonsCompleted: 0,
+    };
   }
 }

@@ -1,0 +1,154 @@
+.home-subtitle {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.home-stats {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.home-stat-card {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  padding: 1.2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 140px;
+}
+
+.home-stat-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2d6a4f;
+}
+
+.home-stat-label {
+  font-size: 0.95rem;
+  color: #555;
+  margin-top: 0.3rem;
+}
+
+.home-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.home-start-btn {
+  font-size: 1.4rem;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 16px;
+  background: #2d6a4f;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.home-start-btn:hover,
+.home-start-btn:focus {
+  background: #1b4332;
+  outline: 3px solid #52b788;
+}
+
+.home-weak-btn {
+  font-size: 1.1rem;
+  padding: 0.9rem 2rem;
+  border: 2px solid #d4a373;
+  border-radius: 16px;
+  background: #fefae0;
+  color: #6b4226;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.home-weak-btn:hover,
+.home-weak-btn:focus {
+  background: #faedcd;
+  outline: 3px solid #d4a373;
+}
+
+.home-patterns {
+  margin-top: 1rem;
+}
+
+.home-patterns h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.home-pattern-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.home-pattern-item {
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+}
+
+.home-pattern-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+}
+
+.home-pattern-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.home-pattern-percent {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.home-pattern-bar {
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.home-pattern-bar-fill {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 0.3s ease;
+}
+
+.home-pattern-bar-fill--strong {
+  background: #52b788;
+}
+
+.home-pattern-bar-fill--moderate {
+  background: #d4a373;
+}
+
+.home-pattern-bar-fill--weak {
+  background: #e76f51;
+}
+
+.home-empty {
+  text-align: center;
+  padding: 2rem;
+  color: #555;
+}
+
+.home-empty-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}

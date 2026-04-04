@@ -1,6 +1,6 @@
 // Shared data model interfaces and types for the SpellSense App
 
-// --- Curriculum Data (bundled, read-only) ---
+// --- Legacy Curriculum Data (kept for backward compatibility) ---
 
 export interface Module {
   id: string;
@@ -24,6 +24,51 @@ export interface WordEntry {
   word: string;
   audioFile: string;
   contextSentence: string;
+}
+
+// --- Adaptive Spelling System Types ---
+
+export interface SpellingPattern {
+  id: string;
+  name: string;
+  description: string;
+  category: string;
+}
+
+export interface WordBankEntry {
+  id: string;
+  word: string;
+  contextSentence: string;
+  patterns: string[]; // pattern IDs
+}
+
+export interface WordBank {
+  words: WordBankEntry[];
+  patterns: SpellingPattern[];
+}
+
+export interface PatternScore {
+  patternId: string;
+  errorCount: number;
+  totalExposures: number;
+  lastSeen: string; // ISO date
+  score: number; // computed: errorCount / (totalExposures + smoothingFactor)
+}
+
+export interface ErrorRecord {
+  wordId: string;
+  typed: string;
+  target: string;
+  detectedPatterns: string[]; // which patterns the error matched
+  date: string;
+}
+
+export interface AdaptiveState {
+  patternScores: PatternScore[];
+  errorHistory: ErrorRecord[];
+  masteredWords: string[]; // word IDs consistently correct
+  seenWords: string[]; // word IDs the learner has attempted
+  totalLessonsCompleted: number;
 }
 
 // --- Progress Data (local, mutable) ---

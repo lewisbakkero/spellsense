@@ -4,7 +4,7 @@ import * as path from 'path';
 import * as os from 'os';
 import { CurriculumService } from '../src/services/CurriculumService';
 
-// Minimal valid curriculum for testing
+// Minimal valid curriculum for testing (old module format — CurriculumService still supports it)
 function makeValidCurriculum() {
   return [
     {
@@ -189,19 +189,6 @@ describe('CurriculumService', () => {
       const words = service.getWordList('les-1-1');
       expect(words).toHaveLength(5);
       expect(words[0].word).toBe('cat');
-    });
-  });
-
-  describe('loading actual bundled curriculum', () => {
-    it('loads assets/curriculum.json without error', () => {
-      const actualPath = path.resolve(__dirname, '../assets/curriculum.json');
-      expect(() => new CurriculumService(actualPath)).not.toThrow();
-    });
-
-    it('has at least 10 modules', () => {
-      const actualPath = path.resolve(__dirname, '../assets/curriculum.json');
-      const service = new CurriculumService(actualPath);
-      expect(service.getModules().length).toBeGreaterThanOrEqual(10);
     });
   });
 });

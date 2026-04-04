@@ -108,3 +108,29 @@
   display: block;
   margin-bottom: 1rem;
 }
+
+/* Word chip styles */
+.progress-word-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.progress-word-chip {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.progress-word-chip--mastered {
+  background: #d8f3dc;
+  color: #1b4332;
+}
+
+.progress-word-chip--practice {
+  background: #fde8d0;
+  color: #6b4226;
+}

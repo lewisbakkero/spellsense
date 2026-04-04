@@ -1,44 +1,39 @@
 import React from 'react';
-import type { Module, ModuleProgress } from '../../shared/types';
+import type { PatternScore, SpellingPattern, WordBank } from '../../shared/types';
 import './ProgressScreen.css';
 
-/**
- * Placeholder data — replaced by real data via IPC / context later.
- */
-const PLACEHOLDER_MODULES: Module[] = [
-  { id: 'mod-cvc', name: 'CVC Words', description: 'Consonant-vowel-consonant words', order: 1, phonicsPattern: 'CVC words', lessons: [] },
-  { id: 'mod-ccvc', name: 'CCVC & CVCC Words', description: 'Initial and final consonant blends', order: 2, phonicsPattern: 'Consonant blends', lessons: [] },
-  { id: 'mod-digraphs', name: 'Consonant Digraphs', description: 'ch, sh, th, wh, ph, ck', order: 3, phonicsPattern: 'Consonant digraphs', lessons: [] },
-];
-
-const PLACEHOLDER_PROGRESS: Record<string, ModuleProgress> = {
-  'mod-cvc': { moduleId: 'mod-cvc', totalLessons: 3, completedLessons: 2, averageAccuracy: 88, isComplete: false },
-  'mod-ccvc': { moduleId: 'mod-ccvc', totalLessons: 3, completedLessons: 1, averageAccuracy: 72, isComplete: false },
-};
-
 export interface ProgressScreenProps {
-  modules?: Module[];
-  moduleProgress?: Record<string, ModuleProgress>;
+  patternScores?: PatternScore[];
+  patterns?: SpellingPattern[];
+  masteredWords?: string[];
+  seenWords?: string[];
+  wordBank?: WordBank;
+  totalLessonsCompleted?: number;
 }
 
 export const ProgressScreen: React.FC<ProgressScreenProps> = ({
-  modules = [],
-  moduleProgress = {},
+  patternScores = [],
+  patterns = [],
+  masteredWords = [],
+  seenWords = [],
+  wordBank = { words: [], patterns: [] },
+  totalLessonsCompleted = 0,
 }) => {
-  const sortedModules = [...modules].sort((a, b) => a.order - b.order);
+  const activeScores = patternScores
+    .filter((ps) => ps.totalExposures > 0)
+    .sort((a, b) => b.score - a.score);
 
-  /* Aggregate stats */
-  const progressEntries = Object.values(moduleProgress);
-  const totalCompletedModules = progressEntries.filter((p) => p.isComplete).length;
-  const totalCompletedLessons = progressEntries.reduce((sum, p) => sum + p.completedLessons, 0);
-  const overallAccuracy =
-    progressEntries.length > 0
-      ? Math.round(
-          progressEntries.reduce((sum, p) => sum + p.averageAccuracy, 0) / progressEntries.length,
-        )
-      : 0;
+  const hasAnyProgress = activeScores.length > 0 || masteredWords.length > 0;
 
-  const hasAnyProgress = progressEntries.some((p) => p.completedLessons > 0);
+  // Words that need more practice: seen but not mastered
+  const needsPractice = seenWords.filter((id) => !masteredWords.includes(id));
+  const needsPracticeWords = needsPractice
+    .map((id) => wordBank.words.find((w) => w.id === id))
+    .filter(Boolean);
+
+  const masteredWordEntries = masteredWords
+    .map((id) => wordBank.words.find((w) => w.id === id))
+    .filter(Boolean);
 
   return (
     <section aria-label="Progress overview">
@@ -48,100 +43,103 @@ export const ProgressScreen: React.FC<ProgressScreenProps> = ({
       {/* Overview cards */}
       <div className="progress-overview">
         <div className="progress-overview-card">
-          <span className="progress-overview-value">{totalCompletedModules}</span>
-          <span className="progress-overview-label">Modules completed</span>
+          <span className="progress-overview-value">{masteredWords.length}</span>
+          <span className="progress-overview-label">Words mastered</span>
         </div>
         <div className="progress-overview-card">
-          <span className="progress-overview-value">{totalCompletedLessons}</span>
+          <span className="progress-overview-value">{seenWords.length}</span>
+          <span className="progress-overview-label">Words attempted</span>
+        </div>
+        <div className="progress-overview-card">
+          <span className="progress-overview-value">{totalLessonsCompleted}</span>
           <span className="progress-overview-label">Lessons completed</span>
-        </div>
-        <div className="progress-overview-card">
-          <span className="progress-overview-value">{overallAccuracy}%</span>
-          <span className="progress-overview-label">Average accuracy</span>
         </div>
       </div>
 
       {!hasAnyProgress && (
         <div className="progress-empty">
           <span className="progress-empty-icon" aria-hidden="true">📚</span>
-          <p>No lessons completed yet. Start a module to track your progress!</p>
+          <p>No lessons completed yet. Start a practice session to track your progress!</p>
         </div>
       )}
 
-      {/* Per-module breakdown */}
-      {hasAnyProgress && (
-        <ul className="progress-module-list">
-          {sortedModules.map((mod) => {
-            const progress = moduleProgress[mod.id];
-            if (!progress || progress.completedLessons === 0) return null;
+      {/* Pattern strength bars */}
+      {activeScores.length > 0 && (
+        <>
+          <h2>Pattern Strengths</h2>
+          <ul className="progress-module-list">
+            {activeScores.map((ps) => {
+              const pattern = patterns.find((p) => p.id === ps.patternId);
+              if (!pattern) return null;
 
-            const percent =
-              progress.totalLessons > 0
-                ? Math.round((progress.completedLessons / progress.totalLessons) * 100)
-                : 0;
+              const strength = Math.max(0, Math.round((1 - ps.score) * 100));
+              const barClass =
+                strength >= 80
+                  ? 'progress-module-bar-fill--complete'
+                  : '';
 
-            return (
-              <li key={mod.id} className="progress-module-card">
-                <div className="progress-module-header">
-                  <span className="progress-module-icon" aria-hidden="true">
-                    {progress.isComplete ? '🏆' : '📖'}
-                  </span>
-                  <h2 className="progress-module-name">{mod.name}</h2>
-                </div>
+              return (
+                <li key={ps.patternId} className="progress-module-card">
+                  <div className="progress-module-header">
+                    <span className="progress-module-icon" aria-hidden="true">
+                      {strength >= 80 ? '🏆' : strength >= 50 ? '📖' : '🎯'}
+                    </span>
+                    <h2 className="progress-module-name">{pattern.name}</h2>
+                  </div>
 
-                <div className="progress-module-stats">
-                  <span>
-                    Lessons: {progress.completedLessons}/{progress.totalLessons}
-                  </span>
-                  <span>Accuracy: {Math.round(progress.averageAccuracy)}%</span>
-                </div>
+                  <div className="progress-module-stats">
+                    <span>Exposures: {ps.totalExposures}</span>
+                    <span>Errors: {ps.errorCount}</span>
+                    <span>Strength: {strength}%</span>
+                  </div>
 
-                <div
-                  className="progress-module-bar"
-                  role="progressbar"
-                  aria-valuenow={percent}
-                  aria-valuemin={0}
-                  aria-valuemax={100}
-                  aria-label={`${mod.name}: ${percent}% complete`}
-                >
                   <div
-                    className={`progress-module-bar-fill${progress.isComplete ? ' progress-module-bar-fill--complete' : ''}`}
-                    style={{ width: `${percent}%` }}
-                  />
-                </div>
+                    className="progress-module-bar"
+                    role="progressbar"
+                    aria-valuenow={strength}
+                    aria-valuemin={0}
+                    aria-valuemax={100}
+                    aria-label={`${pattern.name}: ${strength}% strength`}
+                  >
+                    <div
+                      className={`progress-module-bar-fill ${barClass}`}
+                      style={{ width: `${strength}%` }}
+                    />
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </>
+      )}
 
-                <div className="progress-module-stars" aria-label={`${starCount(progress.averageAccuracy)} out of 3 stars`}>
-                  {renderStars(progress.averageAccuracy)}
-                </div>
-              </li>
-            );
-          })}
-        </ul>
+      {/* Mastered words */}
+      {masteredWordEntries.length > 0 && (
+        <>
+          <h2>Mastered Words ⭐</h2>
+          <div className="progress-word-list">
+            {masteredWordEntries.map((w) => (
+              <span key={w!.id} className="progress-word-chip progress-word-chip--mastered">
+                {w!.word}
+              </span>
+            ))}
+          </div>
+        </>
+      )}
+
+      {/* Words needing practice */}
+      {needsPracticeWords.length > 0 && (
+        <>
+          <h2>Needs More Practice</h2>
+          <div className="progress-word-list">
+            {needsPracticeWords.map((w) => (
+              <span key={w!.id} className="progress-word-chip progress-word-chip--practice">
+                {w!.word}
+              </span>
+            ))}
+          </div>
+        </>
       )}
     </section>
   );
 };
-
-function starCount(accuracy: number): number {
-  if (accuracy >= 95) return 3;
-  if (accuracy >= 80) return 2;
-  if (accuracy > 0) return 1;
-  return 0;
-}
-
-function renderStars(accuracy: number): React.ReactNode {
-  const filled = starCount(accuracy);
-  return (
-    <>
-      {[1, 2, 3].map((i) => (
-        <span
-          key={i}
-          className={i <= filled ? 'star star--filled' : 'star star--empty'}
-          aria-hidden="true"
-        >
-          {i <= filled ? '★' : '☆'}
-        </span>
-      ))}
-    </>
-  );
-}

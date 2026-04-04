@@ -23,8 +23,18 @@ contextBridge.exposeInMainWorld('electronAPI', {
   clearSession: () => ipcRenderer.invoke('clear-session'),
   hasActiveSession: () => ipcRenderer.invoke('has-active-session'),
 
-  /* Curriculum */
+  /* Curriculum / Word Bank */
   getModules: () => ipcRenderer.invoke('get-modules'),
-  getLesson: (lessonId: string) => ipcRenderer.invoke('get-lesson', lessonId),
-  getWordList: (lessonId: string) => ipcRenderer.invoke('get-word-list', lessonId),
+  getWordBank: () => ipcRenderer.invoke('get-word-bank'),
+
+  /* Adaptive state */
+  getAdaptiveState: () => ipcRenderer.invoke('get-adaptive-state'),
+  saveAdaptiveState: (state: Record<string, unknown>) =>
+    ipcRenderer.invoke('save-adaptive-state', state),
+
+  /* Text-to-speech */
+  speakWord: (word: string) => ipcRenderer.invoke('speak-word', word),
+
+  /* Morphology (Ollama) */
+  getMorphology: (word: string) => ipcRenderer.invoke('get-morphology', word),
 });

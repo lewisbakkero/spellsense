@@ -1,511 +1,150 @@
-[
-  {
-    "id": "mod-01-cvc",
-    "name": "CVC Words",
-    "description": "Simple consonant-vowel-consonant words to build foundational spelling skills.",
-    "order": 1,
-    "phonicsPattern": "CVC words",
-    "lessons": [
-      {
-        "id": "les-01-01",
-        "moduleId": "mod-01-cvc",
-        "name": "Short A CVC Words",
-        "order": 1,
-        "words": [
-          { "id": "w-cat", "word": "cat", "audioFile": "assets/audio/cat.mp3", "contextSentence": "The cat sat on the warm mat." },
-          { "id": "w-hat", "word": "hat", "audioFile": "assets/audio/hat.mp3", "contextSentence": "She wore a red hat to school." },
-          { "id": "w-bat", "word": "bat", "audioFile": "assets/audio/bat.mp3", "contextSentence": "The bat flew out of the cave at dusk." },
-          { "id": "w-map", "word": "map", "audioFile": "assets/audio/map.mp3", "contextSentence": "We used a map to find our way." },
-          { "id": "w-tap", "word": "tap", "audioFile": "assets/audio/tap.mp3", "contextSentence": "Turn off the tap after washing your hands." },
-          { "id": "w-van", "word": "van", "audioFile": "assets/audio/van.mp3", "contextSentence": "The delivery van arrived this morning." }
-        ]
-      },
-      {
-        "id": "les-01-02",
-        "moduleId": "mod-01-cvc",
-        "name": "Short I and O CVC Words",
-        "order": 2,
-        "words": [
-          { "id": "w-pin", "word": "pin", "audioFile": "assets/audio/pin.mp3", "contextSentence": "She used a pin to hold the fabric together." },
-          { "id": "w-bin", "word": "bin", "audioFile": "assets/audio/bin.mp3", "contextSentence": "Please put the rubbish in the bin." },
-          { "id": "w-dig", "word": "dig", "audioFile": "assets/audio/dig.mp3", "contextSentence": "We dig in the garden every spring." },
-          { "id": "w-hot", "word": "hot", "audioFile": "assets/audio/hot.mp3", "contextSentence": "The soup was too hot to eat." },
-          { "id": "w-dog", "word": "dog", "audioFile": "assets/audio/dog.mp3", "contextSentence": "The dog ran across the park." },
-          { "id": "w-log", "word": "log", "audioFile": "assets/audio/log.mp3", "contextSentence": "We sat on a log by the river." }
-        ]
-      },
-      {
-        "id": "les-01-03",
-        "moduleId": "mod-01-cvc",
-        "name": "Short E and U CVC Words",
-        "order": 3,
-        "words": [
-          { "id": "w-pen", "word": "pen", "audioFile": "assets/audio/pen.mp3", "contextSentence": "She picked up a pen and began to write." },
-          { "id": "w-bed", "word": "bed", "audioFile": "assets/audio/bed.mp3", "contextSentence": "He climbed into bed and fell asleep." },
-          { "id": "w-red", "word": "red", "audioFile": "assets/audio/red.mp3", "contextSentence": "The postbox is painted bright red." },
-          { "id": "w-bug", "word": "bug", "audioFile": "assets/audio/bug.mp3", "contextSentence": "A tiny bug crawled across the leaf." },
-          { "id": "w-cup", "word": "cup", "audioFile": "assets/audio/cup.mp3", "contextSentence": "She drank a cup of warm milk." },
-          { "id": "w-sun", "word": "sun", "audioFile": "assets/audio/sun.mp3", "contextSentence": "The sun shone brightly all afternoon." }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "mod-02-cvcc-ccvc",
-    "name": "CVCC and CCVC Words",
-    "description": "Words with consonant clusters at the beginning or end, building on CVC foundations.",
-    "order": 2,
-    "phonicsPattern": "CVCC/CCVC words",
-    "lessons": [
-      {
-        "id": "les-02-01",
-        "moduleId": "mod-02-cvcc-ccvc",
-        "name": "CVCC Words",
-        "order": 1,
-        "words": [
-          { "id": "w-lamp", "word": "lamp", "audioFile": "assets/audio/lamp.mp3", "contextSentence": "She turned on the lamp to read her book." },
-          { "id": "w-hand", "word": "hand", "audioFile": "assets/audio/hand.mp3", "contextSentence": "He raised his hand to answer the question." },
-          { "id": "w-belt", "word": "belt", "audioFile": "assets/audio/belt.mp3", "contextSentence": "He wore a brown leather belt." },
-          { "id": "w-milk", "word": "milk", "audioFile": "assets/audio/milk.mp3", "contextSentence": "Would you like some milk with your tea?" },
-          { "id": "w-desk", "word": "desk", "audioFile": "assets/audio/desk.mp3", "contextSentence": "Her books were stacked neatly on the desk." },
-          { "id": "w-pond", "word": "pond", "audioFile": "assets/audio/pond.mp3", "contextSentence": "The ducks swam happily on the pond." }
-        ]
-      },
-      {
-        "id": "les-02-02",
-        "moduleId": "mod-02-cvcc-ccvc",
-        "name": "CCVC Words",
-        "order": 2,
-        "words": [
-          { "id": "w-frog", "word": "frog", "audioFile": "assets/audio/frog.mp3", "contextSentence": "A green frog sat on the lily pad." },
-          { "id": "w-drum", "word": "drum", "audioFile": "assets/audio/drum.mp3", "contextSentence": "He played the drum in the school band." },
-          { "id": "w-swim", "word": "swim", "audioFile": "assets/audio/swim.mp3", "contextSentence": "We love to swim in the lake during summer." },
-          { "id": "w-trip", "word": "trip", "audioFile": "assets/audio/trip.mp3", "contextSentence": "Our class went on a trip to the museum." },
-          { "id": "w-stop", "word": "stop", "audioFile": "assets/audio/stop.mp3", "contextSentence": "You must stop at the red light." },
-          { "id": "w-clap", "word": "clap", "audioFile": "assets/audio/clap.mp3", "contextSentence": "The audience began to clap loudly." }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "mod-03-consonant-blends",
-    "name": "Consonant Blends",
-    "description": "Words beginning or ending with two consonant sounds blended together.",
-    "order": 3,
-    "phonicsPattern": "consonant blends",
-    "lessons": [
-      {
-        "id": "les-03-01",
-        "moduleId": "mod-03-consonant-blends",
-        "name": "BL, CR, and ST Blends",
-        "order": 1,
-        "words": [
-          { "id": "w-black", "word": "black", "audioFile": "assets/audio/black.mp3", "contextSentence": "The black cat sat on the fence." },
-          { "id": "w-block", "word": "block", "audioFile": "assets/audio/block.mp3", "contextSentence": "He built a tower with each block." },
-          { "id": "w-crab", "word": "crab", "audioFile": "assets/audio/crab.mp3", "contextSentence": "We found a crab in the rock pool." },
-          { "id": "w-crisp", "word": "crisp", "audioFile": "assets/audio/crisp.mp3", "contextSentence": "The autumn leaves were dry and crisp." },
-          { "id": "w-stamp", "word": "stamp", "audioFile": "assets/audio/stamp.mp3", "contextSentence": "Put a stamp on the letter before posting it." },
-          { "id": "w-stick", "word": "stick", "audioFile": "assets/audio/stick.mp3", "contextSentence": "The dog fetched the stick from the river." }
-        ]
-      },
-      {
-        "id": "les-03-02",
-        "moduleId": "mod-03-consonant-blends",
-        "name": "FL, GR, and TR Blends",
-        "order": 2,
-        "words": [
-          { "id": "w-flag", "word": "flag", "audioFile": "assets/audio/flag.mp3", "contextSentence": "The flag flew proudly above the castle." },
-          { "id": "w-flat", "word": "flat", "audioFile": "assets/audio/flat.mp3", "contextSentence": "They live in a flat near the high street." },
-          { "id": "w-green", "word": "green", "audioFile": "assets/audio/green.mp3", "contextSentence": "The grass was bright green after the rain." },
-          { "id": "w-grin", "word": "grin", "audioFile": "assets/audio/grin.mp3", "contextSentence": "He had a big grin on his face." },
-          { "id": "w-track", "word": "track", "audioFile": "assets/audio/track.mp3", "contextSentence": "We ran around the track at sports day." },
-          { "id": "w-trust", "word": "trust", "audioFile": "assets/audio/trust.mp3", "contextSentence": "You can always trust a good friend." }
-        ]
-      }
-    ]
-  },
-
-  {
-    "id": "mod-04-long-vowels",
-    "name": "Long Vowel Patterns",
-    "description": "Words with long vowel sounds using common vowel team and magic e patterns.",
-    "order": 4,
-    "phonicsPattern": "long vowel patterns",
-    "lessons": [
-      {
-        "id": "les-04-01",
-        "moduleId": "mod-04-long-vowels",
-        "name": "AI, EE, and OA Sounds",
-        "order": 1,
-        "words": [
-          { "id": "w-rain", "word": "rain", "audioFile": "assets/audio/rain.mp3", "contextSentence": "The rain fell softly on the rooftop." },
-          { "id": "w-train", "word": "train", "audioFile": "assets/audio/train.mp3", "contextSentence": "We caught the train to London." },
-          { "id": "w-tree", "word": "tree", "audioFile": "assets/audio/tree.mp3", "contextSentence": "The old oak tree stood in the garden." },
-          { "id": "w-feet", "word": "feet", "audioFile": "assets/audio/feet.mp3", "contextSentence": "She kicked off her shoes and wiggled her feet." },
-          { "id": "w-boat", "word": "boat", "audioFile": "assets/audio/boat.mp3", "contextSentence": "The boat sailed across the lake." },
-          { "id": "w-coat", "word": "coat", "audioFile": "assets/audio/coat.mp3", "contextSentence": "Put on your coat before going outside." }
-        ]
-      },
-      {
-        "id": "les-04-02",
-        "moduleId": "mod-04-long-vowels",
-        "name": "Magic E with A and I",
-        "order": 2,
-        "words": [
-          { "id": "w-cake", "word": "cake", "audioFile": "assets/audio/cake.mp3", "contextSentence": "Mum baked a chocolate cake for the party." },
-          { "id": "w-name", "word": "name", "audioFile": "assets/audio/name.mp3", "contextSentence": "Please write your name at the top of the page." },
-          { "id": "w-lake", "word": "lake", "audioFile": "assets/audio/lake.mp3", "contextSentence": "We sailed a little boat on the lake." },
-          { "id": "w-bike", "word": "bike", "audioFile": "assets/audio/bike.mp3", "contextSentence": "He rode his bike to the shops." },
-          { "id": "w-time", "word": "time", "audioFile": "assets/audio/time.mp3", "contextSentence": "What time does the lesson start?" },
-          { "id": "w-kite", "word": "kite", "audioFile": "assets/audio/kite.mp3", "contextSentence": "The kite flew high above the field." }
-        ]
-      },
-      {
-        "id": "les-04-03",
-        "moduleId": "mod-04-long-vowels",
-        "name": "Magic E with O and U",
-        "order": 3,
-        "words": [
-          { "id": "w-home", "word": "home", "audioFile": "assets/audio/home.mp3", "contextSentence": "We walked home after school." },
-          { "id": "w-bone", "word": "bone", "audioFile": "assets/audio/bone.mp3", "contextSentence": "The dog buried the bone in the garden." },
-          { "id": "w-stone", "word": "stone", "audioFile": "assets/audio/stone.mp3", "contextSentence": "She skipped a stone across the pond." },
-          { "id": "w-tune", "word": "tune", "audioFile": "assets/audio/tune.mp3", "contextSentence": "He whistled a cheerful tune on the way to school." },
-          { "id": "w-cube", "word": "cube", "audioFile": "assets/audio/cube.mp3", "contextSentence": "Drop an ice cube into the glass of water." }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "mod-05-vowel-digraphs",
-    "name": "Vowel Digraphs",
-    "description": "Two vowel letters that combine to make a single sound, including diphthongs.",
-    "order": 5,
-    "phonicsPattern": "vowel digraphs",
-    "lessons": [
-      {
-        "id": "les-05-01",
-        "moduleId": "mod-05-vowel-digraphs",
-        "name": "OU and OI Sounds",
-        "order": 1,
-        "words": [
-          { "id": "w-cloud", "word": "cloud", "audioFile": "assets/audio/cloud.mp3", "contextSentence": "A fluffy cloud drifted across the sky." },
-          { "id": "w-house", "word": "house", "audioFile": "assets/audio/house.mp3", "contextSentence": "Their house has a bright blue door." },
-          { "id": "w-mouse", "word": "mouse", "audioFile": "assets/audio/mouse.mp3", "contextSentence": "A little mouse ran under the cupboard." },
-          { "id": "w-shout", "word": "shout", "audioFile": "assets/audio/shout.mp3", "contextSentence": "There is no need to shout in the classroom." },
-          { "id": "w-coin", "word": "coin", "audioFile": "assets/audio/coin.mp3", "contextSentence": "He found a shiny coin on the pavement." },
-          { "id": "w-join", "word": "join", "audioFile": "assets/audio/join.mp3", "contextSentence": "Would you like to join our reading group?" },
-          { "id": "w-soil", "word": "soil", "audioFile": "assets/audio/soil.mp3", "contextSentence": "We planted seeds in the rich soil." }
-        ]
-      },
-      {
-        "id": "les-05-02",
-        "moduleId": "mod-05-vowel-digraphs",
-        "name": "OW, AY, and EA Sounds",
-        "order": 2,
-        "words": [
-          { "id": "w-snow", "word": "snow", "audioFile": "assets/audio/snow.mp3", "contextSentence": "The snow covered the fields in white." },
-          { "id": "w-grow", "word": "grow", "audioFile": "assets/audio/grow.mp3", "contextSentence": "We watched the sunflowers grow tall." },
-          { "id": "w-play", "word": "play", "audioFile": "assets/audio/play.mp3", "contextSentence": "The children went outside to play." },
-          { "id": "w-stay", "word": "stay", "audioFile": "assets/audio/stay.mp3", "contextSentence": "Please stay here until I come back." },
-          { "id": "w-read", "word": "read", "audioFile": "assets/audio/read.mp3", "contextSentence": "I like to read before bedtime." },
-          { "id": "w-beach", "word": "beach", "audioFile": "assets/audio/beach.mp3", "contextSentence": "We built sandcastles on the beach." }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "mod-06-silent-letters",
-    "name": "Silent Letters",
-    "description": "Words containing letters that are written but not pronounced.",
-    "order": 6,
-    "phonicsPattern": "silent letters",
-    "lessons": [
-      {
-        "id": "les-06-01",
-        "moduleId": "mod-06-silent-letters",
-        "name": "Silent K and W",
-        "order": 1,
-        "words": [
-          { "id": "w-knee", "word": "knee", "audioFile": "assets/audio/knee.mp3", "contextSentence": "He scraped his knee when he fell over." },
-          { "id": "w-knife", "word": "knife", "audioFile": "assets/audio/knife.mp3", "contextSentence": "Use a knife to spread the butter." },
-          { "id": "w-knot", "word": "knot", "audioFile": "assets/audio/knot.mp3", "contextSentence": "She tied a knot in the rope." },
-          { "id": "w-know", "word": "know", "audioFile": "assets/audio/know.mp3", "contextSentence": "Do you know the answer to this question?" },
-          { "id": "w-knight", "word": "knight", "audioFile": "assets/audio/knight.mp3", "contextSentence": "The brave knight rode into the castle." },
-          { "id": "w-write", "word": "write", "audioFile": "assets/audio/write.mp3", "contextSentence": "Please write your answer in the book." },
-          { "id": "w-wrong", "word": "wrong", "audioFile": "assets/audio/wrong.mp3", "contextSentence": "I took the wrong turning on the way home." },
-          { "id": "w-wrap", "word": "wrap", "audioFile": "assets/audio/wrap.mp3", "contextSentence": "Help me wrap this present for Grandma." }
-        ]
-      },
-      {
-        "id": "les-06-02",
-        "moduleId": "mod-06-silent-letters",
-        "name": "Silent B, G, and H",
-        "order": 2,
-        "words": [
-          { "id": "w-lamb", "word": "lamb", "audioFile": "assets/audio/lamb.mp3", "contextSentence": "The little lamb followed its mother." },
-          { "id": "w-thumb", "word": "thumb", "audioFile": "assets/audio/thumb.mp3", "contextSentence": "She gave a thumbs up with her thumb." },
-          { "id": "w-climb", "word": "climb", "audioFile": "assets/audio/climb.mp3", "contextSentence": "We had to climb the steep hill." },
-          { "id": "w-comb", "word": "comb", "audioFile": "assets/audio/comb.mp3", "contextSentence": "He used a comb to tidy his hair." },
-          { "id": "w-sign", "word": "sign", "audioFile": "assets/audio/sign.mp3", "contextSentence": "The sign said the shop was closed." },
-          { "id": "w-gnaw", "word": "gnaw", "audioFile": "assets/audio/gnaw.mp3", "contextSentence": "The puppy liked to gnaw on its toy." },
-          { "id": "w-hour", "word": "hour", "audioFile": "assets/audio/hour.mp3", "contextSentence": "The journey took about an hour by car." },
-          { "id": "w-honest", "word": "honest", "audioFile": "assets/audio/honest.mp3", "contextSentence": "It is important to be honest with your friends." }
-        ]
-      }
-    ]
-  },
-
-  {
-    "id": "mod-07-suffixes",
-    "name": "Common Suffixes",
-    "description": "Words with common English suffixes that change word meaning or function.",
-    "order": 7,
-    "phonicsPattern": "common suffixes",
-    "lessons": [
-      {
-        "id": "les-07-01",
-        "moduleId": "mod-07-suffixes",
-        "name": "ING and ED Endings",
-        "order": 1,
-        "words": [
-          { "id": "w-running", "word": "running", "audioFile": "assets/audio/running.mp3", "contextSentence": "She was running around the playground." },
-          { "id": "w-jumping", "word": "jumping", "audioFile": "assets/audio/jumping.mp3", "contextSentence": "The rabbit kept jumping over the fence." },
-          { "id": "w-swimming", "word": "swimming", "audioFile": "assets/audio/swimming.mp3", "contextSentence": "We went swimming at the leisure centre." },
-          { "id": "w-played", "word": "played", "audioFile": "assets/audio/played.mp3", "contextSentence": "They played football in the park." },
-          { "id": "w-walked", "word": "walked", "audioFile": "assets/audio/walked.mp3", "contextSentence": "We walked along the canal towpath." },
-          { "id": "w-painted", "word": "painted", "audioFile": "assets/audio/painted.mp3", "contextSentence": "She painted a lovely picture of the countryside." }
-        ]
-      },
-      {
-        "id": "les-07-02",
-        "moduleId": "mod-07-suffixes",
-        "name": "TION and SION Endings",
-        "order": 2,
-        "words": [
-          { "id": "w-station", "word": "station", "audioFile": "assets/audio/station.mp3", "contextSentence": "We waited at the station for the train." },
-          { "id": "w-nation", "word": "nation", "audioFile": "assets/audio/nation.mp3", "contextSentence": "People across the nation celebrated the holiday." },
-          { "id": "w-action", "word": "action", "audioFile": "assets/audio/action.mp3", "contextSentence": "The film was full of exciting action." },
-          { "id": "w-question", "word": "question", "audioFile": "assets/audio/question.mp3", "contextSentence": "She raised her hand to ask a question." },
-          { "id": "w-vision", "word": "vision", "audioFile": "assets/audio/vision.mp3", "contextSentence": "The artist had a clear vision for the painting." },
-          { "id": "w-television", "word": "television", "audioFile": "assets/audio/television.mp3", "contextSentence": "We watched a programme on the television." }
-        ]
-      },
-      {
-        "id": "les-07-03",
-        "moduleId": "mod-07-suffixes",
-        "name": "NESS, FUL, and LESS Endings",
-        "order": 3,
-        "words": [
-          { "id": "w-kindness", "word": "kindness", "audioFile": "assets/audio/kindness.mp3", "contextSentence": "She showed great kindness to her classmates." },
-          { "id": "w-darkness", "word": "darkness", "audioFile": "assets/audio/darkness.mp3", "contextSentence": "The darkness made it hard to see the path." },
-          { "id": "w-happiness", "word": "happiness", "audioFile": "assets/audio/happiness.mp3", "contextSentence": "His face was full of happiness on his birthday." },
-          { "id": "w-thankful", "word": "thankful", "audioFile": "assets/audio/thankful.mp3", "contextSentence": "We are thankful for our warm home." },
-          { "id": "w-hopeful", "word": "hopeful", "audioFile": "assets/audio/hopeful.mp3", "contextSentence": "She felt hopeful about the spelling test." },
-          { "id": "w-careless", "word": "careless", "audioFile": "assets/audio/careless.mp3", "contextSentence": "A careless mistake cost him the game." },
-          { "id": "w-helpless", "word": "helpless", "audioFile": "assets/audio/helpless.mp3", "contextSentence": "The tiny kitten looked helpless in the rain." }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "mod-08-prefixes",
-    "name": "Common Prefixes",
-    "description": "Words with common English prefixes that modify the meaning of root words.",
-    "order": 8,
-    "phonicsPattern": "common prefixes",
-    "lessons": [
-      {
-        "id": "les-08-01",
-        "moduleId": "mod-08-prefixes",
-        "name": "UN and RE Prefixes",
-        "order": 1,
-        "words": [
-          { "id": "w-unhappy", "word": "unhappy", "audioFile": "assets/audio/unhappy.mp3", "contextSentence": "The puppy looked unhappy when left alone." },
-          { "id": "w-unkind", "word": "unkind", "audioFile": "assets/audio/unkind.mp3", "contextSentence": "It is unkind to laugh at someone." },
-          { "id": "w-unlock", "word": "unlock", "audioFile": "assets/audio/unlock.mp3", "contextSentence": "Use the key to unlock the front door." },
-          { "id": "w-untidy", "word": "untidy", "audioFile": "assets/audio/untidy.mp3", "contextSentence": "His bedroom was very untidy." },
-          { "id": "w-rebuild", "word": "rebuild", "audioFile": "assets/audio/rebuild.mp3", "contextSentence": "They had to rebuild the wall after the storm." },
-          { "id": "w-rewrite", "word": "rewrite", "audioFile": "assets/audio/rewrite.mp3", "contextSentence": "The teacher asked him to rewrite his story." },
-          { "id": "w-replay", "word": "replay", "audioFile": "assets/audio/replay.mp3", "contextSentence": "Let us replay the video to check the goal." }
-        ]
-      },
-      {
-        "id": "les-08-02",
-        "moduleId": "mod-08-prefixes",
-        "name": "DIS and MIS Prefixes",
-        "order": 2,
-        "words": [
-          { "id": "w-disagree", "word": "disagree", "audioFile": "assets/audio/disagree.mp3", "contextSentence": "It is fine to disagree as long as you are polite." },
-          { "id": "w-disappear", "word": "disappear", "audioFile": "assets/audio/disappear.mp3", "contextSentence": "The rabbit seemed to disappear into the hedge." },
-          { "id": "w-dislike", "word": "dislike", "audioFile": "assets/audio/dislike.mp3", "contextSentence": "I dislike getting up early on cold mornings." },
-          { "id": "w-discover", "word": "discover", "audioFile": "assets/audio/discover.mp3", "contextSentence": "We went to the museum to discover new things." },
-          { "id": "w-mistake", "word": "mistake", "audioFile": "assets/audio/mistake.mp3", "contextSentence": "Everyone makes a mistake now and then." },
-          { "id": "w-misplace", "word": "misplace", "audioFile": "assets/audio/misplace.mp3", "contextSentence": "I always misplace my reading glasses." }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "mod-09-common-irregular",
-    "name": "Common Irregular Words",
-    "description": "Frequently used words that do not follow standard phonics rules.",
-    "order": 9,
-    "phonicsPattern": "common irregular words",
-    "lessons": [
-      {
-        "id": "les-09-01",
-        "moduleId": "mod-09-common-irregular",
-        "name": "Everyday Irregular Words",
-        "order": 1,
-        "words": [
-          { "id": "w-said", "word": "said", "audioFile": "assets/audio/said.mp3", "contextSentence": "She said hello to her neighbour." },
-          { "id": "w-come", "word": "come", "audioFile": "assets/audio/come.mp3", "contextSentence": "Please come inside before it rains." },
-          { "id": "w-some", "word": "some", "audioFile": "assets/audio/some.mp3", "contextSentence": "Would you like some biscuits with your tea?" },
-          { "id": "w-were", "word": "were", "audioFile": "assets/audio/were.mp3", "contextSentence": "They were playing in the garden all afternoon." },
-          { "id": "w-there", "word": "there", "audioFile": "assets/audio/there.mp3", "contextSentence": "The book is over there on the shelf." },
-          { "id": "w-where", "word": "where", "audioFile": "assets/audio/where.mp3", "contextSentence": "Where did you put your school bag?" }
-        ]
-      },
-      {
-        "id": "les-09-02",
-        "moduleId": "mod-09-common-irregular",
-        "name": "Tricky Irregular Words",
-        "order": 2,
-        "words": [
-          { "id": "w-could", "word": "could", "audioFile": "assets/audio/could.mp3", "contextSentence": "She could hear the birds singing outside." },
-          { "id": "w-would", "word": "would", "audioFile": "assets/audio/would.mp3", "contextSentence": "Would you like to come to the cinema?" },
-          { "id": "w-should", "word": "should", "audioFile": "assets/audio/should.mp3", "contextSentence": "You should always look before you cross." },
-          { "id": "w-through", "word": "through", "audioFile": "assets/audio/through.mp3", "contextSentence": "We walked through the forest to the village." },
-          { "id": "w-enough", "word": "enough", "audioFile": "assets/audio/enough.mp3", "contextSentence": "Have you had enough to eat?" },
-          { "id": "w-thought", "word": "thought", "audioFile": "assets/audio/thought.mp3", "contextSentence": "She thought carefully before answering." }
-        ]
-      }
-    ]
-  },
-
-  {
-    "id": "mod-10-advanced-patterns",
-    "name": "Advanced Patterns",
-    "description": "Complex spelling patterns including ough, ight, and other challenging letter combinations.",
-    "order": 10,
-    "phonicsPattern": "advanced patterns",
-    "lessons": [
-      {
-        "id": "les-10-01",
-        "moduleId": "mod-10-advanced-patterns",
-        "name": "OUGH Patterns",
-        "order": 1,
-        "words": [
-          { "id": "w-though", "word": "though", "audioFile": "assets/audio/though.mp3", "contextSentence": "Even though it rained, we still had fun." },
-          { "id": "w-rough", "word": "rough", "audioFile": "assets/audio/rough.mp3", "contextSentence": "The sea was rough during the storm." },
-          { "id": "w-cough", "word": "cough", "audioFile": "assets/audio/cough.mp3", "contextSentence": "Cover your mouth when you cough." },
-          { "id": "w-dough", "word": "dough", "audioFile": "assets/audio/dough.mp3", "contextSentence": "She rolled the dough to make biscuits." },
-          { "id": "w-bought", "word": "bought", "audioFile": "assets/audio/bought.mp3", "contextSentence": "Dad bought a new book from the shop." },
-          { "id": "w-brought", "word": "brought", "audioFile": "assets/audio/brought.mp3", "contextSentence": "She brought her favourite toy to school." }
-        ]
-      },
-      {
-        "id": "les-10-02",
-        "moduleId": "mod-10-advanced-patterns",
-        "name": "IGHT and TION Patterns",
-        "order": 2,
-        "words": [
-          { "id": "w-light", "word": "light", "audioFile": "assets/audio/light.mp3", "contextSentence": "Turn on the light so we can see." },
-          { "id": "w-night", "word": "night", "audioFile": "assets/audio/night.mp3", "contextSentence": "The stars come out at night." },
-          { "id": "w-bright", "word": "bright", "audioFile": "assets/audio/bright.mp3", "contextSentence": "The bright sunshine warmed the garden." },
-          { "id": "w-flight", "word": "flight", "audioFile": "assets/audio/flight.mp3", "contextSentence": "Our flight to Edinburgh leaves at noon." },
-          { "id": "w-fright", "word": "fright", "audioFile": "assets/audio/fright.mp3", "contextSentence": "The loud bang gave us all a fright." },
-          { "id": "w-slight", "word": "slight", "audioFile": "assets/audio/slight.mp3", "contextSentence": "There was a slight breeze blowing from the sea." }
-        ]
-      },
-      {
-        "id": "les-10-03",
-        "moduleId": "mod-10-advanced-patterns",
-        "name": "OULD, ATCH, and IDGE Patterns",
-        "order": 3,
-        "words": [
-          { "id": "w-shoulder", "word": "shoulder", "audioFile": "assets/audio/shoulder.mp3", "contextSentence": "She carried the bag over her shoulder." },
-          { "id": "w-boulder", "word": "boulder", "audioFile": "assets/audio/boulder.mp3", "contextSentence": "A large boulder blocked the path." },
-          { "id": "w-watch", "word": "watch", "audioFile": "assets/audio/watch.mp3", "contextSentence": "He checked his watch to see the time." },
-          { "id": "w-catch-adv", "word": "catch", "audioFile": "assets/audio/catch.mp3", "contextSentence": "Can you catch the ball with one hand?" },
-          { "id": "w-bridge", "word": "bridge", "audioFile": "assets/audio/bridge.mp3", "contextSentence": "We crossed the old stone bridge over the river." },
-          { "id": "w-fridge", "word": "fridge", "audioFile": "assets/audio/fridge.mp3", "contextSentence": "Put the milk back in the fridge, please." }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "mod-11-r-controlled",
-    "name": "R-Controlled Vowels",
-    "description": "Vowel sounds that change when followed by the letter r.",
-    "order": 11,
-    "phonicsPattern": "r-controlled vowels",
-    "lessons": [
-      {
-        "id": "les-11-01",
-        "moduleId": "mod-11-r-controlled",
-        "name": "AR and OR Sounds",
-        "order": 1,
-        "words": [
-          { "id": "w-farm", "word": "farm", "audioFile": "assets/audio/farm.mp3", "contextSentence": "We visited a farm and saw the sheep." },
-          { "id": "w-park", "word": "park", "audioFile": "assets/audio/park.mp3", "contextSentence": "The children played in the park after school." },
-          { "id": "w-star", "word": "star", "audioFile": "assets/audio/star.mp3", "contextSentence": "A bright star shone in the night sky." },
-          { "id": "w-fork", "word": "fork", "audioFile": "assets/audio/fork.mp3", "contextSentence": "She picked up her fork and began to eat." },
-          { "id": "w-corn", "word": "corn", "audioFile": "assets/audio/corn.mp3", "contextSentence": "The farmer grew corn in the large field." },
-          { "id": "w-storm", "word": "storm", "audioFile": "assets/audio/storm.mp3", "contextSentence": "A big storm blew in from the sea." }
-        ]
-      },
-      {
-        "id": "les-11-02",
-        "moduleId": "mod-11-r-controlled",
-        "name": "ER, IR, and UR Sounds",
-        "order": 2,
-        "words": [
-          { "id": "w-bird", "word": "bird", "audioFile": "assets/audio/bird.mp3", "contextSentence": "A small bird sang in the tree." },
-          { "id": "w-girl", "word": "girl", "audioFile": "assets/audio/girl.mp3", "contextSentence": "The girl ran faster than everyone else." },
-          { "id": "w-turn", "word": "turn", "audioFile": "assets/audio/turn.mp3", "contextSentence": "It is your turn to roll the dice." },
-          { "id": "w-burn", "word": "burn", "audioFile": "assets/audio/burn.mp3", "contextSentence": "Be careful not to burn your fingers." },
-          { "id": "w-fern", "word": "fern", "audioFile": "assets/audio/fern.mp3", "contextSentence": "A green fern grew beside the stream." },
-          { "id": "w-letter", "word": "letter", "audioFile": "assets/audio/letter.mp3", "contextSentence": "She wrote a letter to her pen pal." }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "mod-12-british-spellings",
-    "name": "British English Spellings",
-    "description": "Words with distinctly British English spelling patterns including -our, -ise, and -re endings.",
-    "order": 12,
-    "phonicsPattern": "British English spelling patterns",
-    "lessons": [
-      {
-        "id": "les-12-01",
-        "moduleId": "mod-12-british-spellings",
-        "name": "OUR and RE Endings",
-        "order": 1,
-        "words": [
-          { "id": "w-colour", "word": "colour", "audioFile": "assets/audio/colour.mp3", "contextSentence": "What colour is your new jumper?" },
-          { "id": "w-favour", "word": "favour", "audioFile": "assets/audio/favour.mp3", "contextSentence": "Could you do me a favour, please?" },
-          { "id": "w-honour", "word": "honour", "audioFile": "assets/audio/honour.mp3", "contextSentence": "It was an honour to meet the author." },
-          { "id": "w-centre", "word": "centre", "audioFile": "assets/audio/centre.mp3", "contextSentence": "The library is in the centre of town." },
-          { "id": "w-theatre", "word": "theatre", "audioFile": "assets/audio/theatre.mp3", "contextSentence": "We went to the theatre to see a play." },
-          { "id": "w-neighbour", "word": "neighbour", "audioFile": "assets/audio/neighbour.mp3", "contextSentence": "Our neighbour has a lovely garden." }
-        ]
-      },
-      {
-        "id": "les-12-02",
-        "moduleId": "mod-12-british-spellings",
-        "name": "ISE Endings and Other British Forms",
-        "order": 2,
-        "words": [
-          { "id": "w-recognise", "word": "recognise", "audioFile": "assets/audio/recognise.mp3", "contextSentence": "I did not recognise him with his new haircut." },
-          { "id": "w-organise", "word": "organise", "audioFile": "assets/audio/organise.mp3", "contextSentence": "We need to organise the books on the shelf." },
-          { "id": "w-practise", "word": "practise", "audioFile": "assets/audio/practise.mp3", "contextSentence": "You should practise your spelling every day." },
-          { "id": "w-defence", "word": "defence", "audioFile": "assets/audio/defence.mp3", "contextSentence": "The castle walls were built for defence." },
-          { "id": "w-licence", "word": "licence", "audioFile": "assets/audio/licence.mp3", "contextSentence": "You need a licence to go fishing here." },
-          { "id": "w-programme", "word": "programme", "audioFile": "assets/audio/programme.mp3", "contextSentence": "The television programme starts at seven." }
-        ]
-      }
-    ]
-  }
-]
+{
+  "words": [
+    { "id": "w-accommodate", "word": "accommodate", "contextSentence": "The hotel can accommodate up to fifty guests.", "patterns": ["double-c", "double-m", "ate-ending"] },
+    { "id": "w-accompany", "word": "accompany", "contextSentence": "She asked her friend to accompany her to the concert.", "patterns": ["double-c"] },
+    { "id": "w-according", "word": "according", "contextSentence": "According to the weather forecast, it will rain tomorrow.", "patterns": ["double-c"] },
+    { "id": "w-achieve", "word": "achieve", "contextSentence": "She worked hard to achieve her goals.", "patterns": ["ie-ei-swap"] },
+    { "id": "w-aggressive", "word": "aggressive", "contextSentence": "The dog became aggressive when strangers approached.", "patterns": ["double-g", "double-s"] },
+    { "id": "w-amateur", "word": "amateur", "contextSentence": "He was an amateur photographer who loved taking pictures.", "patterns": ["schwa-vowel"] },
+    { "id": "w-ancient", "word": "ancient", "contextSentence": "The ancient castle stood on top of the hill.", "patterns": ["ie-ei-swap", "ent-ant"] },
+    { "id": "w-apparent", "word": "apparent", "contextSentence": "It was apparent that the team had practised hard.", "patterns": ["double-p", "ent-ant"] },
+    { "id": "w-appreciate", "word": "appreciate", "contextSentence": "I appreciate your help with the project.", "patterns": ["double-p", "ate-ending"] },
+    { "id": "w-attached", "word": "attached", "contextSentence": "The label was attached to the parcel.", "patterns": ["double-t"] },
+    { "id": "w-available", "word": "available", "contextSentence": "There are no seats available on the train.", "patterns": ["ible-able", "schwa-vowel"] },
+    { "id": "w-average", "word": "average", "contextSentence": "The average temperature in July is twenty degrees.", "patterns": ["schwa-vowel"] },
+    { "id": "w-awkward", "word": "awkward", "contextSentence": "There was an awkward silence in the room.", "patterns": ["silent-w"] },
+    { "id": "w-bargain", "word": "bargain", "contextSentence": "She found a real bargain at the market.", "patterns": ["schwa-vowel"] },
+    { "id": "w-bruise", "word": "bruise", "contextSentence": "He had a bruise on his knee from falling over.", "patterns": ["uis-pattern"] },
+    { "id": "w-category", "word": "category", "contextSentence": "Each book belongs to a different category.", "patterns": ["schwa-vowel", "ary-ery"] },
+    { "id": "w-cemetery", "word": "cemetery", "contextSentence": "The old cemetery was at the edge of the village.", "patterns": ["ary-ery", "schwa-vowel"] },
+    { "id": "w-committee", "word": "committee", "contextSentence": "The committee met to discuss the school fete.", "patterns": ["double-m", "double-t", "double-e"] },
+    { "id": "w-communicate", "word": "communicate", "contextSentence": "It is important to communicate clearly.", "patterns": ["double-m", "ate-ending"] },
+    { "id": "w-community", "word": "community", "contextSentence": "The community came together to clean the park.", "patterns": ["double-m"] },
+    { "id": "w-competition", "word": "competition", "contextSentence": "She entered the spelling competition at school.", "patterns": ["tion-sion", "schwa-vowel"] },
+    { "id": "w-conscience", "word": "conscience", "contextSentence": "His conscience told him to tell the truth.", "patterns": ["ence-ance", "sc-pattern"] },
+    { "id": "w-conscious", "word": "conscious", "contextSentence": "She was conscious of the noise outside.", "patterns": ["ous-ious", "sc-pattern"] },
+    { "id": "w-controversy", "word": "controversy", "contextSentence": "The decision caused a great deal of controversy.", "patterns": ["schwa-vowel", "ary-ery"] },
+    { "id": "w-convenience", "word": "convenience", "contextSentence": "The shop was open for the convenience of customers.", "patterns": ["ence-ance", "ie-ei-swap"] },
+    { "id": "w-correspond", "word": "correspond", "contextSentence": "The two friends used to correspond by letter.", "patterns": ["double-r"] },
+    { "id": "w-criticise", "word": "criticise", "contextSentence": "It is easy to criticise but harder to help.", "patterns": ["ise-ending"] },
+    { "id": "w-curiosity", "word": "curiosity", "contextSentence": "Her curiosity led her to explore the old house.", "patterns": ["ous-ious", "schwa-vowel"] },
+    { "id": "w-definite", "word": "definite", "contextSentence": "We need a definite answer by Friday.", "patterns": ["schwa-vowel", "ite-ending"] },
+    { "id": "w-desperate", "word": "desperate", "contextSentence": "They were desperate to find shelter from the storm.", "patterns": ["schwa-vowel", "ate-ending"] },
+    { "id": "w-determined", "word": "determined", "contextSentence": "She was determined to finish the race.", "patterns": ["schwa-vowel"] },
+    { "id": "w-develop", "word": "develop", "contextSentence": "The town continued to develop over the years.", "patterns": ["schwa-vowel"] },
+    { "id": "w-dictionary", "word": "dictionary", "contextSentence": "Look up the word in the dictionary.", "patterns": ["tion-sion", "ary-ery"] },
+    { "id": "w-disastrous", "word": "disastrous", "contextSentence": "The floods had a disastrous effect on the village.", "patterns": ["ous-ious", "dis-mis"] },
+    { "id": "w-embarrass", "word": "embarrass", "contextSentence": "Please do not embarrass me in front of my friends.", "patterns": ["double-r", "double-s"] },
+    { "id": "w-environment", "word": "environment", "contextSentence": "We must protect the environment for future generations.", "patterns": ["ment-ending", "schwa-vowel"] },
+    { "id": "w-equip", "word": "equip", "contextSentence": "The school will equip every classroom with new computers.", "patterns": ["qu-pattern"] },
+    { "id": "w-equipped", "word": "equipped", "contextSentence": "The explorers were well equipped for the journey.", "patterns": ["double-p", "qu-pattern"] },
+    { "id": "w-especially", "word": "especially", "contextSentence": "She loved all animals, especially horses.", "patterns": ["ly-ending", "schwa-vowel"] },
+    { "id": "w-exaggerate", "word": "exaggerate", "contextSentence": "Try not to exaggerate when telling the story.", "patterns": ["double-g", "ate-ending"] },
+    { "id": "w-excellent", "word": "excellent", "contextSentence": "The food at the restaurant was excellent.", "patterns": ["double-l", "ent-ant"] },
+    { "id": "w-existence", "word": "existence", "contextSentence": "No one knew of the secret tunnel's existence.", "patterns": ["ence-ance", "schwa-vowel"] },
+    { "id": "w-explanation", "word": "explanation", "contextSentence": "She gave a clear explanation of the rules.", "patterns": ["tion-sion"] },
+    { "id": "w-familiar", "word": "familiar", "contextSentence": "The tune sounded familiar to everyone.", "patterns": ["schwa-vowel"] },
+    { "id": "w-foreign", "word": "foreign", "contextSentence": "They visited several foreign countries last summer.", "patterns": ["ie-ei-swap", "silent-g"] },
+    { "id": "w-forty", "word": "forty", "contextSentence": "There are forty children in the class.", "patterns": ["schwa-vowel"] },
+    { "id": "w-frequently", "word": "frequently", "contextSentence": "She frequently visited the library after school.", "patterns": ["ly-ending", "qu-pattern"] },
+    { "id": "w-government", "word": "government", "contextSentence": "The government announced new plans for schools.", "patterns": ["ment-ending", "schwa-vowel"] },
+    { "id": "w-guarantee", "word": "guarantee", "contextSentence": "The shop offered a money-back guarantee.", "patterns": ["gu-pattern"] },
+    { "id": "w-harass", "word": "harass", "contextSentence": "It is wrong to harass anyone.", "patterns": ["double-s"] },
+    { "id": "w-hindrance", "word": "hindrance", "contextSentence": "The heavy rain was a hindrance to the builders.", "patterns": ["ence-ance", "schwa-vowel"] },
+    { "id": "w-identity", "word": "identity", "contextSentence": "She kept her identity a secret.", "patterns": ["schwa-vowel"] },
+    { "id": "w-immediate", "word": "immediate", "contextSentence": "The problem required immediate attention.", "patterns": ["double-m", "ate-ending"] },
+    { "id": "w-immediately", "word": "immediately", "contextSentence": "Please come here immediately.", "patterns": ["double-m", "ly-ending", "ate-ending"] },
+    { "id": "w-individual", "word": "individual", "contextSentence": "Each individual has their own strengths.", "patterns": ["schwa-vowel", "al-el"] },
+    { "id": "w-interfere", "word": "interfere", "contextSentence": "Please do not interfere with the experiment.", "patterns": ["ere-ending"] },
+    { "id": "w-interrupt", "word": "interrupt", "contextSentence": "It is rude to interrupt when someone is speaking.", "patterns": ["double-r"] },
+    { "id": "w-language", "word": "language", "contextSentence": "She could speak more than one language.", "patterns": ["gu-pattern", "schwa-vowel"] },
+    { "id": "w-leisure", "word": "leisure", "contextSentence": "He spent his leisure time reading books.", "patterns": ["ie-ei-swap"] },
+    { "id": "w-lightning", "word": "lightning", "contextSentence": "The lightning lit up the sky during the storm.", "patterns": ["ght-pattern", "silent-g"] },
+    { "id": "w-marvellous", "word": "marvellous", "contextSentence": "The fireworks display was absolutely marvellous.", "patterns": ["double-l", "ous-ious"] },
+    { "id": "w-mischievous", "word": "mischievous", "contextSentence": "The mischievous kitten knocked over the vase.", "patterns": ["ous-ious", "ie-ei-swap"] },
+    { "id": "w-muscle", "word": "muscle", "contextSentence": "He pulled a muscle while playing football.", "patterns": ["silent-c", "al-el"] },
+    { "id": "w-necessary", "word": "necessary", "contextSentence": "It is necessary to wear a helmet when cycling.", "patterns": ["double-s", "ary-ery"] },
+    { "id": "w-neighbour", "word": "neighbour", "contextSentence": "Our neighbour has a lovely garden.", "patterns": ["ie-ei-swap", "ough-pattern"] },
+    { "id": "w-nuisance", "word": "nuisance", "contextSentence": "The noisy roadworks were a real nuisance.", "patterns": ["uis-pattern", "ence-ance"] },
+    { "id": "w-occupy", "word": "occupy", "contextSentence": "The family will occupy the house from next week.", "patterns": ["double-c"] },
+    { "id": "w-occur", "word": "occur", "contextSentence": "Accidents can occur when you least expect them.", "patterns": ["double-c"] },
+    { "id": "w-opportunity", "word": "opportunity", "contextSentence": "This is a wonderful opportunity to learn something new.", "patterns": ["double-p"] },
+    { "id": "w-parliament", "word": "parliament", "contextSentence": "The new law was debated in parliament.", "patterns": ["schwa-vowel", "ment-ending"] },
+    { "id": "w-persuade", "word": "persuade", "contextSentence": "She tried to persuade him to join the team.", "patterns": ["schwa-vowel"] },
+    { "id": "w-physical", "word": "physical", "contextSentence": "Regular physical exercise is good for your health.", "patterns": ["ph-sound", "al-el"] },
+    { "id": "w-prejudice", "word": "prejudice", "contextSentence": "We should treat everyone fairly and without prejudice.", "patterns": ["schwa-vowel"] },
+    { "id": "w-privilege", "word": "privilege", "contextSentence": "It was a privilege to meet the author.", "patterns": ["schwa-vowel"] },
+    { "id": "w-profession", "word": "profession", "contextSentence": "Teaching is a rewarding profession.", "patterns": ["double-s", "tion-sion"] },
+    { "id": "w-programme", "word": "programme", "contextSentence": "The television programme was very interesting.", "patterns": ["double-m"] },
+    { "id": "w-pronunciation", "word": "pronunciation", "contextSentence": "Check the pronunciation of the word in the dictionary.", "patterns": ["tion-sion", "schwa-vowel"] },
+    { "id": "w-queue", "word": "queue", "contextSentence": "There was a long queue at the post office.", "patterns": ["qu-pattern", "ue-ending"] },
+    { "id": "w-recognise", "word": "recognise", "contextSentence": "I did not recognise her with her new haircut.", "patterns": ["ise-ending", "silent-g"] },
+    { "id": "w-recommend", "word": "recommend", "contextSentence": "I would recommend this book to anyone.", "patterns": ["double-m"] },
+    { "id": "w-relevant", "word": "relevant", "contextSentence": "Please include only relevant information in your report.", "patterns": ["ent-ant", "schwa-vowel"] },
+    { "id": "w-restaurant", "word": "restaurant", "contextSentence": "We had dinner at a lovely restaurant.", "patterns": ["ent-ant", "schwa-vowel"] },
+    { "id": "w-rhyme", "word": "rhyme", "contextSentence": "Can you think of a word that will rhyme with cat?", "patterns": ["silent-h", "rh-pattern"] },
+    { "id": "w-rhythm", "word": "rhythm", "contextSentence": "The drummer kept a steady rhythm throughout the song.", "patterns": ["silent-h", "rh-pattern"] },
+    { "id": "w-sacrifice", "word": "sacrifice", "contextSentence": "She had to sacrifice her free time to finish the project.", "patterns": ["schwa-vowel"] },
+    { "id": "w-secretary", "word": "secretary", "contextSentence": "The secretary took notes during the meeting.", "patterns": ["ary-ery", "schwa-vowel"] },
+    { "id": "w-shoulder", "word": "shoulder", "contextSentence": "She carried the bag over her shoulder.", "patterns": ["ough-pattern"] },
+    { "id": "w-signature", "word": "signature", "contextSentence": "Please write your signature at the bottom of the page.", "patterns": ["silent-g", "schwa-vowel"] },
+    { "id": "w-sincere", "word": "sincere", "contextSentence": "He gave a sincere apology for his mistake.", "patterns": ["ere-ending"] },
+    { "id": "w-soldier", "word": "soldier", "contextSentence": "The soldier marched bravely into battle.", "patterns": ["silent-d"] },
+    { "id": "w-stomach", "word": "stomach", "contextSentence": "She had a pain in her stomach after eating too much.", "patterns": ["ch-sound", "schwa-vowel"] },
+    { "id": "w-sufficient", "word": "sufficient", "contextSentence": "Make sure you have sufficient water for the walk.", "patterns": ["double-f", "ent-ant"] },
+    { "id": "w-suggest", "word": "suggest", "contextSentence": "I suggest we leave early to avoid the traffic.", "patterns": ["double-g"] },
+    { "id": "w-symbol", "word": "symbol", "contextSentence": "The dove is a symbol of peace.", "patterns": ["al-el", "schwa-vowel"] },
+    { "id": "w-system", "word": "system", "contextSentence": "The school has a new reward system.", "patterns": ["schwa-vowel"] },
+    { "id": "w-temperature", "word": "temperature", "contextSentence": "The temperature dropped below freezing last night.", "patterns": ["schwa-vowel"] },
+    { "id": "w-thorough", "word": "thorough", "contextSentence": "She did a thorough check of her homework.", "patterns": ["ough-pattern"] },
+    { "id": "w-twelfth", "word": "twelfth", "contextSentence": "Her birthday is on the twelfth of March.", "patterns": ["silent-f"] },
+    { "id": "w-variety", "word": "variety", "contextSentence": "The shop sells a wide variety of sweets.", "patterns": ["schwa-vowel"] },
+    { "id": "w-vegetable", "word": "vegetable", "contextSentence": "Carrots are her favourite vegetable.", "patterns": ["schwa-vowel", "ible-able"] },
+    { "id": "w-vehicle", "word": "vehicle", "contextSentence": "The vehicle was parked outside the school.", "patterns": ["silent-h", "al-el"] },
+    { "id": "w-yacht", "word": "yacht", "contextSentence": "They sailed the yacht across the harbour.", "patterns": ["silent-c", "ch-sound"] }
+  ],
+  "patterns": [
+    { "id": "double-c", "name": "Double C", "description": "Words with double letter c", "category": "double-letters" },
+    { "id": "double-m", "name": "Double M", "description": "Words with double letter m", "category": "double-letters" },
+    { "id": "double-s", "name": "Double S", "description": "Words with double letter s", "category": "double-letters" },
+    { "id": "double-r", "name": "Double R", "description": "Words with double letter r", "category": "double-letters" },
+    { "id": "double-l", "name": "Double L", "description": "Words with double letter l", "category": "double-letters" },
+    { "id": "double-f", "name": "Double F", "description": "Words with double letter f", "category": "double-letters" },
+    { "id": "double-t", "name": "Double T", "description": "Words with double letter t", "category": "double-letters" },
+    { "id": "double-p", "name": "Double P", "description": "Words with double letter p", "category": "double-letters" },
+    { "id": "double-g", "name": "Double G", "description": "Words with double letter g", "category": "double-letters" },
+    { "id": "double-e", "name": "Double E", "description": "Words with double letter e", "category": "double-letters" },
+    { "id": "silent-h", "name": "Silent H", "description": "Words with a silent letter h", "category": "silent-letters" },
+    { "id": "silent-g", "name": "Silent G", "description": "Words with a silent letter g", "category": "silent-letters" },
+    { "id": "silent-c", "name": "Silent C", "description": "Words with a silent letter c", "category": "silent-letters" },
+    { "id": "silent-w", "name": "Silent W", "description": "Words with a silent letter w", "category": "silent-letters" },
+    { "id": "silent-d", "name": "Silent D", "description": "Words with a silent letter d", "category": "silent-letters" },
+    { "id": "silent-f", "name": "Silent F", "description": "Words with a silent or unusual letter f", "category": "silent-letters" },
+    { "id": "ie-ei-swap", "name": "IE / EI Confusion", "description": "Words where ie and ei are commonly confused", "category": "vowel-confusion" },
+    { "id": "tion-sion", "name": "-tion / -sion Suffix", "description": "Words ending in -tion or -sion", "category": "suffix-patterns" },
+    { "id": "ous-ious", "name": "-ous / -ious Suffix", "description": "Words ending in -ous or -ious", "category": "suffix-patterns" },
+    { "id": "ible-able", "name": "-ible / -able Suffix", "description": "Words ending in -ible or -able", "category": "suffix-patterns" },
+    { "id": "ence-ance", "name": "-ence / -ance Suffix", "description": "Words ending in -ence or -ance", "category": "suffix-patterns" },
+    { "id": "ent-ant", "name": "-ent / -ant Suffix", "description": "Words ending in -ent or -ant", "category": "suffix-patterns" },
+    { "id": "ary-ery", "name": "-ary / -ery Suffix", "description": "Words ending in -ary or -ery", "category": "suffix-patterns" },
+    { "id": "al-el", "name": "-al / -el Ending", "description": "Words ending in -al or -el", "category": "suffix-patterns" },
+    { "id": "ly-ending", "name": "-ly Ending", "description": "Words ending in -ly", "category": "suffix-patterns" },
+    { "id": "ment-ending", "name": "-ment Ending", "description": "Words ending in -ment", "category": "suffix-patterns" },
+    { "id": "ate-ending", "name": "-ate Ending", "description": "Words ending in -ate", "category": "suffix-patterns" },
+    { "id": "ise-ending", "name": "-ise Ending", "description": "Words ending in -ise (British English)", "category": "suffix-patterns" },
+    { "id": "dis-mis", "name": "dis- / mis- Prefix", "description": "Words with dis- or mis- prefix", "category": "prefix-patterns" },
+    { "id": "schwa-vowel", "name": "Unstressed Vowel (Schwa)", "description": "Words with unstressed vowels that are hard to hear", "category": "vowel-confusion" },
+    { "id": "ough-pattern", "name": "OUGH Pattern", "description": "Words containing the ough letter combination", "category": "unusual-combinations" },
+    { "id": "ght-pattern", "name": "GHT Pattern", "description": "Words containing the ght letter combination", "category": "unusual-combinations" },
+    { "id": "ph-sound", "name": "PH Sound", "description": "Words where ph makes an f sound", "category": "unusual-combinations" },
+    { "id": "ch-sound", "name": "CH Sound", "description": "Words where ch makes an unusual sound", "category": "unusual-combinations" },
+    { "id": "sc-pattern", "name": "SC Pattern", "description": "Words with the sc letter combination", "category": "unusual-combinations" },
+    { "id": "qu-pattern", "name": "QU Pattern", "description": "Words with the qu letter combination", "category": "unusual-combinations" },
+    { "id": "gu-pattern", "name": "GU Pattern", "description": "Words with the gu letter combination", "category": "unusual-combinations" },
+    { "id": "rh-pattern", "name": "RH Pattern", "description": "Words beginning with rh", "category": "unusual-combinations" },
+    { "id": "uis-pattern", "name": "UIS Pattern", "description": "Words containing the uis letter combination", "category": "unusual-combinations" },
+    { "id": "ue-ending", "name": "-ue Ending", "description": "Words ending in -ue", "category": "suffix-patterns" },
+    { "id": "ere-ending", "name": "-ere Ending", "description": "Words ending in -ere", "category": "suffix-patterns" },
+    { "id": "ite-ending", "name": "-ite Ending", "description": "Words ending in -ite", "category": "suffix-patterns" }
+  ]
+}
