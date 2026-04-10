@@ -1,0 +1,2445 @@
+{
+  "accommodate": {
+    "word": "accommodate",
+    "morphemes": [
+      {
+        "part": "ac",
+        "type": "prefix",
+        "meaning": "toward"
+      },
+      {
+        "part": "commod",
+        "type": "root",
+        "meaning": "fitting"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "to make"
+      }
+    ],
+    "definition": "To adjust something to fit a particular need or situation; to make room for something or someone.",
+    "related": [
+      "compute",
+      "command",
+      "combat",
+      "modify",
+      "compact"
+    ]
+  },
+  "accompany": {
+    "word": "accompany",
+    "morphemes": [
+      {
+        "part": "ac",
+        "type": "prefix",
+        "meaning": "toward"
+      },
+      {
+        "part": "company",
+        "type": "root",
+        "meaning": "companion"
+      }
+    ],
+    "definition": "To go along with someone or something; to be with them during an event or activity.",
+    "related": [
+      "companion",
+      "complete",
+      "component",
+      "conceal",
+      "convey"
+    ]
+  },
+  "according": {
+    "word": "according",
+    "morphemes": [
+      {
+        "part": "ac",
+        "type": "prefix",
+        "meaning": "toward"
+      },
+      {
+        "part": "cord",
+        "type": "root",
+        "meaning": "heart, agreement"
+      },
+      {
+        "part": "ing",
+        "type": "suffix",
+        "meaning": "doing"
+      }
+    ],
+    "definition": "to be in agreement with; in line with; in response to",
+    "related": [
+      "correct",
+      "accord",
+      "cordial",
+      "correspond",
+      "consider"
+    ]
+  },
+  "achieve": {
+    "word": "achieve",
+    "morphemes": [
+      {
+        "part": "a",
+        "type": "prefix",
+        "meaning": "to"
+      },
+      {
+        "part": "chieve",
+        "type": "root",
+        "meaning": "come to an end"
+      }
+    ],
+    "definition": "To accomplish something successfully; to realize a goal or intention.",
+    "related": [
+      "achromatic",
+      "achieve",
+      "achondroplasia",
+      "achilles",
+      "achlys"
+    ]
+  },
+  "aggressive": {
+    "word": "aggressive",
+    "morphemes": [
+      {
+        "part": "ag",
+        "type": "prefix",
+        "meaning": "toward"
+      },
+      {
+        "part": "gress",
+        "type": "root",
+        "meaning": "step, go"
+      },
+      {
+        "part": "ive",
+        "type": "suffix",
+        "meaning": "having the quality of"
+      }
+    ],
+    "definition": "The word describes behavior that is hostile, forceful, and attacking towards others.",
+    "related": [
+      "aggressive",
+      "agreement",
+      "progress",
+      "regress",
+      "aggressive"
+    ]
+  },
+  "amateur": {
+    "word": "amateur",
+    "morphemes": [
+      {
+        "part": "amat",
+        "type": "root",
+        "meaning": "love"
+      },
+      {
+        "part": "eur",
+        "type": "suffix",
+        "meaning": "one who"
+      }
+    ],
+    "definition": "A person who enjoys doing something for pleasure, often without being paid or professional.",
+    "related": [
+      "master",
+      "expert",
+      "hobbyist",
+      "novice",
+      "practitioner"
+    ]
+  },
+  "ancient": {
+    "word": "ancient",
+    "morphemes": [
+      {
+        "part": "anci",
+        "type": "root",
+        "meaning": "old, before"
+      },
+      {
+        "part": "ent",
+        "type": "suffix",
+        "meaning": "being"
+      }
+    ],
+    "definition": "Relating to a time long ago, especially a period before the Middle Ages.",
+    "related": [
+      "science",
+      "incident",
+      "incentive",
+      "efficient",
+      "prehistoric"
+    ]
+  },
+  "apparent": {
+    "word": "apparent",
+    "morphemes": [
+      {
+        "part": "ap",
+        "type": "prefix",
+        "meaning": "toward"
+      },
+      {
+        "part": "par",
+        "type": "root",
+        "meaning": "appear"
+      },
+      {
+        "part": "ent",
+        "type": "suffix",
+        "meaning": "being"
+      }
+    ],
+    "definition": "Clearly visible or obvious; easily noticed or understood.",
+    "related": [
+      "appearance",
+      "apparent",
+      "event",
+      "present",
+      "prevent"
+    ]
+  },
+  "appreciate": {
+    "word": "appreciate",
+    "morphemes": [
+      {
+        "part": "ap",
+        "type": "prefix",
+        "meaning": "toward"
+      },
+      {
+        "part": "preci",
+        "type": "root",
+        "meaning": "value, price"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "to make"
+      }
+    ],
+    "definition": "To feel thankful for something; to recognize its value or worth.",
+    "related": [
+      "precious",
+      "appreciable",
+      "precise",
+      "precede",
+      "precaution"
+    ]
+  },
+  "attached": {
+    "word": "attached",
+    "morphemes": [
+      {
+        "part": "at",
+        "type": "prefix",
+        "meaning": "to"
+      },
+      {
+        "part": "tach",
+        "type": "root",
+        "meaning": "fasten"
+      },
+      {
+        "part": "ed",
+        "type": "suffix",
+        "meaning": "past tense"
+      }
+    ],
+    "definition": "Connected firmly; joined in a way that cannot be easily separated.",
+    "related": [
+      "attach",
+      "attachedness",
+      "attaching",
+      "attache",
+      "attachment"
+    ]
+  },
+  "available": {
+    "word": "available",
+    "morphemes": [
+      {
+        "part": "avail",
+        "type": "root",
+        "meaning": "be of use"
+      },
+      {
+        "part": "able",
+        "type": "suffix",
+        "meaning": "can be"
+      }
+    ],
+    "definition": "Ready and free for use or selection; open to options.",
+    "related": [
+      "value",
+      "validate",
+      "variable",
+      "ability",
+      "evaluate"
+    ]
+  },
+  "average": {
+    "word": "average",
+    "morphemes": [
+      {
+        "part": "aver",
+        "type": "root",
+        "meaning": "middle"
+      },
+      {
+        "part": "age",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "To find a typical or usual value when many things are different.",
+    "related": [
+      "variation",
+      "verify",
+      "verifyable",
+      "veritable",
+      "verisimilitude"
+    ]
+  },
+  "awkward": {
+    "word": "awkward",
+    "morphemes": [
+      {
+        "part": "awk",
+        "type": "root",
+        "meaning": "wrong direction"
+      },
+      {
+        "part": "ward",
+        "type": "suffix",
+        "meaning": "in the direction of"
+      }
+    ],
+    "definition": "Uncomfortable because of being clumsy or out of place; not fitting in well.",
+    "related": [
+      "unusual",
+      "strange",
+      "odd",
+      "hesitant",
+      "clumsy"
+    ]
+  },
+  "bargain": {
+    "word": "bargain",
+    "morphemes": [
+      {
+        "part": "bargain",
+        "type": "root",
+        "meaning": "agreement, deal"
+      }
+    ],
+    "definition": "To receive something at a lower than usual price, often through negotiation.",
+    "related": [
+      "arrange",
+      "bargue",
+      "range",
+      "change",
+      "strange"
+    ]
+  },
+  "bruise": {
+    "word": "bruise",
+    "morphemes": [
+      {
+        "part": "bruise",
+        "type": "root",
+        "meaning": "to crush"
+      }
+    ],
+    "definition": "It’s what you get on your skin after you’ve been hit or bumped, causing a discoloration.",
+    "related": [
+      "rub",
+      "revise",
+      "subside",
+      "rise",
+      "abuse"
+    ]
+  },
+  "category": {
+    "word": "category",
+    "morphemes": [
+      {
+        "part": "categor",
+        "type": "root",
+        "meaning": "group, class"
+      },
+      {
+        "part": "y",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "A group of things that share similar qualities or are used for a specific purpose.",
+    "related": [
+      "catalog",
+      "logical",
+      "category",
+      "cataloging",
+      "categorize"
+    ]
+  },
+  "cemetery": {
+    "word": "cemetery",
+    "morphemes": [
+      {
+        "part": "cemeter",
+        "type": "root",
+        "meaning": "sleeping place"
+      },
+      {
+        "part": "y",
+        "type": "suffix",
+        "meaning": "place of"
+      }
+    ],
+    "definition": "A ground where people are buried, often with memorials or monuments.",
+    "related": [
+      "meter",
+      "metric",
+      "survey",
+      "emetery",
+      "memorial"
+    ]
+  },
+  "committee": {
+    "word": "committee",
+    "morphemes": [
+      {
+        "part": "com",
+        "type": "prefix",
+        "meaning": "together"
+      },
+      {
+        "part": "mitt",
+        "type": "root",
+        "meaning": "send"
+      },
+      {
+        "part": "ee",
+        "type": "suffix",
+        "meaning": "one who receives"
+      }
+    ],
+    "definition": "A group of people who work together on a particular task or project.",
+    "related": [
+      "commitment",
+      "committee member",
+      "committer",
+      "combine",
+      "commence"
+    ]
+  },
+  "communicate": {
+    "word": "communicate",
+    "morphemes": [
+      {
+        "part": "com",
+        "type": "prefix",
+        "meaning": "together"
+      },
+      {
+        "part": "munic",
+        "type": "root",
+        "meaning": "share"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "to make"
+      }
+    ],
+    "definition": "To share information or ideas with others; to express oneself clearly.",
+    "related": [
+      "mutation",
+      "mutter",
+      "automate",
+      "consult",
+      "transmit"
+    ]
+  },
+  "community": {
+    "word": "community",
+    "morphemes": [
+      {
+        "part": "com",
+        "type": "prefix",
+        "meaning": "together"
+      },
+      {
+        "part": "mun",
+        "type": "root",
+        "meaning": "service, duty"
+      },
+      {
+        "part": "ity",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "A group of people living close together, often sharing common interests or goals.",
+    "related": [
+      "municipal",
+      "unity",
+      "immunity",
+      "university",
+      "common"
+    ]
+  },
+  "competition": {
+    "word": "competition",
+    "morphemes": [
+      {
+        "part": "com",
+        "type": "prefix",
+        "meaning": "together"
+      },
+      {
+        "part": "petit",
+        "type": "root",
+        "meaning": "seek"
+      },
+      {
+        "part": "ion",
+        "type": "suffix",
+        "meaning": "act of"
+      }
+    ],
+    "definition": "A contest or struggle where many people or teams try to do the best they can against each other.",
+    "related": [
+      "participate",
+      "petition",
+      "competitive",
+      "potential",
+      "petitioning"
+    ]
+  },
+  "conscience": {
+    "word": "conscience",
+    "morphemes": [
+      {
+        "part": "con",
+        "type": "prefix",
+        "meaning": "with"
+      },
+      {
+        "part": "sci",
+        "type": "root",
+        "meaning": "know"
+      },
+      {
+        "part": "ence",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "A feeling of right and wrong; a sense of morality or being aware of one’s actions and their impact.",
+    "related": [
+      "science",
+      "conscious",
+      "incident",
+      "conceive",
+      "consensus"
+    ]
+  },
+  "conscious": {
+    "word": "conscious",
+    "morphemes": [
+      {
+        "part": "con",
+        "type": "prefix",
+        "meaning": "with"
+      },
+      {
+        "part": "sci",
+        "type": "root",
+        "meaning": "know"
+      },
+      {
+        "part": "ous",
+        "type": "suffix",
+        "meaning": "full of"
+      }
+    ],
+    "definition": "Aware of oneself and one’s surroundings; having an understanding of what is happening.",
+    "related": [
+      "science",
+      "scious",
+      "conscious",
+      "scion",
+      "scenario"
+    ]
+  },
+  "controversy": {
+    "word": "controversy",
+    "morphemes": [
+      {
+        "part": "contro",
+        "type": "prefix",
+        "meaning": "against"
+      },
+      {
+        "part": "vers",
+        "type": "root",
+        "meaning": "turn"
+      },
+      {
+        "part": "y",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "A situation or event that causes strong disagreement or debate.",
+    "related": [
+      "convert",
+      "conversation",
+      "virtue",
+      "certain",
+      "verify"
+    ]
+  },
+  "convenience": {
+    "word": "convenience",
+    "morphemes": [
+      {
+        "part": "con",
+        "type": "prefix",
+        "meaning": "together"
+      },
+      {
+        "part": "veni",
+        "type": "root",
+        "meaning": "come"
+      },
+      {
+        "part": "ence",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "It’s something that makes a process or task easier or more suitable for someone.",
+    "related": [
+      "convened",
+      "convening",
+      "conveny",
+      "convenous",
+      "convenient"
+    ]
+  },
+  "correspond": {
+    "word": "correspond",
+    "morphemes": [
+      {
+        "part": "cor",
+        "type": "prefix",
+        "meaning": "together"
+      },
+      {
+        "part": "re",
+        "type": "prefix",
+        "meaning": "back"
+      },
+      {
+        "part": "spond",
+        "type": "root",
+        "meaning": "promise"
+      }
+    ],
+    "definition": "To relate in a matching or similar way; to have a parallel or similar relationship.",
+    "related": [
+      "respond",
+      "response",
+      "correspondent",
+      "spontaneous",
+      "accident"
+    ]
+  },
+  "criticise": {
+    "word": "criticise",
+    "morphemes": [
+      {
+        "part": "critic",
+        "type": "root",
+        "meaning": "judge"
+      },
+      {
+        "part": "ise",
+        "type": "suffix",
+        "meaning": "to make"
+      }
+    ],
+    "definition": "To express an adverse judgment about something, often in a formal way; to express disapproval or objection.",
+    "related": [
+      "critic",
+      "critique",
+      "contradict",
+      "contrary",
+      "criticism"
+    ]
+  },
+  "curiosity": {
+    "word": "curiosity",
+    "morphemes": [
+      {
+        "part": "curios",
+        "type": "root",
+        "meaning": "eager to know"
+      },
+      {
+        "part": "ity",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "A strong desire to learn or know something; a feeling of interest and wonder.",
+    "related": [
+      "curate",
+      "curriculum",
+      "curtail",
+      "current",
+      "curse"
+    ]
+  },
+  "definite": {
+    "word": "definite",
+    "morphemes": [
+      {
+        "part": "de",
+        "type": "prefix",
+        "meaning": "completely"
+      },
+      {
+        "part": "fin",
+        "type": "root",
+        "meaning": "end, limit"
+      },
+      {
+        "part": "ite",
+        "type": "suffix",
+        "meaning": "having quality of"
+      }
+    ],
+    "definition": "certain, sure, established, fixed, assured",
+    "related": [
+      "finish",
+      "finite",
+      "definite",
+      "definite-ness",
+      "infinitesimal"
+    ]
+  },
+  "desperate": {
+    "word": "desperate",
+    "morphemes": [
+      {
+        "part": "de",
+        "type": "prefix",
+        "meaning": "without"
+      },
+      {
+        "part": "sper",
+        "type": "root",
+        "meaning": "hope"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "having quality of"
+      }
+    ],
+    "definition": "Feeling intensely worried or needing something badly, often to a worrying degree.",
+    "related": [
+      "separate",
+      "disperse",
+      "enterprise",
+      "response",
+      "respect"
+    ]
+  },
+  "determined": {
+    "word": "determined",
+    "morphemes": [
+      {
+        "part": "de",
+        "type": "prefix",
+        "meaning": "completely"
+      },
+      {
+        "part": "termin",
+        "type": "root",
+        "meaning": "end, limit"
+      },
+      {
+        "part": "ed",
+        "type": "suffix",
+        "meaning": "having"
+      }
+    ],
+    "definition": "Having made up one's mind firmly and will not change it, especially because of difficulties.",
+    "related": [
+      "terminate",
+      "terminating",
+      "certain",
+      "certification",
+      "terminal"
+    ]
+  },
+  "develop": {
+    "word": "develop",
+    "morphemes": [
+      {
+        "part": "de",
+        "type": "prefix",
+        "meaning": "un-, remove"
+      },
+      {
+        "part": "velop",
+        "type": "root",
+        "meaning": "wrap"
+      }
+    ],
+    "definition": "To grow or improve over time; to advance or mature.",
+    "related": [
+      "development",
+      "develop",
+      "evolution",
+      "develope",
+      "productive"
+    ]
+  },
+  "dictionary": {
+    "word": "dictionary",
+    "morphemes": [
+      {
+        "part": "dict",
+        "type": "root",
+        "meaning": "say, speak"
+      },
+      {
+        "part": "ion",
+        "type": "suffix",
+        "meaning": "act of"
+      },
+      {
+        "part": "ary",
+        "type": "suffix",
+        "meaning": "place for"
+      }
+    ],
+    "definition": "A book containing an alphabetical list of words and their definitions, used for reference.",
+    "related": [
+      "dictate",
+      "diction",
+      "dictatorial",
+      "contradict",
+      "education"
+    ]
+  },
+  "disastrous": {
+    "word": "disastrous",
+    "morphemes": [
+      {
+        "part": "dis",
+        "type": "prefix",
+        "meaning": "bad"
+      },
+      {
+        "part": "astr",
+        "type": "root",
+        "meaning": "star"
+      },
+      {
+        "part": "ous",
+        "type": "suffix",
+        "meaning": "full of"
+      }
+    ],
+    "definition": "Something that results in terrible harm or failure; a very bad outcome.",
+    "related": [
+      "destroy",
+      "threaten",
+      "fatal",
+      "harmful",
+      "catastrophic"
+    ]
+  },
+  "embarrass": {
+    "word": "embarrass",
+    "morphemes": [
+      {
+        "part": "em",
+        "type": "prefix",
+        "meaning": "in"
+      },
+      {
+        "part": "barrass",
+        "type": "root",
+        "meaning": "block, bar"
+      }
+    ],
+    "definition": "To feel awkward or ashamed, often due to the actions of others or a personal mistake.",
+    "related": [
+      "bar",
+      "barrier",
+      "arrest",
+      "assert",
+      "address"
+    ]
+  },
+  "environment": {
+    "word": "environment",
+    "morphemes": [
+      {
+        "part": "environ",
+        "type": "root",
+        "meaning": "surround"
+      },
+      {
+        "part": "ment",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "The surroundings or conditions that exist around a person or thing; the natural world.",
+    "related": [
+      "virtual",
+      "vernacular",
+      "vernier",
+      "version",
+      "veritable"
+    ]
+  },
+  "equip": {
+    "word": "equip",
+    "morphemes": [
+      {
+        "part": "equip",
+        "type": "root",
+        "meaning": "fit out"
+      }
+    ],
+    "definition": "To supply something needed for a particular purpose or activity; to furnish with necessary items.",
+    "related": [
+      "equal",
+      "equation",
+      "equip",
+      "expectation",
+      "exceptional"
+    ]
+  },
+  "equipped": {
+    "word": "equipped",
+    "morphemes": [
+      {
+        "part": "equip",
+        "type": "root",
+        "meaning": "fit out"
+      },
+      {
+        "part": "p",
+        "type": "root",
+        "meaning": "(doubled)"
+      },
+      {
+        "part": "ed",
+        "type": "suffix",
+        "meaning": "past tense"
+      }
+    ],
+    "definition": "Having everything necessary for a particular task or purpose; supplied with the appropriate tools or items.",
+    "related": [
+      "equipment",
+      "equation",
+      "equal",
+      "estimate",
+      "interpret"
+    ]
+  },
+  "especially": {
+    "word": "especially",
+    "morphemes": [
+      {
+        "part": "e",
+        "type": "prefix",
+        "meaning": "out"
+      },
+      {
+        "part": "special",
+        "type": "root",
+        "meaning": "particular"
+      },
+      {
+        "part": "ly",
+        "type": "suffix",
+        "meaning": "in the manner of"
+      }
+    ],
+    "definition": "Used to highlight something that is more important or particular than others.",
+    "related": [
+      "special",
+      "spectacle",
+      "spectator",
+      "spectroscopic",
+      "specter"
+    ]
+  },
+  "exaggerate": {
+    "word": "exaggerate",
+    "morphemes": [
+      {
+        "part": "ex",
+        "type": "prefix",
+        "meaning": "out, greatly"
+      },
+      {
+        "part": "agger",
+        "type": "root",
+        "meaning": "heap up"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "to make"
+      }
+    ],
+    "definition": "To make something seem bigger, better, or more important than it really is; to overstate.",
+    "related": [
+      "aggravate",
+      "augment",
+      "activate",
+      "elaborate",
+      "translate"
+    ]
+  },
+  "excellent": {
+    "word": "excellent",
+    "morphemes": [
+      {
+        "part": "ex",
+        "type": "prefix",
+        "meaning": "out, beyond"
+      },
+      {
+        "part": "cell",
+        "type": "root",
+        "meaning": "rise"
+      },
+      {
+        "part": "ent",
+        "type": "suffix",
+        "meaning": "being"
+      }
+    ],
+    "definition": "outstandingly good; superb; remarkable",
+    "related": [
+      "excellent",
+      "excellence",
+      "excel",
+      "excelled",
+      "excelling"
+    ]
+  },
+  "existence": {
+    "word": "existence",
+    "morphemes": [
+      {
+        "part": "ex",
+        "type": "prefix",
+        "meaning": "out"
+      },
+      {
+        "part": "ist",
+        "type": "root",
+        "meaning": "stand"
+      },
+      {
+        "part": "ence",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "The state of being real or actual; the fact of something having reality.",
+    "related": [
+      "exist",
+      "existent",
+      "existence",
+      "invest",
+      "investiture"
+    ]
+  },
+  "explanation": {
+    "word": "explanation",
+    "morphemes": [
+      {
+        "part": "ex",
+        "type": "prefix",
+        "meaning": "out"
+      },
+      {
+        "part": "plan",
+        "type": "root",
+        "meaning": "make flat, clear"
+      },
+      {
+        "part": "ation",
+        "type": "suffix",
+        "meaning": "act of"
+      }
+    ],
+    "definition": "A detailed description of something, often why it is the way it is, or how it works.",
+    "related": [
+      "explain",
+      "planning",
+      "planet",
+      "nation",
+      "relation"
+    ]
+  },
+  "familiar": {
+    "word": "familiar",
+    "morphemes": [
+      {
+        "part": "famili",
+        "type": "root",
+        "meaning": "family, household"
+      },
+      {
+        "part": "ar",
+        "type": "suffix",
+        "meaning": "relating to"
+      }
+    ],
+    "definition": "Knowing something well; acquainted with it; comfortable around it.",
+    "related": [
+      "family",
+      "familiarity",
+      "familiarize",
+      "familiarizing",
+      "famished"
+    ]
+  },
+  "foreign": {
+    "word": "foreign",
+    "morphemes": [
+      {
+        "part": "for",
+        "type": "root",
+        "meaning": "outside"
+      },
+      {
+        "part": "eign",
+        "type": "suffix",
+        "meaning": "belonging to"
+      }
+    ],
+    "definition": "Relating to a country or culture that is not one's own; unfamiliar to someone’s home country.",
+    "related": [
+      "foreignness",
+      "exterior",
+      "element",
+      "region",
+      "alien"
+    ]
+  },
+  "forty": {
+    "word": "forty",
+    "morphemes": [
+      {
+        "part": "fort",
+        "type": "root",
+        "meaning": "four tens"
+      },
+      {
+        "part": "y",
+        "type": "suffix",
+        "meaning": "number"
+      }
+    ],
+    "definition": "A number representing a quantity of sixteen multiplied by ten.",
+    "related": [
+      "hundred",
+      "thousand",
+      "billion",
+      "dozen",
+      "score"
+    ]
+  },
+  "frequently": {
+    "word": "frequently",
+    "morphemes": [
+      {
+        "part": "frequent",
+        "type": "root",
+        "meaning": "often"
+      },
+      {
+        "part": "ly",
+        "type": "suffix",
+        "meaning": "in the manner of"
+      }
+    ],
+    "definition": "Happening or done often; regularly.",
+    "related": [
+      "recent",
+      "incident",
+      "present",
+      "accent",
+      "content"
+    ]
+  },
+  "government": {
+    "word": "government",
+    "morphemes": [
+      {
+        "part": "govern",
+        "type": "root",
+        "meaning": "steer, rule"
+      },
+      {
+        "part": "ment",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "The system controlling a country's affairs, often run by elected officials.",
+    "related": [
+      "governance",
+      "governable",
+      "governing",
+      "governor",
+      "govern"
+    ]
+  },
+  "guarantee": {
+    "word": "guarantee",
+    "morphemes": [
+      {
+        "part": "guarantee",
+        "type": "root",
+        "meaning": "promise, pledge"
+      }
+    ],
+    "definition": "To assure something will happen or be true; a promise that something will certainly occur.",
+    "related": [
+      "assurance",
+      "secure",
+      "certain",
+      "guilt",
+      "reserve"
+    ]
+  },
+  "harass": {
+    "word": "harass",
+    "morphemes": [
+      {
+        "part": "harass",
+        "type": "root",
+        "meaning": "tire out, trouble"
+      }
+    ],
+    "definition": "To bother someone repeatedly and aggressively, often in a way that is hurtful or unwelcome.",
+    "related": [
+      "answer",
+      "assert",
+      "assess",
+      "address",
+      "basis"
+    ]
+  },
+  "hindrance": {
+    "word": "hindrance",
+    "morphemes": [
+      {
+        "part": "hindr",
+        "type": "root",
+        "meaning": "hold back"
+      },
+      {
+        "part": "ance",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "Something that blocks progress or makes something more difficult.",
+    "related": [
+      "incident",
+      "resistance",
+      "resistance",
+      "imprudence",
+      "preclusion"
+    ]
+  },
+  "identity": {
+    "word": "identity",
+    "morphemes": [
+      {
+        "part": "ident",
+        "type": "root",
+        "meaning": "same"
+      },
+      {
+        "part": "ity",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "It’s who you are as a person, including your characteristics and how you see yourself.",
+    "related": [
+      "indent",
+      "dentist",
+      "identify",
+      "demonstrate",
+      "imprint"
+    ]
+  },
+  "immediate": {
+    "word": "immediate",
+    "morphemes": [
+      {
+        "part": "im",
+        "type": "prefix",
+        "meaning": "not"
+      },
+      {
+        "part": "medi",
+        "type": "root",
+        "meaning": "middle"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "having quality of"
+      }
+    ],
+    "definition": "Right now, at this very moment; instant; without delay.",
+    "related": [
+      "mediate",
+      "mediocre",
+      "mediates",
+      "media",
+      "mediated"
+    ]
+  },
+  "immediately": {
+    "word": "immediately",
+    "morphemes": [
+      {
+        "part": "im",
+        "type": "prefix",
+        "meaning": "not"
+      },
+      {
+        "part": "medi",
+        "type": "root",
+        "meaning": "middle"
+      },
+      {
+        "part": "ate",
+        "type": "suffix",
+        "meaning": "having quality of"
+      },
+      {
+        "part": "ly",
+        "type": "suffix",
+        "meaning": "in the manner of"
+      }
+    ],
+    "definition": "At once, without delay, instantly.",
+    "related": [
+      "mediate",
+      "median",
+      "mediate",
+      "immediate",
+      "mediocre"
+    ]
+  },
+  "individual": {
+    "word": "individual",
+    "morphemes": [
+      {
+        "part": "in",
+        "type": "prefix",
+        "meaning": "not"
+      },
+      {
+        "part": "dividu",
+        "type": "root",
+        "meaning": "divide"
+      },
+      {
+        "part": "al",
+        "type": "suffix",
+        "meaning": "relating to"
+      }
+    ],
+    "definition": "A single person; a separate person within a group.",
+    "related": [
+      "divide",
+      "division",
+      "unusual",
+      "mutual",
+      "universal"
+    ]
+  },
+  "interfere": {
+    "word": "interfere",
+    "morphemes": [
+      {
+        "part": "inter",
+        "type": "prefix",
+        "meaning": "between"
+      },
+      {
+        "part": "fere",
+        "type": "root",
+        "meaning": "strike"
+      }
+    ],
+    "definition": "To get in the way of something; to disrupt or interrupt a process or activity.",
+    "related": [
+      "transfer",
+      "infer",
+      "refer",
+      "prefer",
+      "defer"
+    ]
+  },
+  "interrupt": {
+    "word": "interrupt",
+    "morphemes": [
+      {
+        "part": "inter",
+        "type": "prefix",
+        "meaning": "between"
+      },
+      {
+        "part": "rupt",
+        "type": "root",
+        "meaning": "break"
+      }
+    ],
+    "definition": "To suddenly stop something that is in progress, often unexpectedly.",
+    "related": [
+      "separate",
+      "rupture",
+      "interruptible",
+      "intervene",
+      "rupt"
+    ]
+  },
+  "language": {
+    "word": "language",
+    "morphemes": [
+      {
+        "part": "langu",
+        "type": "root",
+        "meaning": "tongue"
+      },
+      {
+        "part": "age",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "A system of communication using sounds and symbols, often shared by a group of people.",
+    "related": [
+      "argue",
+      "gauge",
+      "damage",
+      "passage",
+      "manage"
+    ]
+  },
+  "leisure": {
+    "word": "leisure",
+    "morphemes": [
+      {
+        "part": "leisure",
+        "type": "root",
+        "meaning": "free time"
+      }
+    ],
+    "definition": "A period of free time for enjoyment or relaxation; a pleasant pastime.",
+    "related": [
+      "enjoyable",
+      "displeasure",
+      "disregard",
+      "treasure",
+      "culture"
+    ]
+  },
+  "lightning": {
+    "word": "lightning",
+    "morphemes": [
+      {
+        "part": "light",
+        "type": "root",
+        "meaning": "bright flash"
+      },
+      {
+        "part": "ning",
+        "type": "suffix",
+        "meaning": "action of"
+      }
+    ],
+    "definition": "A sudden, bright flash of energy that travels through the air, often accompanied by a loud, booming sound. It’s a powerful display of atmospheric electricity.",
+    "related": [
+      "ningering",
+      "lightningrod",
+      "lightningflash",
+      "light",
+      "lightening"
+    ]
+  },
+  "marvellous": {
+    "word": "marvellous",
+    "morphemes": [
+      {
+        "part": "marvel",
+        "type": "root",
+        "meaning": "wonder"
+      },
+      {
+        "part": "l",
+        "type": "root",
+        "meaning": "(doubled)"
+      },
+      {
+        "part": "ous",
+        "type": "suffix",
+        "meaning": "full of"
+      }
+    ],
+    "definition": "Something exceptionally wonderful and impressive; delightful and astonishing.",
+    "related": [
+      "verbose",
+      "vessel",
+      "volume",
+      "violent",
+      "value"
+    ]
+  },
+  "mischievous": {
+    "word": "mischievous",
+    "morphemes": [
+      {
+        "part": "mis",
+        "type": "prefix",
+        "meaning": "wrongly"
+      },
+      {
+        "part": "chiev",
+        "type": "root",
+        "meaning": "come to an end"
+      },
+      {
+        "part": "ous",
+        "type": "suffix",
+        "meaning": "full of"
+      }
+    ],
+    "definition": "Someone who enjoys causing trouble or behaving playfully in a naughty way.",
+    "related": [
+      " mischief",
+      " mischiefful",
+      " mischievousness",
+      " misbehave",
+      " mischief maker"
+    ]
+  },
+  "muscle": {
+    "word": "muscle",
+    "morphemes": [
+      {
+        "part": "musc",
+        "type": "root",
+        "meaning": "little mouse"
+      },
+      {
+        "part": "le",
+        "type": "suffix",
+        "meaning": "small"
+      }
+    ],
+    "definition": "A body part that allows movement and supports the skeleton; a group of fibers that contract to produce motion.",
+    "related": [
+      "muscleman",
+      "muscular",
+      "muscles",
+      "musician",
+      "musclebound"
+    ]
+  },
+  "necessary": {
+    "word": "necessary",
+    "morphemes": [
+      {
+        "part": "necess",
+        "type": "root",
+        "meaning": "needed"
+      },
+      {
+        "part": "ary",
+        "type": "suffix",
+        "meaning": "relating to"
+      }
+    ],
+    "definition": "Something that is needed or required for a particular situation or purpose.",
+    "related": [
+      "needed",
+      "requirement",
+      "essential",
+      "vital",
+      "requisite"
+    ]
+  },
+  "neighbour": {
+    "word": "neighbour",
+    "morphemes": [
+      {
+        "part": "neigh",
+        "type": "root",
+        "meaning": "near"
+      },
+      {
+        "part": "bour",
+        "type": "suffix",
+        "meaning": "dweller"
+      }
+    ],
+    "definition": "A person who lives near you, often sharing a community or having a friendly connection.",
+    "related": [
+      "community",
+      "associate",
+      "resident",
+      "adjacent",
+      "proximity"
+    ]
+  },
+  "nuisance": {
+    "word": "nuisance",
+    "morphemes": [
+      {
+        "part": "nuis",
+        "type": "root",
+        "meaning": "harm"
+      },
+      {
+        "part": "ance",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "Something or someone that causes trouble or annoyance.",
+    "related": [
+      "instance",
+      "insistent",
+      "instanceable",
+      "instanceful",
+      "instanceing"
+    ]
+  },
+  "occupy": {
+    "word": "occupy",
+    "morphemes": [
+      {
+        "part": "oc",
+        "type": "prefix",
+        "meaning": "toward"
+      },
+      {
+        "part": "cupy",
+        "type": "root",
+        "meaning": "seize, take"
+      }
+    ],
+    "definition": "To hold possession of something, often for a period of time; to take up a space or position.",
+    "related": [
+      "computer",
+      "company",
+      "complete",
+      "compact",
+      "consume"
+    ]
+  },
+  "occur": {
+    "word": "occur",
+    "morphemes": [
+      {
+        "part": "oc",
+        "type": "prefix",
+        "meaning": "toward"
+      },
+      {
+        "part": "cur",
+        "type": "root",
+        "meaning": "run"
+      }
+    ],
+    "definition": "To happen or take place; to be brought about or come to pass.",
+    "related": [
+      "reference",
+      "occurrence",
+      "concern",
+      "concurrent",
+      "precursor"
+    ]
+  },
+  "opportunity": {
+    "word": "opportunity",
+    "morphemes": [
+      {
+        "part": "op",
+        "type": "prefix",
+        "meaning": "toward"
+      },
+      {
+        "part": "portun",
+        "type": "root",
+        "meaning": "harbour, opening"
+      },
+      {
+        "part": "ity",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "A favorable chance or prospect for something to happen or be used.",
+    "related": [
+      "portent",
+      "portable",
+      "unite",
+      "united",
+      "export"
+    ]
+  },
+  "parliament": {
+    "word": "parliament",
+    "morphemes": [
+      {
+        "part": "parlia",
+        "type": "root",
+        "meaning": "speak"
+      },
+      {
+        "part": "ment",
+        "type": "suffix",
+        "meaning": "place of"
+      }
+    ],
+    "definition": "A group of people who make important rules and laws for a country.",
+    "related": [
+      "element",
+      "relevant",
+      "assembly",
+      "government",
+      "debate"
+    ]
+  },
+  "persuade": {
+    "word": "persuade",
+    "morphemes": [
+      {
+        "part": "per",
+        "type": "prefix",
+        "meaning": "thoroughly"
+      },
+      {
+        "part": "suade",
+        "type": "root",
+        "meaning": "urge"
+      }
+    ],
+    "definition": "To convince someone to do something through arguments or influence.",
+    "related": [
+      "suggest",
+      "influence",
+      "advise",
+      "implicate",
+      "validate"
+    ]
+  },
+  "physical": {
+    "word": "physical",
+    "morphemes": [
+      {
+        "part": "physic",
+        "type": "root",
+        "meaning": "nature, body"
+      },
+      {
+        "part": "al",
+        "type": "suffix",
+        "meaning": "relating to"
+      }
+    ],
+    "definition": "Relating to the body or tangible things; concerning the substance of something.",
+    "related": [
+      "visible",
+      "material",
+      "systematic",
+      "special",
+      "chemical"
+    ]
+  },
+  "prejudice": {
+    "word": "prejudice",
+    "morphemes": [
+      {
+        "part": "pre",
+        "type": "prefix",
+        "meaning": "before"
+      },
+      {
+        "part": "judice",
+        "type": "root",
+        "meaning": "judgement"
+      }
+    ],
+    "definition": "A firm opinion that isn't based on good reason or fair judgment; a bias.",
+    "related": [
+      "judge",
+      "judicial",
+      "judicious",
+      "judgment",
+      "justice"
+    ]
+  },
+  "privilege": {
+    "word": "privilege",
+    "morphemes": [
+      {
+        "part": "privi",
+        "type": "root",
+        "meaning": "private"
+      },
+      {
+        "part": "lege",
+        "type": "suffix",
+        "meaning": "law, right"
+      }
+    ],
+    "definition": "Having special advantages or benefits, often unfairly given to some people.",
+    "related": [
+      "visible",
+      "legal",
+      "eligible",
+      "signal",
+      "image"
+    ]
+  },
+  "profession": {
+    "word": "profession",
+    "morphemes": [
+      {
+        "part": "pro",
+        "type": "prefix",
+        "meaning": "forward"
+      },
+      {
+        "part": "fess",
+        "type": "root",
+        "meaning": "declare"
+      },
+      {
+        "part": "ion",
+        "type": "suffix",
+        "meaning": "act of"
+      }
+    ],
+    "definition": "A job someone does regularly, often requiring specific skills or training, and usually done for pay.",
+    "related": [
+      "professional",
+      "profession",
+      "profess",
+      "professorial",
+      "professors"
+    ]
+  },
+  "programme": {
+    "word": "programme",
+    "morphemes": [
+      {
+        "part": "pro",
+        "type": "prefix",
+        "meaning": "before"
+      },
+      {
+        "part": "gramme",
+        "type": "root",
+        "meaning": "writing"
+      }
+    ],
+    "definition": "A set of instructions or steps followed to achieve a specific result, often using a computer.",
+    "related": [
+      "grammar",
+      "program",
+      "diagram",
+      "promote",
+      "regime"
+    ]
+  },
+  "pronunciation": {
+    "word": "pronunciation",
+    "morphemes": [
+      {
+        "part": "pro",
+        "type": "prefix",
+        "meaning": "forward"
+      },
+      {
+        "part": "nunci",
+        "type": "root",
+        "meaning": "announce"
+      },
+      {
+        "part": "ation",
+        "type": "suffix",
+        "meaning": "act of"
+      }
+    ],
+    "definition": "The way a word is spoken aloud; how it sounds.",
+    "related": [
+      "pronate",
+      "pronatal",
+      "pronouncement",
+      "pronos",
+      "prognosis"
+    ]
+  },
+  "queue": {
+    "word": "queue",
+    "morphemes": [
+      {
+        "part": "queue",
+        "type": "root",
+        "meaning": "tail, line"
+      }
+    ],
+    "definition": "A line of people waiting their turn, often in an orderly fashion.",
+    "related": [
+      "question",
+      "query",
+      "queueing",
+      "equate",
+      "unique"
+    ]
+  },
+  "recognise": {
+    "word": "recognise",
+    "morphemes": [
+      {
+        "part": "re",
+        "type": "prefix",
+        "meaning": "again"
+      },
+      {
+        "part": "cogn",
+        "type": "root",
+        "meaning": "know"
+      },
+      {
+        "part": "ise",
+        "type": "suffix",
+        "meaning": "to make"
+      }
+    ],
+    "definition": "To know something or someone when you see them; to identify it as familiar.",
+    "related": [
+      "cognition",
+      "recognitable",
+      "recognize",
+      "recognizance",
+      "recognizably"
+    ]
+  },
+  "recommend": {
+    "word": "recommend",
+    "morphemes": [
+      {
+        "part": "re",
+        "type": "prefix",
+        "meaning": "again"
+      },
+      {
+        "part": "com",
+        "type": "prefix",
+        "meaning": "with"
+      },
+      {
+        "part": "mend",
+        "type": "root",
+        "meaning": "entrust"
+      }
+    ],
+    "definition": "To suggest something as good or desirable to someone else; to advise strongly.",
+    "related": [
+      "communicate",
+      "commend",
+      "recommendation",
+      "common",
+      "command"
+    ]
+  },
+  "relevant": {
+    "word": "relevant",
+    "morphemes": [
+      {
+        "part": "relev",
+        "type": "root",
+        "meaning": "raise up, lighten"
+      },
+      {
+        "part": "ant",
+        "type": "suffix",
+        "meaning": "being"
+      }
+    ],
+    "definition": "Having a connection to something; important and applicable to a situation.",
+    "related": [
+      "related",
+      "late",
+      "instant",
+      "content",
+      "element"
+    ]
+  },
+  "restaurant": {
+    "word": "restaurant",
+    "morphemes": [
+      {
+        "part": "restaur",
+        "type": "root",
+        "meaning": "restore"
+      },
+      {
+        "part": "ant",
+        "type": "suffix",
+        "meaning": "place that"
+      }
+    ],
+    "definition": "A place where people gather to eat and drink prepared foods, often with tables and chairs.",
+    "related": [
+      "restaurant",
+      "restaurantive",
+      "restauranting",
+      "restaurantarian",
+      "restaurantful"
+    ]
+  },
+  "rhyme": {
+    "word": "rhyme",
+    "morphemes": [
+      {
+        "part": "rhyme",
+        "type": "root",
+        "meaning": "matching sounds"
+      }
+    ],
+    "definition": "To have similar sounds at the end of words; a musical pairing of sounds.",
+    "related": [
+      "time",
+      "clime",
+      "mime",
+      "prime",
+      "dime"
+    ]
+  },
+  "rhythm": {
+    "word": "rhythm",
+    "morphemes": [
+      {
+        "part": "rhythm",
+        "type": "root",
+        "meaning": "regular beat"
+      }
+    ],
+    "definition": "A regular, repeated pattern of sounds or movements, like a beat or a flow.",
+    "related": [
+      "system",
+      "method",
+      "symbol",
+      "theorem",
+      "dynamic"
+    ]
+  },
+  "sacrifice": {
+    "word": "sacrifice",
+    "morphemes": [
+      {
+        "part": "sacri",
+        "type": "root",
+        "meaning": "sacred"
+      },
+      {
+        "part": "fice",
+        "type": "suffix",
+        "meaning": "make, do"
+      }
+    ],
+    "definition": "To give up something valuable or important, often willingly, for a greater cause or purpose.",
+    "related": [
+      "offer",
+      "donate",
+      "yield",
+      "relinquish",
+      "surrender"
+    ]
+  },
+  "secretary": {
+    "word": "secretary",
+    "morphemes": [
+      {
+        "part": "secret",
+        "type": "root",
+        "meaning": "secret, private"
+      },
+      {
+        "part": "ary",
+        "type": "suffix",
+        "meaning": "person who"
+      }
+    ],
+    "definition": "A person who assists a manager or executive with administrative tasks and paperwork.",
+    "related": [
+      "create",
+      "creature",
+      "retention",
+      "secretaryship",
+      "cretaceous"
+    ]
+  },
+  "shoulder": {
+    "word": "shoulder",
+    "morphemes": [
+      {
+        "part": "shoulder",
+        "type": "root",
+        "meaning": "upper arm joint"
+      }
+    ],
+    "definition": "The bony part of the upper arm where it connects to the body; a broad, flat surface.",
+    "related": [
+      "shoulderblade",
+      "shoulderless",
+      "shoulderpad",
+      "shoulder-to-shoulder",
+      "shouldered"
+    ]
+  },
+  "signature": {
+    "word": "signature",
+    "morphemes": [
+      {
+        "part": "sign",
+        "type": "root",
+        "meaning": "mark"
+      },
+      {
+        "part": "ature",
+        "type": "suffix",
+        "meaning": "result of"
+      }
+    ],
+    "definition": "A distinctive mark or symbol made by a person to show they have formally approved or confirmed something.",
+    "related": [
+      "certain",
+      "nature",
+      "feature",
+      "featureless",
+      "texture"
+    ]
+  },
+  "sincere": {
+    "word": "sincere",
+    "morphemes": [
+      {
+        "part": "sincere",
+        "type": "root",
+        "meaning": "pure, genuine"
+      }
+    ],
+    "definition": "Genuine and honest in feeling or expression; truly what you appear to be.",
+    "related": [
+      "certain",
+      "precise",
+      "character",
+      "certificate",
+      "nerve"
+    ]
+  },
+  "soldier": {
+    "word": "soldier",
+    "morphemes": [
+      {
+        "part": "sold",
+        "type": "root",
+        "meaning": "pay"
+      },
+      {
+        "part": "ier",
+        "type": "suffix",
+        "meaning": "one who"
+      }
+    ],
+    "definition": "A person who serves in a military force, often in a combat role.",
+    "related": [
+      "sold",
+      "soldado",
+      "military",
+      "armored",
+      "weapon"
+    ]
+  },
+  "stomach": {
+    "word": "stomach",
+    "morphemes": [
+      {
+        "part": "stomach",
+        "type": "root",
+        "meaning": "gullet, belly"
+      }
+    ],
+    "definition": "The muscular organ in the body that digests food and absorbs nutrients.",
+    "related": [
+      "abdomen",
+      "digest",
+      "gastric",
+      "alimentary",
+      "internal"
+    ]
+  },
+  "sufficient": {
+    "word": "sufficient",
+    "morphemes": [
+      {
+        "part": "suf",
+        "type": "prefix",
+        "meaning": "under, up to"
+      },
+      {
+        "part": "fic",
+        "type": "root",
+        "meaning": "make, do"
+      },
+      {
+        "part": "ient",
+        "type": "suffix",
+        "meaning": "being"
+      }
+    ],
+    "definition": "Enough; more than just what is needed.",
+    "related": [
+      "certain",
+      "science",
+      "precise",
+      "incident",
+      "deficient"
+    ]
+  },
+  "suggest": {
+    "word": "suggest",
+    "morphemes": [
+      {
+        "part": "sug",
+        "type": "prefix",
+        "meaning": "under"
+      },
+      {
+        "part": "gest",
+        "type": "root",
+        "meaning": "carry, bring"
+      }
+    ],
+    "definition": "To propose an idea or plan to others for them to consider.",
+    "related": [
+      "suggested",
+      "suggestion",
+      "suggesting",
+      "suggestive",
+      "suggests"
+    ]
+  },
+  "symbol": {
+    "word": "symbol",
+    "morphemes": [
+      {
+        "part": "sym",
+        "type": "prefix",
+        "meaning": "together"
+      },
+      {
+        "part": "bol",
+        "type": "root",
+        "meaning": "throw"
+      }
+    ],
+    "definition": "It’s a figure or mark that represents something else, like a picture standing for an idea.",
+    "related": [
+      "molecule",
+      "combat",
+      "noble",
+      "symbolic",
+      "ambulate"
+    ]
+  },
+  "temperature": {
+    "word": "temperature",
+    "morphemes": [
+      {
+        "part": "temper",
+        "type": "root",
+        "meaning": "mix, moderate"
+      },
+      {
+        "part": "ature",
+        "type": "suffix",
+        "meaning": "result of"
+      }
+    ],
+    "definition": "It’s a measurement of how hot or cold something is.",
+    "related": [
+      "thermal",
+      "alter",
+      "metal",
+      "eternal",
+      "element"
+    ]
+  },
+  "thorough": {
+    "word": "thorough",
+    "morphemes": [
+      {
+        "part": "thorough",
+        "type": "root",
+        "meaning": "through and through"
+      }
+    ],
+    "definition": "Complete, detailed, and exhaustive; having every part or aspect considered and examined carefully.",
+    "related": [
+      "orderly",
+      "hurry",
+      "horror",
+      "story",
+      "ordinary"
+    ]
+  },
+  "twelfth": {
+    "word": "twelfth",
+    "morphemes": [
+      {
+        "part": "twelf",
+        "type": "root",
+        "meaning": "twelve"
+      },
+      {
+        "part": "th",
+        "type": "suffix",
+        "meaning": "ordinal number"
+      }
+    ],
+    "definition": "This refers to the number that comes immediately before thirteen, representing a position in a sequence of twelve.",
+    "related": [
+      "second",
+      "third",
+      "fourth",
+      "fifteenth",
+      "hundredth"
+    ]
+  },
+  "variety": {
+    "word": "variety",
+    "morphemes": [
+      {
+        "part": "vari",
+        "type": "root",
+        "meaning": "different"
+      },
+      {
+        "part": "ety",
+        "type": "suffix",
+        "meaning": "state of"
+      }
+    ],
+    "definition": "A collection of different things or forms; a range of possibilities.",
+    "related": [
+      "variety",
+      "variable",
+      "variant",
+      "variation",
+      "variety"
+    ]
+  },
+  "vegetable": {
+    "word": "vegetable",
+    "morphemes": [
+      {
+        "part": "veget",
+        "type": "root",
+        "meaning": "grow, be lively"
+      },
+      {
+        "part": "able",
+        "type": "suffix",
+        "meaning": "can be"
+      }
+    ],
+    "definition": "A food item that comes from plants and is commonly eaten as part of a meal.",
+    "related": [
+      "vegetation",
+      "vegetate",
+      "vegetrian",
+      "vegetationist",
+      "vegetation"
+    ]
+  },
+  "vehicle": {
+    "word": "vehicle",
+    "morphemes": [
+      {
+        "part": "vehic",
+        "type": "root",
+        "meaning": "carry"
+      },
+      {
+        "part": "le",
+        "type": "suffix",
+        "meaning": "instrument"
+      }
+    ],
+    "definition": "A machine used for transporting people or goods, often traveling on roads or tracks.",
+    "related": [
+      "transport",
+      "portable",
+      "operation",
+      "transfer",
+      "able"
+    ]
+  },
+  "yacht": {
+    "word": "yacht",
+    "morphemes": [
+      {
+        "part": "yacht",
+        "type": "root",
+        "meaning": "hunting ship"
+      }
+    ],
+    "definition": "A luxurious, small watercraft, often used for pleasure cruises or racing.",
+    "related": [
+      "ache",
+      "act",
+      "exact",
+      "echo",
+      "attach"
+    ]
+  }
+}

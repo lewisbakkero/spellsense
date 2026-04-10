@@ -18,6 +18,8 @@ import type {
 import type { MorphologyData } from '../services/MorphologyService';
 import { DEFAULT_SETTINGS } from '../shared/types';
 import { AdaptiveEngine } from '../services/AdaptiveEngine';
+import { getPlatformService } from '../services/PlatformService';
+import type { PlatformAPI } from '../services/PlatformService';
 import './App.css';
 
 const bgClassMap: Record<string, string> = {
@@ -38,11 +40,18 @@ interface ElectronAPI {
   getWordBank: () => Promise<WordBank>;
   getAdaptiveState: () => Promise<AdaptiveState>;
   saveAdaptiveState: (state: AdaptiveState) => Promise<void>;
+  speakWord?: (word: string) => Promise<void>;
   getMorphology?: (word: string) => Promise<MorphologyData>;
 }
 
-function getApi(): ElectronAPI | undefined {
-  return (window as { electronAPI?: ElectronAPI }).electronAPI;
+/**
+ * Returns the Electron IPC bridge if running inside Electron,
+ * otherwise falls back to the browser-based PlatformService.
+ */
+function getApi(): PlatformAPI | ElectronAPI {
+  const electronApi = (window as { electronAPI?: ElectronAPI }).electronAPI;
+  if (electronApi) return electronApi;
+  return getPlatformService();
 }
 
 const EMPTY_ADAPTIVE: AdaptiveState = {
@@ -62,7 +71,6 @@ const App: React.FC = () => {
 
   useEffect(() => {
     const api = getApi();
-    if (!api) { setLoaded(true); return; }
     Promise.all([
       api.getSettings().catch(() => ({ ...DEFAULT_SETTINGS })),
       api.getWordBank().catch(() => ({ words: [], patterns: [] })),
@@ -82,7 +90,7 @@ const App: React.FC = () => {
 
   const handleSettingsChange = useCallback((updated: AppSettings) => {
     setSettings(updated);
-    getApi()?.updateSettings(updated);
+    getApi().updateSettings(updated);
   }, []);
 
   const generateLesson = useCallback(() => {
@@ -93,8 +101,8 @@ const App: React.FC = () => {
 
   const persistAdaptiveState = useCallback((state: AdaptiveState) => {
     setAdaptiveState(state);
-    setCurrentLesson(null); // clear lesson so nav works
-    getApi()?.saveAdaptiveState(state);
+    setCurrentLesson(null);
+    getApi().saveAdaptiveState(state);
   }, []);
 
   const getDisplayPatternScores = useCallback((): PatternScore[] => {
@@ -121,7 +129,7 @@ const App: React.FC = () => {
             <SessionResumeDialogWrapper
               session={activeSession}
               onContinue={() => setShowResumeDialog(false)}
-              onStartFresh={() => { setActiveSession(null); setShowResumeDialog(false); getApi()?.clearSession(); }}
+              onStartFresh={() => { setActiveSession(null); setShowResumeDialog(false); getApi().clearSession(); }}
             />
           )}
           <Routes>
@@ -180,7 +188,6 @@ const HomeScreenWithNav: React.FC<{
     onStartPractice();
   };
 
-  // Navigate to exercise once lesson is generated
   useEffect(() => {
     if (currentLesson && currentLesson.length > 0) {
       navigate('/exercise');
@@ -221,20 +228,18 @@ const AdaptiveExerciseWrapper: React.FC<{
   const relatedCountRef = useRef(0);
   const morphCacheRef = useRef<Map<string, MorphologyData>>(new Map());
 
-  // Update dynamic words if lesson changes
   useEffect(() => {
     if (lesson && lesson.length > 0) {
       setDynamicWords(lesson.map((w) => ({
         id: w.id, word: w.word, audioFile: '', contextSentence: w.contextSentence,
       })));
 
-      // Pre-fetch morphology for ALL lesson words in background
       const api = getApi();
-      if (api?.getMorphology) {
+      if (api.getMorphology) {
         for (const w of lesson) {
           const key = w.word.toLowerCase().trim();
           if (!morphCacheRef.current.has(key)) {
-            api.getMorphology(w.word).then((data: MorphologyData) => {
+            api.getMorphology!(w.word).then((data) => {
               if (data) morphCacheRef.current.set(key, data);
             }).catch(() => {});
           }
@@ -247,8 +252,8 @@ const AdaptiveExerciseWrapper: React.FC<{
     const word = dynamicWords.find((w) => w.id === wordId) ??
       (lesson ?? []).find((w) => w.id === wordId);
     if (!word) return;
-    const api = getApi() as ElectronAPI & { speakWord?: (w: string) => Promise<void> };
-    if (api?.speakWord) {
+    const api = getApi();
+    if (api.speakWord) {
       await api.speakWord(word.word);
     } else {
       window.speechSynthesis.cancel();
@@ -261,16 +266,14 @@ const AdaptiveExerciseWrapper: React.FC<{
 
   const getMorphologyData = useCallback(async (word: string): Promise<MorphologyData | null> => {
     const key = word.toLowerCase().trim();
-    // Check local cache first (populated by batch pre-fetch)
     const cached = morphCacheRef.current.get(key);
     if (cached) return cached;
     try {
       const api = getApi();
-      if (!api?.getMorphology) return null;
-      const data = await api.getMorphology(word);
+      if (!api.getMorphology) return null;
+      const data = await api.getMorphology!(word);
       if (data) morphCacheRef.current.set(key, data);
       return data ?? null;
-      return data;
     } catch {
       return null;
     }
@@ -280,13 +283,11 @@ const AdaptiveExerciseWrapper: React.FC<{
     engine.recordAttempt(wordId, typed, correct);
 
     if (!correct) {
-      // Query morphology and queue related words
       const word = dynamicWords.find((w) => w.id === wordId);
       if (word) {
         getMorphologyData(word.word).then((morphData) => {
           if (!morphData || morphData.related.length === 0) return;
 
-          // Find related words that exist in the word bank
           const wordBankLower = new Map(
             wordBank.words.map((w) => [w.word.toLowerCase(), w])
           );
@@ -310,7 +311,6 @@ const AdaptiveExerciseWrapper: React.FC<{
 
           if (relatedEntries.length > 0) {
             relatedQueueRef.current.push(...relatedEntries.map((e) => e.id));
-            // Insert related words right after the current position in the dynamic list
             setDynamicWords((prev) => {
               const idx = prev.findIndex((w) => w.id === wordId);
               if (idx < 0) return [...prev, ...relatedEntries];
@@ -319,10 +319,9 @@ const AdaptiveExerciseWrapper: React.FC<{
               return copy;
             });
           }
-        }).catch(() => { /* graceful fallback */ });
+        }).catch(() => {});
       }
     } else {
-      // After a few related words, reset counter to return to normal adaptive selection
       if (relatedQueueRef.current.length > 0) {
         const justAnswered = relatedQueueRef.current.shift();
         if (justAnswered && relatedQueueRef.current.length === 0) {
@@ -333,18 +332,15 @@ const AdaptiveExerciseWrapper: React.FC<{
   }, [engine, dynamicWords, wordBank, getMorphologyData]);
 
   const handleNextRelated = useCallback(() => {
-    // This is a no-op signal — the ExerciseScreen will call advanceWord internally
-    // The dynamic word list already has related words inserted
+    // No-op — related words are already inserted into the dynamic list
   }, []);
 
   const handleComplete = useCallback(async (result: LessonResult) => {
     engine.completedLesson();
     const newState = engine.getState();
     const api = getApi();
-    if (api) {
-      await api.recordLessonResult(result).catch(() => {});
-      await api.clearSession().catch(() => {});
-    }
+    await api.recordLessonResult(result).catch(() => {});
+    await api.clearSession().catch(() => {});
     onComplete(newState);
     navigate('/');
   }, [engine, onComplete, navigate]);
